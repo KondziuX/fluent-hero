@@ -1,3 +1,4 @@
+import './guard';
 import { neon } from '@neondatabase/serverless';
 import { config } from 'dotenv';
 config({ path: '.env.local' }); // <--- Teraz szuka .env.local
