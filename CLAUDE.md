@@ -2,6 +2,10 @@
 
 Prywatna aplikacja PWA (Android) do nauki **swobodnego mówienia po angielsku** (B1/B2), oparta na 6 filarach metody Piotra Kruka. Dokumenty: [docs/LEARNING_METHOD.md](docs/LEARNING_METHOD.md), [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/AUDIT.md](docs/AUDIT.md), [docs/PLAN.md](docs/PLAN.md), [CHANGELOG.md](CHANGELOG.md).
 
+Wznowienie pracy w nowej sesji: [docs/WZNOWIENIE.md](docs/WZNOWIENIE.md). Aktualny status i otwarte kwestie bezpieczeństwa: [docs/PLAN.md](docs/PLAN.md).
+
+**Standard dla nowych modułów:** Clean Code, testy Vitest dla logiki, `typecheck` + `npm test` + `eslint` bez nowych uwag (nowy plik = 0 uwag). Wyjątek: stary kod z listy w PLAN.md.
+
 Komunikacja z właścicielem: **po polsku**. Interfejs aplikacji: po polsku.
 
 ## Zasady stałe (nie do negocjacji)

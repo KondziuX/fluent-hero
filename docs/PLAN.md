@@ -1,15 +1,19 @@
-# Plan etapów
+# Plan etapów i aktualny status
 
-Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie właściciela, świeżym backupie i próbie na dev; **żadnych automatycznych pushów ani wdrożeń**; każdy krok to osobny lokalny commit.
+Stan na **2026-12-20 (koniec dnia)**. Gałąź lokalna `feature/fluent-hero-2` (14 commitów przed `main`, **nigdy niepushowana**), tag lokalny `backup/pre-2.0-2026-12-20`. Baza: Neon `dev-2.0`.
+
+Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie właściciela, świeżym backupie i próbie na dev; **żadnych automatycznych pushów ani wdrożeń**; każdy krok to osobny lokalny commit. Pełne zasady: [../CLAUDE.md](../CLAUDE.md).
+
+## Status etapów
 
 | Etap | Zakres | Status |
 |---|---|---|
-| 1 | Zabezpieczenie projektu: tag i bundle, gałąź `feature/fluent-hero-2`, Neon `dev-2.0` + snapshot, `.env.local`, Clerk claimed | ✅ zrobione |
-| 1b | Aktualizacje bezpieczeństwa (Clerk, Next, Drizzle, Zod, audyt) | ✅ zrobione |
+| 1 | Zabezpieczenie projektu: tag i bundle, gałąź, Neon `dev-2.0` + snapshot, `.env.local`, Clerk claimed | ✅ zrobione (otwarte punkty właściciela niżej) |
+| 1b | Aktualizacje bezpieczeństwa (Clerk, Next, Drizzle, Zod, `npm audit fix` bez `--force`) | ✅ zrobione |
 | 1c | Naprawa uruchamiania lokalnego (`-H localhost`), skrypt `lint` | ✅ zrobione |
-| **2** | **Clean code, testy, dokumentacja:** zależności dev w projekcie, `.env.example`, formatowanie, straż bazy, ograniczenie dostępu, Vitest, 7 dokumentów | ✅ w tym commicie (do zatwierdzenia) |
-| 3 | Baseline Drizzle (pull → porównanie → `0000_baseline` + wpis w `__drizzle_migrations`); arkusz struktury kategorii i konstrukcji do akceptacji | ⏳ po zatwierdzeniu Etapu 2 |
-| 4 | Szkielet 2.0: ciemny motyw, dolna nawigacja, PWA (manifest, ikony, SW wg zasad), ukrycie serc/sklepu/rankingu/misji | |
+| **2** | Clean code, infrastruktura testowa, dokumentacja | ✅ **zatwierdzony przez właściciela** z udokumentowanymi wyjątkami (stary kod, ESLint) |
+| 3 | Baseline Drizzle + arkusz struktury kategorii/konstrukcji do akceptacji | ⏳ **następny, jeszcze nie rozpoczęty** |
+| 4 | Szkielet 2.0: ciemny motyw, dolna nawigacja, PWA, ukrycie serc/sklepu/rankingu/misji/blokad w UI | |
 | 5 | Model treści (migracje addytywne) + idempotentny import ~30 fraz z `data/flashcards.ts` | |
 | 6 | Głos: TTS, wybór głosu, tempo, Ustawienia | |
 | 7 | Pętla nauki — rdzeń: fiszki głosowe, zapis idempotentny, `lib/srs.ts` (1/3/7/14/30) | |
@@ -19,6 +23,40 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 | 11 | Mikrosesje 2/5/10 min + tryb audio-only | |
 | 12 | Postępy i statystyki | |
 | 13 | Treść 150–200 fraz B1/B2 (partiami do akceptacji), opcjonalne STT, sprzątanie | |
+
+## Dokładny stan po Etapie 2
+- **Stos:** Next 16.5.3, React 19.2.3, TypeScript 5.9 (strict), Tailwind 4.1, Clerk 6.39.12, drizzle-orm 0.45.4 / drizzle-kit 0.31.11, Zod 4.6.7, Vitest 4.1.12, Node 24.
+- **Weryfikacja końcowa:** `npm run typecheck` ✅ • `npm test` ✅ 16/16 • `npm run build` ✅ • `npm audit --omit=dev` = **0** • `npm audit` = 4 umiarkowane (dev-only, łańcuch drizzle-kit → `@esbuild-kit/*` → esbuild; „naprawa” npm to major-downgrade drizzle-kit — **nie stosować**).
+- **ESLint:** 36 problemów (16 błędów, 20 ostrzeżeń) — **wyłącznie w starym kodzie** (`actions/*`, `app/(main)/learn|shop|leaderboard`, `app/lesson/*`, `app/intro/*`). Zostają do wymiany w Etapach 4–7; nie łatać osobno.
+- **Baza dev-2.0 (liczniki bazowe, bez zmian):** challenge_options 92 • challenge_progress 0 • challenges 23 • courses 1 • lesson_progress 5 • lessons 7 • units 1 • user_progress 2. Brak schematu `drizzle.__drizzle_migrations` (do baseline w Etapie 3). **Żadna migracja nie była uruchomiona.**
+- **Dane historyczne:** nietknięte. Stare konto Clerk usunięte przez właściciela celowo; jego wiersze to osierocona historia (bez przenoszenia). Nauka startuje od zera.
+
+## Standard dla nowych modułów (obowiązuje od teraz)
+Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mieć testy Vitest dla logiki, (3) przechodzić `typecheck`, `npm test` i `eslint` **bez nowych błędów i ostrzeżeń** (plik nowy = 0 uwag), (4) nie używać `any`, (5) pobierać `userId` tylko z `auth()`. Wyjątek dotyczy wyłącznie starego kodu wymienionego wyżej.
+
+## Pozostałe zadania techniczne
+- Etap 3: `drizzle-kit pull` na dev-2.0 → porównanie z `db/schema.ts` → `0000_baseline` (**nie uruchamiać**, tylko wpis do `drizzle.__drizzle_migrations`) — wymaga zgody przed zapisem do bazy.
+- Migracja `middleware.ts` → `proxy.ts` (ostrzeżenie Next 16).
+- Ustawienie `turbopack.root` (ostrzeżenie o lockfile w katalogu nadrzędnym).
+- Neutralizacja/usunięcie jednorazowych skryptów `db/clear-old-progress.ts`, `db/update-*.ts`, `db/migrate-lesson-progress.ts` po Etapie 5 (za zgodą).
+- Naprawa linku `/reviews` (404) — w ramach nowej nawigacji (Etap 4).
+- Plan aktualizacji drizzle-kit, gdy pojawi się wersja usuwająca łańcuch `@esbuild-kit`.
+
+## Otwarte kwestie bezpieczeństwa
+| # | Kwestia | Kto | Uwagi |
+|---|---|---|---|
+| 1 | `ALLOWED_DB_HOSTS` nie jest ustawione w `.env.local` | właściciel | Bez tego skrypty `db/*` i `drizzle-kit` odmawiają (zamierzone), a serwer dev tylko ostrzega |
+| 2 | `ALLOWED_USER_IDS` nie jest ustawione | właściciel | Lokalnie dostęp otwarty; **w produkcji bez listy dostęp jest zamknięty** |
+| 3 | Restrictions w Clerk (allowlist / wyłączenie rejestracji) | właściciel | Zależne od planu Clerk; niesprawdzone |
+| 4 | Kopia katalogu `.clerk` | właściciel | Nie zrobiona; nie usuwać i nie modyfikować katalogu |
+| 5 | Klucze Clerk i connection stringi w menedżerze haseł | właściciel | Niepotwierdzone |
+| 6 | `pg_dump` (narzędzia klienckie ≥ 17) | właściciel | Nie zainstalowane; dziś kopia = tylko gałąź Neon `backup-2026-12-20-pre-2.0` (słabsza) |
+| 7 | Konfiguracja wdrożenia | właściciel | W repo brak `vercel.json`/`.github`/Dockerfile; nieznane, czy hosting jest podłączony do `KondziuX/fluent-hero`. **Do czasu wyjaśnienia nie robić pusha** |
+| 8 | Produkcyjna baza Neon | — | Niedotykana. Opcjonalne porównanie liczników w SQL Editor Neon (tylko odczyt) |
+| 9 | Aplikacja używa instancji Clerk **Development** (klucze testowe) | decyzja | Przejście na Production zmieniłoby ID użytkowników — nie robić bez osobnej decyzji |
+| 10 | Brak `proxy.ts`/dodatkowego sprawdzania `auth()` w starych stronach | do przebudowy | Middleware nie może być jedyną barierą — nowe akcje zawsze sprawdzają `auth()` |
+| 11 | Service worker (przyszły, Etap 4) | zasada | Cache tylko statycznego shellu; nigdy HTML zalogowanych, POST/Server Actions, `/api/*` |
+| 12 | Plik `dev.log` leży na dysku (nietrackowany, ignorowany) | — | Może zawierać stare logi; nie commitować |
 
 ## Pokrycie wymagań MASTER PROMPTU przez etapy
 
@@ -39,14 +77,3 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 | Wycofanie serc/sklepu/rankingu/XP/blokad z UI (dane zostają) | 4 |
 | 150–200 fraz B1/B2 | 13 (struktura w 3) |
 | Zasady bezpieczeństwa i Clean Code | stale; patrz `CLAUDE.md` |
-
-## Kryteria ukończenia Etapu 2
-`typecheck`, `npm test`, `build` zielone; `eslint` bez pogorszenia względem stanu bazowego; 0 podatności w zależnościach produkcyjnych; brak sekretów w repozytorium; dokumentacja w repozytorium.
-
-## Przed Etapem 3 — do uzgodnienia z właścicielem
-- Dopisanie `ALLOWED_DB_HOSTS` (endpoint dev-2.0) i `ALLOWED_USER_IDS` do `.env.local` (robi właściciel).
-- Decyzja o `pg_dump` (narzędzia v17+).
-- Kontrola Restrictions w Clerk.
-
-## Planowane porządki techniczne
-Migracja `middleware.ts` → `proxy.ts`; ustawienie `turbopack.root`; naprawa 16 błędów ESLint przy przebudowie odpowiednich plików.

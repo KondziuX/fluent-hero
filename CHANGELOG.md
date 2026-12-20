@@ -2,6 +2,13 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Stan na koniec dnia 2026-12-20
+- Etap 2 **zatwierdzony** przez właściciela z udokumentowanymi wyjątkami (stary kod, 36 uwag ESLint). Etap 3 **nie rozpoczęty**.
+- Nowe moduły muszą spełniać Clean Code, mieć testy i przechodzić lint bez nowych uwag (patrz `docs/PLAN.md`).
+- Gałąź `feature/fluent-hero-2`: 14 commitów lokalnych, bez pusha. Brak migracji, brak zmian w bazie.
+- Dodano `docs/WZNOWIENIE.md` — instrukcja wznowienia pracy w nowej sesji.
+- Otwarte kwestie bezpieczeństwa: lista w `docs/PLAN.md`.
+
 ## Etap 2 — Clean code, testy, dokumentacja (2026-12-20)
 - docs: dodano `CLAUDE.md`, `docs/LEARNING_METHOD.md`, `PRODUCT_SPEC.md`, `ARCHITECTURE.md`, `AUDIT.md`, `PLAN.md`, `CHANGELOG.md`; treść zweryfikowana z pełnym tekstem MASTER PROMPTU i korektami właściciela (6 filarów, pętla 7 kroków, moduły, głos, design, statystyki, zasady bezpieczeństwa i Clean Code).
 - feat(security): ograniczenie dostępu do wskazanych kont (`ALLOWED_USER_IDS`), strona `/brak-dostepu`; usunięto nieużywaną publiczną trasę `/api/uploadthing`.
