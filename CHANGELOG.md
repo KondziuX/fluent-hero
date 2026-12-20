@@ -1,0 +1,22 @@
+# Changelog
+
+Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
+
+## Etap 2 — Clean code, testy, dokumentacja (2026-12-20)
+- docs: dodano `CLAUDE.md`, `docs/LEARNING_METHOD.md`, `PRODUCT_SPEC.md`, `ARCHITECTURE.md`, `AUDIT.md`, `PLAN.md`, `CHANGELOG.md`; treść zweryfikowana z pełnym tekstem MASTER PROMPTU i korektami właściciela (6 filarów, pętla 7 kroków, moduły, głos, design, statystyki, zasady bezpieczeństwa i Clean Code).
+- feat(security): ograniczenie dostępu do wskazanych kont (`ALLOWED_USER_IDS`), strona `/brak-dostepu`; usunięto nieużywaną publiczną trasę `/api/uploadthing`.
+- feat(security): straż środowiska bazy (`ALLOWED_DB_HOSTS`) dla skryptów `db/*`, `drizzle.config.ts` i serwera dev.
+- chore(repo): `.env.example`, `.prettierrc`, `.editorconfig`, `.prettierignore`; `dev.log` usunięty z repozytorium i ignorowany; `AGENTS.md` (generowany przez Next).
+- chore(dev): `dotenv`, `tsx`, `vitest` jako devDependencies projektu; skrypty `test`, `test:watch`.
+- Testy: 16 testów jednostkowych (straż bazy, kontrola dostępu).
+
+## Naprawa uruchamiania lokalnego (2026-12-20)
+- fix(dev): `npm run dev` = `next dev -H localhost` (z `127.0.0.1` Clerk/Next kończyły się HTTP 500); `npm run lint` = `eslint .`.
+
+## Aktualizacje bezpieczeństwa (2026-12-20)
+- `@clerk/nextjs` 6.36.7 → 6.39.12; `next` + `eslint-config-next` 16.1.1 → 16.5.3; `drizzle-orm` 0.45.1 → 0.45.4; `drizzle-kit` → 0.31.11 (w projekcie); `zod` 4.3.5 → 4.6.7.
+- `npm audit fix` (bez `--force`): 17 zmian pośrednich w lockfile.
+- Audyt: 24 → 4 umiarkowane (dev-only, łańcuch drizzle-kit); 0 w zależnościach produkcyjnych.
+
+## Przygotowanie (2026-12-20)
+- Tag lokalny `backup/pre-2.0-2026-12-20`, gałąź `feature/fluent-hero-2`, lockfile (flagi `peer`).
