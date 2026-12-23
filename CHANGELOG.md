@@ -2,6 +2,9 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Poprawka 2026-12-23
+- fix(nav): usunięto linki „Powtórki” do nieistniejącej trasy `/reviews` (404). Powtórki wrócą w Etapie 7.
+
 ## Stan na koniec dnia 2026-12-20
 - Etap 2 **zatwierdzony** przez właściciela z udokumentowanymi wyjątkami (stary kod, 36 uwag ESLint). Etap 3 **nie rozpoczęty**.
 - Nowe moduły muszą spełniać Clean Code, mieć testy i przechodzić lint bez nowych uwag (patrz `docs/PLAN.md`).

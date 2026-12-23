@@ -5,7 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   BookOpen,
-  Repeat,
   Target,
   User,
 } from "lucide-react";
@@ -15,11 +14,6 @@ const navItems = [
     label: "Nauka",
     href: "/learn",
     icon: BookOpen,
-  },
-  {
-    label: "Powtórki",
-    href: "/reviews",
-    icon: Repeat,
   },
   {
     label: "Misje",

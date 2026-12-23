@@ -31,7 +31,6 @@ export const Sidebar = ({ className }: Props) => {
       
       <div className="flex flex-col gap-y-1 flex-1">
         <SidebarItem label="Nauka" href="/learn" iconSrc="/learn.svg" />
-        <SidebarItem label="Powtórki" href="/reviews" iconSrc="/learn.svg" />
         <SidebarItem label="Misje" href="/quests" iconSrc="/quests.svg" />
         <SidebarItem label="Ranking" href="/leaderboard" iconSrc="/leaderboard.svg" />
         <SidebarItem label="Sklep" href="/shop" iconSrc="/shop.svg" />
