@@ -4,9 +4,11 @@ Uzupełnia [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) (tam szczegóły
 
 ## A. Zanim cokolwiek dotknie bazy
 
+**Kolejność od 2026-12-26** (w Clerk nie było żadnego konta; poprzednie usunięto świadomie, nauka od zera): A1 ✅ → rejestracja nowego konta przez `/sign-up` i test logowania (bez klikania `Rozpocznij kurs`, bo to zapisuje do bazy) → A2 → A3 → A4 → reszta A5 (odmowa dostępu) → B.
+
 | # | Krok | Kto | Stan 2026-12-26 |
 |---|---|---|---|
-| A1 | `ALLOWED_DB_HOSTS` w `.env.local` | właściciel | brak |
+| A1 | `ALLOWED_DB_HOSTS` w `.env.local` | właściciel | ✅ sprawdzone |
 | A2 | `ALLOWED_USER_IDS` w `.env.local` | właściciel | brak |
 | A3 | Narzędzia PostgreSQL (`pg_dump`, `pg_restore`) | właściciel | brak |
 | A4 | Backup `pg_dump` i jego weryfikacja | właściciel + Claude | — |
