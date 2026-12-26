@@ -53,6 +53,8 @@ Jednostką pętli jest **konstrukcja** (np. „I'd rather … than …”, „Wh
 6. **Wykorzystanie konstrukcji w rozmowie** (role-play / opinia 30–120 s).
 7. **Inteligentne powtórki** (1 / 3 / 7 / 14 / 30 dni, dopasowane do wyników; trudne frazy wracają w bieżącej sesji).
 
+**Trudne frazy w sesji:** wracają po ok. 3–5 kartach, z limitem powrotów, żeby sesja się nie zapętliła. **Mikrofon** jest opcjonalny i domyślnie wyłączony; bez głosu TTS naukę można prowadzić tekstowo. Konstrukcje rdzeniowe (25–30) i przykładowe pętle: [CONTENT_PLAN.md](CONTENT_PLAN.md).
+
 ## Zasady oceny i technologii mowy
 - W MVP: **samoocena** („Umiem / Jeszcze nie”) + wzorcowe i alternatywne odpowiedzi.
 - Rozpoznawanie mowy (STT) jest **opcjonalne**; **mikrofon nie może być obowiązkowy**. Transkrypcja **nie jest** wiarygodnym pomiarem jakości wymowy. Proste porównanie tekstów **nie może** być przedstawiane jako inteligentna ocena sensu wypowiedzi.

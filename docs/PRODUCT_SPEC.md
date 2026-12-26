@@ -28,6 +28,18 @@ Dodawanie własnych zdań • edytowanie • wybór kategorii • oznaczanie prz
 ### 7. Inteligentne powtórki
 Trudne frazy wracają podczas bieżącej sesji • indywidualna historia każdej frazy • kolejne powtórki wg stopnia opanowania • harmonogram początkowy **1, 3, 7, 14, 30 dni**, dostosowywany do faktycznych wyników.
 
+## Wymagania utrwalone w Etapie 3 (2026-12-26)
+- **25–30 konstrukcji rdzeniowych**; propozycja w [CONTENT_PLAN.md](CONTENT_PLAN.md).
+- MVP: **minimum 5 scenariuszy rozmów i 5 tematów opinii**.
+- Trudna fraza wraca **po ok. 3–5 kartach**, z zabezpieczeniem przed zapętleniem.
+- Własne frazy można **archiwizować**.
+- **Import i eksport JSON/CSV z walidacją.**
+- Mikrofon **opcjonalny, domyślnie wyłączony**.
+- Bez dostępnego głosu TTS naukę można **kontynuować tekstowo**.
+- Audio-only: **pauza, zatrzymanie i regulacja przerw**.
+- **Brak fałszywego pomiaru czasu mówienia.**
+- **Stabilne identyfikatory i zachowanie historii.**
+
 ## Personalizacja i cele
 Wybór **trzech obszarów życia** (80/20), zmienialny • dzienny cel domyślnie 10–15 min • domyślnie ~10 nowych fraz dziennie • sesje 2/5/10 min • wybór akcentu en-US / en-GB.
 
