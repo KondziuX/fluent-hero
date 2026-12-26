@@ -1,4 +1,4 @@
-/** Tryby treningu. Żaden nie jest jeszcze gotowy — interfejs musi to mówić wprost. */
+/** Tryby treningu. Niegotowe (`available: false`) interfejs musi oznaczać wprost. */
 
 export const TRAINING_MODES = [
   {
@@ -6,30 +6,35 @@ export const TRAINING_MODES = [
     title: 'Fiszki głosowe',
     description: 'Widzisz sytuację po polsku, mówisz po angielsku, odsłuchujesz wzór.',
     stage: 7,
+    available: true,
   },
   {
     slug: 'szybka-reakcja',
     title: 'Szybka reakcja',
     description: 'Nowa sytuacja i kilka sekund na zbudowanie własnego zdania.',
     stage: 8,
+    available: false,
   },
   {
     slug: 'symulacja-rozmowy',
     title: 'Symulacja rozmowy',
     description: 'Rozmówca zadaje pytania, a ty odpowiadasz własnymi słowami.',
     stage: 9,
+    available: false,
   },
   {
     slug: 'wyrazanie-opinii',
     title: 'Wyrażanie opinii',
     description: 'Mówisz 30–120 sekund na temat, uzasadniasz i odpowiadasz na kontrargumenty.',
     stage: 9,
+    available: false,
   },
   {
     slug: 'tryb-audio',
     title: 'Tryb audio',
     description: 'Sesja 2–5 minut bez patrzenia na ekran: słuchasz, mówisz, powtarzasz.',
     stage: 11,
+    available: false,
   },
 ] as const;
 

@@ -1,0 +1,249 @@
+[
+  {
+    "id": "CN-01",
+    "pattern": "I think … because …",
+    "pl": "Myślę, że…, bo…",
+    "markers": [
+      "I think",
+      "because"
+    ]
+  },
+  {
+    "id": "CN-02",
+    "pattern": "I'd say …",
+    "pl": "Powiedziałbym, że…",
+    "markers": [
+      "I'd say"
+    ]
+  },
+  {
+    "id": "CN-03",
+    "pattern": "The thing is, …",
+    "pl": "Rzecz w tym, że…",
+    "markers": [
+      "the thing is"
+    ]
+  },
+  {
+    "id": "CN-04",
+    "pattern": "What I mean is …",
+    "pl": "Chodzi mi o to, że…",
+    "markers": [
+      "what I mean is"
+    ]
+  },
+  {
+    "id": "CN-05",
+    "pattern": "The main reason is that …",
+    "pl": "Główny powód jest taki, że…",
+    "markers": [
+      "main reason is that"
+    ]
+  },
+  {
+    "id": "CN-06",
+    "pattern": "Take … for example.",
+    "pl": "Weź na przykład…",
+    "markers": [
+      "take",
+      "for example"
+    ]
+  },
+  {
+    "id": "CN-07",
+    "pattern": "That's a good point, but …",
+    "pl": "Słuszna uwaga, ale…",
+    "markers": [
+      "that's a good point, but"
+    ]
+  },
+  {
+    "id": "CN-08",
+    "pattern": "I see what you mean, but …",
+    "pl": "Rozumiem, o co ci chodzi, ale…",
+    "markers": [
+      "I see what you mean, but"
+    ]
+  },
+  {
+    "id": "CN-09",
+    "pattern": "I'm not so sure about that.",
+    "pl": "Nie byłbym taki pewien.",
+    "markers": [
+      "I'm not so sure about that"
+    ]
+  },
+  {
+    "id": "CN-10",
+    "pattern": "I'm with you on …",
+    "pl": "Zgadzam się z tobą co do…",
+    "markers": [
+      "I'm with \\w+ on"
+    ]
+  },
+  {
+    "id": "CN-11",
+    "pattern": "That might be true, but at the same time …",
+    "pl": "Może i tak, ale jednocześnie…",
+    "markers": [
+      "that might be true, but at the same time"
+    ]
+  },
+  {
+    "id": "CN-12",
+    "pattern": "It depends on …",
+    "pl": "To zależy od…",
+    "markers": [
+      "depends on"
+    ]
+  },
+  {
+    "id": "CN-13",
+    "pattern": "What do you mean by …?",
+    "pl": "Co masz na myśli, mówiąc…?",
+    "markers": [
+      "do you mean by"
+    ]
+  },
+  {
+    "id": "CN-14",
+    "pattern": "How come …?",
+    "pl": "Jak to, że…?",
+    "markers": [
+      "how come"
+    ]
+  },
+  {
+    "id": "CN-15",
+    "pattern": "So what you're saying is …?",
+    "pl": "Czyli mówisz, że…?",
+    "markers": [
+      "so what you're saying is"
+    ]
+  },
+  {
+    "id": "CN-16",
+    "pattern": "What was … like?",
+    "pl": "Jak było (z)…?",
+    "markers": [
+      "what (?:was|were)",
+      "like"
+    ]
+  },
+  {
+    "id": "CN-17",
+    "pattern": "That sounds …",
+    "pl": "To brzmi…",
+    "markers": [
+      "that sounds"
+    ]
+  },
+  {
+    "id": "CN-18",
+    "pattern": "Speaking of …, …",
+    "pl": "À propos…, …",
+    "markers": [
+      "speaking of"
+    ]
+  },
+  {
+    "id": "CN-19",
+    "pattern": "I used to …",
+    "pl": "Kiedyś (regularnie)…",
+    "markers": [
+      "used to"
+    ]
+  },
+  {
+    "id": "CN-20",
+    "pattern": "I ended up …ing",
+    "pl": "Skończyło się na tym, że…",
+    "markers": [
+      "ended up \\w+ing"
+    ]
+  },
+  {
+    "id": "CN-21",
+    "pattern": "I was about to … when …",
+    "pl": "Już miałem…, kiedy…",
+    "markers": [
+      "I was (?:just )?about to",
+      "when"
+    ]
+  },
+  {
+    "id": "CN-22",
+    "pattern": "I've been …ing for …",
+    "pl": "Od… (robię coś)",
+    "markers": [
+      "I've been \\w+ing",
+      "for"
+    ]
+  },
+  {
+    "id": "CN-23",
+    "pattern": "I'm thinking of …ing",
+    "pl": "Myślę o tym, żeby…",
+    "markers": [
+      "I'm thinking of \\w+ing"
+    ]
+  },
+  {
+    "id": "CN-24",
+    "pattern": "I'd rather … than …",
+    "pl": "Wolę… niż…",
+    "markers": [
+      "I'd rather",
+      "than"
+    ]
+  },
+  {
+    "id": "CN-25",
+    "pattern": "I'm more into …",
+    "pl": "Bardziej kręci mnie…",
+    "markers": [
+      "I'm more into"
+    ]
+  },
+  {
+    "id": "CN-26",
+    "pattern": "Why don't we …?",
+    "pl": "Może byśmy…?",
+    "markers": [
+      "why don't we"
+    ]
+  },
+  {
+    "id": "CN-27",
+    "pattern": "Would it work if …?",
+    "pl": "Czy by pasowało, gdyby…?",
+    "markers": [
+      "would it work if"
+    ]
+  },
+  {
+    "id": "CN-28",
+    "pattern": "I'm having trouble …ing",
+    "pl": "Mam kłopot z…",
+    "markers": [
+      "I'm having trouble \\w+ing"
+    ]
+  },
+  {
+    "id": "CN-29",
+    "pattern": "If I were you, I'd …",
+    "pl": "Na twoim miejscu…",
+    "markers": [
+      "if I were you, I'd"
+    ]
+  },
+  {
+    "id": "CN-30",
+    "pattern": "If I had …, I'd …",
+    "pl": "Gdybym miał…, to bym…",
+    "markers": [
+      "if I had",
+      "I'd"
+    ]
+  }
+]

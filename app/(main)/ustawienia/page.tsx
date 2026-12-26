@@ -2,11 +2,11 @@ import { SignOutButton } from '@clerk/nextjs';
 import { currentUser } from '@clerk/nextjs/server';
 import { Panel, Screen, SoonBadge } from '@/components/screen';
 import { Button } from '@/components/ui/button';
+import { VoiceSettings } from '@/features/voice/voice-settings';
 
 const UPCOMING = [
   'Dzienny cel i liczba nowych fraz',
   'Trzy obszary życia (80/20)',
-  'Głos, akcent i tempo odtwarzania',
   'Limit czasu w szybkiej reakcji',
 ];
 
@@ -15,6 +15,8 @@ export default async function SettingsPage() {
 
   return (
     <Screen title="Ustawienia">
+      <VoiceSettings />
+
       <Panel>
         <h2 className="text-xl font-bold">Konto</h2>
         <p className="break-all text-muted-foreground">
