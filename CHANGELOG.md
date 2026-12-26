@@ -2,6 +2,9 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Etap 3B — przygotowanie (2026-12-26)
+- docs: `BASELINE_PRZYGOTOWANIE.md` — zabezpieczenia przed baseline, backup `pg_dump`, test dostępu, kolejność. Baseline niewykonany.
+
 ## Etap 3A zakończony (2026-12-26)
 - content: poprawki PH-0002, 0029, 0036, 0040, 0042, 0047, 0059 (właściciel) oraz 0020, 0046, 0050 (przegląd rozbieżności); partia 01 = `approved`.
 

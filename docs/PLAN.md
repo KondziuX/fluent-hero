@@ -35,6 +35,7 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mieć testy Vitest dla logiki, (3) przechodzić `typecheck`, `npm test` i `eslint` **bez nowych błędów i ostrzeżeń** (plik nowy = 0 uwag), (4) nie używać `any`, (5) pobierać `userId` tylko z `auth()`. Wyjątek dotyczy wyłącznie starego kodu wymienionego wyżej.
 
 ## Pozostałe zadania techniczne
+- **Teraz:** przygotowanie do baseline krok po kroku wg [BASELINE_PRZYGOTOWANIE.md](BASELINE_PRZYGOTOWANIE.md); zaczynamy od A1.
 - Treść: partia 01 zatwierdzona; kolejne partie (do 200) w Etapie 13 lub na wyraźną prośbę.
 - Etap 3B: wykonanie [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) — każdy krok z bazą za osobną zgodą; najpierw otwarte kwestie bezpieczeństwa nr 1 i 6. **Przed baseline obowiązkowy niezależny `pg_dump`.**
 - Migracja `middleware.ts` → `proxy.ts` (ostrzeżenie Next 16).
