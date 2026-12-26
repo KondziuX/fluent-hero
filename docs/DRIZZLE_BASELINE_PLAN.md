@@ -39,7 +39,7 @@ To hipoteza do sprawdzenia introspekcją. **Domyślne rozwiązanie: dopasować n
 
 ### Krok 0 — warunki wstępne
 - `ALLOWED_DB_HOSTS` ustawione (robi właściciel); efektywny host = endpoint dev-2.0.
-- **Niezależna kopia**: `pg_dump --format=custom` (narzędzia ≥ wersji serwera, PostgreSQL 17) poza repozytorium i poza kontem Neon, sprawdzona `pg_restore --list`. Gałąź Neon nie jest niezależną kopią. Na dev-2.0 wystarczy świeża gałąź Neon; przed produkcją `pg_dump` jest obowiązkowy.
+- **Niezależna kopia**: `pg_dump --format=custom` (narzędzia ≥ wersji serwera, PostgreSQL 17) poza repozytorium i poza kontem Neon, sprawdzona `pg_restore --list`. Gałąź Neon nie jest niezależną kopią. **Decyzja właściciela: `pg_dump` jest obowiązkowy przed wykonaniem baseline** — także na dev-2.0 (gałąź Neon to tylko dodatek). Bez sprawdzonego pliku kopii krok 4 się nie odbywa.
 - Świeża gałąź Neon z dev-2.0 jako poligon.
 
 ### Krok 1 — introspekcja (tylko odczyt)

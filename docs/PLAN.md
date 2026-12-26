@@ -12,7 +12,7 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 | 1b | Aktualizacje bezpieczeństwa (Clerk, Next, Drizzle, Zod, `npm audit fix` bez `--force`) | ✅ zrobione |
 | 1c | Naprawa uruchamiania lokalnego (`-H localhost`), skrypt `lint` | ✅ zrobione |
 | **2** | Clean code, infrastruktura testowa, dokumentacja | ✅ **zatwierdzony przez właściciela** z udokumentowanymi wyjątkami (stary kod, ESLint) |
-| **3** | 3A: struktura treści ([CONTENT_PLAN.md](CONTENT_PLAN.md)) • 3B: baseline Drizzle ([DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md)) | 🔄 **rozpoczęty**: 3A czeka na akceptację; 3B ma plan, **baseline niewykonany i niezweryfikowany** |
+| **3** | 3A: struktura treści ([CONTENT_PLAN.md](CONTENT_PLAN.md)) • 3B: baseline Drizzle ([DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md)) | 🔄 **rozpoczęty**: 3A **zatwierdzony**, partia 01 (60 fraz) czeka na ocenę; 3B ma plan, **baseline niewykonany i niezweryfikowany** |
 | 4 | Szkielet 2.0: ciemny motyw, dolna nawigacja, PWA, ukrycie serc/sklepu/rankingu/misji/blokad w UI | |
 | 5 | Model treści (migracje addytywne) + idempotentny import ~30 fraz z `data/flashcards.ts` | |
 | 6 | Głos: TTS, wybór głosu, tempo, Ustawienia | |
@@ -35,8 +35,8 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mieć testy Vitest dla logiki, (3) przechodzić `typecheck`, `npm test` i `eslint` **bez nowych błędów i ostrzeżeń** (plik nowy = 0 uwag), (4) nie używać `any`, (5) pobierać `userId` tylko z `auth()`. Wyjątek dotyczy wyłącznie starego kodu wymienionego wyżej.
 
 ## Pozostałe zadania techniczne
-- Etap 3A: akceptacja kategorii, konstrukcji i parametrów; potem pierwsza partia 60 fraz.
-- Etap 3B: wykonanie [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) — każdy krok z bazą za osobną zgodą; najpierw otwarte kwestie bezpieczeństwa nr 1 i 6.
+- Etap 3A: struktura zatwierdzona. Ocena partii 01 (`content/phrases/batch-01.md`), poprawki, potem kolejne partie do 200.
+- Etap 3B: wykonanie [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) — każdy krok z bazą za osobną zgodą; najpierw otwarte kwestie bezpieczeństwa nr 1 i 6. **Przed baseline obowiązkowy niezależny `pg_dump`.**
 - Migracja `middleware.ts` → `proxy.ts` (ostrzeżenie Next 16).
 - Ustawienie `turbopack.root` (ostrzeżenie o lockfile w katalogu nadrzędnym).
 - Neutralizacja/usunięcie jednorazowych skryptów `db/clear-old-progress.ts`, `db/update-*.ts`, `db/migrate-lesson-progress.ts` po Etapie 5 (za zgodą).

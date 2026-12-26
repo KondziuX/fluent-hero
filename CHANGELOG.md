@@ -2,6 +2,11 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Partia 01 fraz (2026-12-26)
+- Etap 3A zatwierdzony; dodatkowo: 70/30 konfigurowalne, pełny harmonogram SRS w pętlach, `pg_dump` obowiązkowy przed baseline.
+- content: 60 fraz B1/B2 (`content/phrases/batch-01.json` i `.md`), status `review`.
+- feat(content): schemat Zod i testy treści (`lib/content-schema.ts`).
+
 ## Etap 3 — rozpoczęty (2026-12-26)
 - docs: `CONTENT_PLAN.md` — kategorie, 30 konstrukcji, struktura frazy, 5 pętli, 5 scenariuszy, 6 tematów opinii (do akceptacji).
 - docs: `DRIZZLE_BASELINE_PLAN.md` — plan baseline oparty na zainstalowanym migratorze (niewykonany).

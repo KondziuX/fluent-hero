@@ -1,0 +1,1927 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-01",
+  "status": "review",
+  "phrases": [
+    {
+      "publicId": "PH-0001",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-01",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Dyskusja ze znajomymi o czterodniowym tygodniu pracy.",
+      "pl": "Myślę, że czterodniowy tydzień pracy ma sens, bo ludzie mniej się wypalają.",
+      "en": "I think a four-day week makes sense because people don't burn out so fast.",
+      "alternatives": [
+        "I think a four-day week is a good idea because people would be less worn out."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Myślę, że warto uczyć się gotować, bo to oszczędza mnóstwo pieniędzy.",
+          "en": "I think it's worth learning to cook because it saves you a ton of money."
+        },
+        {
+          "pl": "Myślę, że to może poczekać do jutra, bo dziś i tak nikt nie odpisze.",
+          "en": "I think this can wait until tomorrow because nobody's going to reply today anyway."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, czy szkoła powinna zaczynać się później, i dlaczego.",
+        "sampleAnswer": "I think school should start later because teenagers are half asleep at eight."
+      },
+      "quickReaction": {
+        "question": "Would you support a four-day working week?",
+        "sampleAnswer": "Definitely. I think we'd get just as much done because we'd waste less time in meetings."
+      }
+    },
+    {
+      "publicId": "PH-0002",
+      "legacyId": null,
+      "categoryId": "PRA",
+      "constructionId": "CN-01",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Spotkanie zespołu: co poprawić w sklepie internetowym.",
+      "pl": "Myślę, że powinniśmy najpierw poprawić koszyk, bo tam tracimy klientów.",
+      "en": "I think we should fix the checkout first because that's where we're losing people.",
+      "alternatives": [
+        "I think the checkout should come first because that's where customers drop off."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Myślę, że nie warto teraz obniżać cen, bo i tak mamy małą marżę.",
+          "en": "I think we shouldn't cut prices right now because our margin's already thin."
+        },
+        {
+          "pl": "Myślę, że przyda nam się ktoś do obsługi klienta, bo nie wyrabiamy.",
+          "en": "I think we need someone on customer support because we can't keep up."
+        }
+      ],
+      "transferExercise": {
+        "task": "Zaproponuj, żeby spotkania były krótsze, i uzasadnij.",
+        "sampleAnswer": "I think our meetings should be shorter because half the time we just repeat ourselves."
+      },
+      "quickReaction": {
+        "question": "What should we work on next month?",
+        "sampleAnswer": "I think we should focus on returns because that's what people complain about most."
+      }
+    },
+    {
+      "publicId": "PH-0003",
+      "legacyId": null,
+      "categoryId": "PRA",
+      "constructionId": "CN-02",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Szef pyta, ile zajmie przygotowanie nowej oferty.",
+      "pl": "Powiedziałbym, że zajmie to jakieś trzy dni, może cztery.",
+      "en": "I'd say it'll take about three days, maybe four.",
+      "alternatives": [
+        "I'd say we're looking at three or four days."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Powiedziałbym, że połowa zamówień przychodzi z telefonów.",
+          "en": "I'd say half of our orders come from phones."
+        },
+        {
+          "pl": "Powiedziałbym, że to raczej problem z komunikacją niż z ludźmi.",
+          "en": "I'd say it's more of a communication problem than a people problem."
+        }
+      ],
+      "transferExercise": {
+        "task": "Oszacuj, ile osób przyjdzie na firmowe spotkanie.",
+        "sampleAnswer": "I'd say around thirty people will turn up."
+      },
+      "quickReaction": {
+        "question": "How long do you need to get this done?",
+        "sampleAnswer": "Honestly, I'd say a week if nothing else comes up."
+      }
+    },
+    {
+      "publicId": "PH-0004",
+      "legacyId": null,
+      "categoryId": "TEC",
+      "constructionId": "CN-02",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Znajomy pyta o twoją opinię na temat serialu.",
+      "pl": "Powiedziałbym, że pierwszy sezon jest świetny, ale potem robi się przeciętnie.",
+      "en": "I'd say the first season's brilliant, but after that it gets a bit average.",
+      "alternatives": [
+        "I'd say it starts really strong and then kind of loses steam."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Powiedziałbym, że to jeden z lepszych podcastów, jakich słuchałem.",
+          "en": "I'd say it's one of the better podcasts I've listened to."
+        },
+        {
+          "pl": "Powiedziałbym, że większość ludzi nie zauważy różnicy.",
+          "en": "I'd say most people wouldn't even notice the difference."
+        }
+      ],
+      "transferExercise": {
+        "task": "Oceń ostrożnie aplikację, z której korzystasz.",
+        "sampleAnswer": "I'd say it's useful, but the free version is pretty limited."
+      },
+      "quickReaction": {
+        "question": "Is that new phone worth the money?",
+        "sampleAnswer": "I'd say not really, unless you care a lot about the camera."
+      }
+    },
+    {
+      "publicId": "PH-0005",
+      "legacyId": null,
+      "categoryId": "PRO",
+      "constructionId": "CN-03",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Kolega prosi o pomoc dzisiaj, a ty masz pilny termin.",
+      "pl": "Chętnie bym pomógł, ale rzecz w tym, że muszę to oddać przed piątą.",
+      "en": "I'd love to help, but the thing is, I've got to hand this in by five.",
+      "alternatives": [
+        "The thing is, I'm up against a five o'clock deadline."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Rzecz w tym, że nie mam paragonu.",
+          "en": "The thing is, I don't have the receipt anymore."
+        },
+        {
+          "pl": "Rzecz w tym, że nikt nam o tym wcześniej nie powiedział.",
+          "en": "The thing is, nobody told us about this until now."
+        }
+      ],
+      "transferExercise": {
+        "task": "Odmów wyjścia wieczorem i wyjaśnij przeszkodę.",
+        "sampleAnswer": "Sounds fun, but the thing is, I have to be up at six."
+      },
+      "quickReaction": {
+        "question": "Can you take this one off my hands?",
+        "sampleAnswer": "I wish I could. The thing is, I'm already behind on my own stuff."
+      }
+    },
+    {
+      "publicId": "PH-0006",
+      "legacyId": null,
+      "categoryId": "ST",
+      "constructionId": "CN-03",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Znajomy pyta, czemu dawno nie było cię na siłowni.",
+      "pl": "Rzecz w tym, że po pracy po prostu nie mam już siły.",
+      "en": "The thing is, I'm just wiped out after work.",
+      "alternatives": [
+        "The thing is, by the time I finish work, I've got no energy left."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Rzecz w tym, że nie znam tam nikogo.",
+          "en": "The thing is, I don't really know anyone there."
+        },
+        {
+          "pl": "Rzecz w tym, że ciągle to przekładam.",
+          "en": "The thing is, I keep putting it off."
+        }
+      ],
+      "transferExercise": {
+        "task": "Wyjaśnij, czemu jeszcze nie obejrzałeś polecanego filmu.",
+        "sampleAnswer": "The thing is, I never have two free hours in a row."
+      },
+      "quickReaction": {
+        "question": "Why don't you join us on Saturdays anymore?",
+        "sampleAnswer": "The thing is, weekends are the only time I get to see my family."
+      }
+    },
+    {
+      "publicId": "PH-0007",
+      "legacyId": null,
+      "categoryId": "TEL",
+      "constructionId": "CN-04",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Przez telefon rozmówca myśli, że chcesz anulować zamówienie.",
+      "pl": "Chodzi mi o to, że chcę zmienić adres, a nie anulować zamówienie.",
+      "en": "What I mean is, I want to change the address, not cancel the order.",
+      "alternatives": [
+        "No, sorry, what I mean is I just need a different delivery address."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Chodzi mi o to, że nikt mi nie potwierdził tej godziny.",
+          "en": "What I mean is, nobody actually confirmed that time with me."
+        },
+        {
+          "pl": "Chodzi mi o to, że potrzebuję tego przed weekendem.",
+          "en": "What I mean is, I need it before the weekend."
+        }
+      ],
+      "transferExercise": {
+        "task": "Doprecyzuj, że chodzi o przesunięcie wizyty, nie o rezygnację.",
+        "sampleAnswer": "What I mean is, can we move it, not drop it altogether?"
+      },
+      "quickReaction": {
+        "question": "So you'd like a refund, is that right?",
+        "sampleAnswer": "Not quite. What I mean is, I'd like the same item in a different size."
+      }
+    },
+    {
+      "publicId": "PH-0008",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-04",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Ktoś uznał, że jesteś przeciwny technologii w szkołach.",
+      "pl": "Nie mówię, żeby zakazać telefonów. Chodzi mi o to, że potrzebne są jasne zasady.",
+      "en": "I'm not saying ban phones. What I mean is, we need some clear rules.",
+      "alternatives": [
+        "That's not quite what I'm saying. What I mean is there should be limits."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Chodzi mi o to, że pieniądze pomagają, ale to nie wszystko.",
+          "en": "What I mean is, money helps, but it isn't everything."
+        },
+        {
+          "pl": "Chodzi mi o to, że każdy uczy się w innym tempie.",
+          "en": "What I mean is, everyone learns at their own pace."
+        }
+      ],
+      "transferExercise": {
+        "task": "Doprecyzuj opinię o pracy zdalnej, którą ktoś źle zrozumiał.",
+        "sampleAnswer": "What I mean is, it works well if people actually talk to each other."
+      },
+      "quickReaction": {
+        "question": "So you think social media is just bad?",
+        "sampleAnswer": "No, what I mean is, it's easy to lose track of time on it."
+      }
+    },
+    {
+      "publicId": "PH-0009",
+      "legacyId": null,
+      "categoryId": "PRO",
+      "constructionId": "CN-05",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Tłumaczysz klientowi opóźnienie dostawy.",
+      "pl": "Główny powód jest taki, że nasz dostawca wysłał towar z tygodniowym poślizgiem.",
+      "en": "The main reason is that our supplier shipped a week late.",
+      "alternatives": [
+        "It's mainly because our supplier was a week behind."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Główny powód jest taki, że nie mamy tego na stanie.",
+          "en": "The main reason is that we're out of stock."
+        },
+        {
+          "pl": "Główny powód jest taki, że poprzedni system ciągle się zawieszał.",
+          "en": "The main reason is that the old system kept crashing."
+        }
+      ],
+      "transferExercise": {
+        "task": "Wyjaśnij, dlaczego podnieśliście ceny.",
+        "sampleAnswer": "The main reason is that shipping costs have gone up a lot."
+      },
+      "quickReaction": {
+        "question": "Why did sales drop last month?",
+        "sampleAnswer": "The main reason is that we stopped running ads for two weeks."
+      }
+    },
+    {
+      "publicId": "PH-0010",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-05",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Uzasadniasz, czemu ludzie wolą kupować przez internet.",
+      "pl": "Główny powód jest chyba taki, że nikt nie chce tracić soboty na chodzenie po sklepach.",
+      "en": "I'd guess the main reason is that nobody wants to waste their Saturday going round shops.",
+      "alternatives": [
+        "The main reason is probably that people don't want to spend their weekend shopping."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Główny powód jest taki, że to po prostu wygodniejsze.",
+          "en": "The main reason is that it's just more convenient."
+        },
+        {
+          "pl": "Główny powód jest taki, że ludzie nie ufają reklamom.",
+          "en": "The main reason is that people don't trust adverts anymore."
+        }
+      ],
+      "transferExercise": {
+        "task": "Uzasadnij, dlaczego ludzie przeprowadzają się do dużych miast.",
+        "sampleAnswer": "The main reason is that that's where the better-paid jobs are."
+      },
+      "quickReaction": {
+        "question": "Why do you think people change jobs so often now?",
+        "sampleAnswer": "The main reason is that switching is often the only way to get a decent raise."
+      }
+    },
+    {
+      "publicId": "PH-0011",
+      "legacyId": null,
+      "categoryId": "HIS",
+      "constructionId": "CN-06",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Bronisz tezy, że małe zmiany naprawdę działają.",
+      "pl": "Weź na przykład mnie: zacząłem chodzić pieszo do pracy i śpię dużo lepiej.",
+      "en": "Take me, for example. I started walking to work and I sleep way better.",
+      "alternatives": [
+        "Take me, for example: ever since I started walking to work, I've been sleeping much better."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Weź na przykład Danię, gdzie wszyscy jeżdżą rowerami.",
+          "en": "Take Denmark, for example, where everyone cycles."
+        },
+        {
+          "pl": "Weź na przykład zakupy spożywcze, które można zamówić w pięć minut.",
+          "en": "Take grocery shopping, for example. You can do it in five minutes."
+        }
+      ],
+      "transferExercise": {
+        "task": "Podaj przykład na to, że nigdy nie jest za późno na naukę.",
+        "sampleAnswer": "Take my mum, for example. She learned to swim at fifty."
+      },
+      "quickReaction": {
+        "question": "Do small habits really make a difference?",
+        "sampleAnswer": "They do. Take reading, for example: ten pages a day adds up to a lot of books."
+      }
+    },
+    {
+      "publicId": "PH-0012",
+      "legacyId": null,
+      "categoryId": "HIS",
+      "constructionId": "CN-06",
+      "level": "B2",
+      "speechAct": "reaction",
+      "situation": "Ktoś mówi, że podróże uczą cierpliwości, a ty podchwytujesz to anegdotą.",
+      "pl": "O tak. Weź na przykład mój ostatni lot: siedzieliśmy sześć godzin na lotnisku i nikt nic nie wiedział.",
+      "en": "Oh, totally. Take my last flight, for example. We were stuck at the airport for six hours and nobody had a clue.",
+      "alternatives": [
+        "Take my last flight: six hours stuck at the airport with no information whatsoever."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Weź na przykład moją pierwszą pracę, gdzie nikt niczego mi nie tłumaczył.",
+          "en": "Take my first job, for example, where nobody explained anything."
+        },
+        {
+          "pl": "Weź na przykład zeszły tydzień, kiedy zepsuł mi się samochód.",
+          "en": "Take last week, for example, when my car broke down."
+        }
+      ],
+      "transferExercise": {
+        "task": "Zilustruj przykładem z życia tezę, że plany rzadko wychodzą.",
+        "sampleAnswer": "Take last summer, for example. It rained every single day of our beach holiday."
+      },
+      "quickReaction": {
+        "question": "Has travelling ever tested your patience?",
+        "sampleAnswer": "Oh, all the time. Take our trip to Rome, for example, when they lost both our bags."
+      }
+    },
+    {
+      "publicId": "PH-0013",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-07",
+      "level": "B1",
+      "speechAct": "reaction",
+      "situation": "Rozmówca argumentuje, że praca z domu szkodzi integracji.",
+      "pl": "Słuszna uwaga, ale dwa dni w biurze mogłyby to załatwić.",
+      "en": "That's a good point, but a couple of days in the office could sort that out.",
+      "alternatives": [
+        "Fair point, but two office days a week would probably fix it."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Słuszna uwaga, ale nie każdy może sobie na to pozwolić.",
+          "en": "That's a good point, but not everyone can afford it."
+        },
+        {
+          "pl": "Słuszna uwaga, ale zapominasz o czasie dojazdu.",
+          "en": "That's a good point, but you're forgetting about the commute."
+        }
+      ],
+      "transferExercise": {
+        "task": "Uznaj argument o kosztach i dodaj swój kontrargument.",
+        "sampleAnswer": "That's a good point, but cheap stuff often ends up costing more."
+      },
+      "quickReaction": {
+        "question": "Don't you think people get lazy working from home?",
+        "sampleAnswer": "That's a good point, but I've seen plenty of people do nothing in the office too."
+      }
+    },
+    {
+      "publicId": "PH-0014",
+      "legacyId": null,
+      "categoryId": "PRA",
+      "constructionId": "CN-07",
+      "level": "B2",
+      "speechAct": "reaction",
+      "situation": "Współpracownik ostrzega, że darmowa dostawa zje zysk.",
+      "pl": "Słuszna uwaga, ale moglibyśmy ją dać tylko przy większych zamówieniach.",
+      "en": "That's a good point, but we could only offer it on bigger orders.",
+      "alternatives": [
+        "You've got a point there, but what if it only applied above a certain amount?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Słuszna uwaga, ale najpierw to przetestujmy.",
+          "en": "That's a good point, but let's test it first."
+        },
+        {
+          "pl": "Słuszna uwaga, ale konkurencja już to robi.",
+          "en": "That's a good point, but our competitors are already doing it."
+        }
+      ],
+      "transferExercise": {
+        "task": "Uznaj obawę o termin i zaproponuj wyjście.",
+        "sampleAnswer": "That's a good point, but we could launch a simpler version first."
+      },
+      "quickReaction": {
+        "question": "Isn't it too risky to change the website before Christmas?",
+        "sampleAnswer": "That's a good point, but the current one is costing us sales every day."
+      }
+    },
+    {
+      "publicId": "PH-0015",
+      "legacyId": null,
+      "categoryId": "REL",
+      "constructionId": "CN-08",
+      "level": "B1",
+      "speechAct": "reaction",
+      "situation": "Partner uważa, że powinniście spędzać każdy weekend z rodziną.",
+      "pl": "Rozumiem, o co ci chodzi, ale potrzebuję też czasu tylko dla nas.",
+      "en": "I see what you mean, but I need some time for just the two of us as well.",
+      "alternatives": [
+        "I get where you're coming from, but I'd like some weekends to ourselves."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Rozumiem, o co ci chodzi, ale on naprawdę się starał.",
+          "en": "I see what you mean, but he really did try."
+        },
+        {
+          "pl": "Rozumiem, o co ci chodzi, ale mogłeś mi powiedzieć wcześniej.",
+          "en": "I see what you mean, but you could've told me earlier."
+        }
+      ],
+      "transferExercise": {
+        "task": "Nie zgódź się łagodnie z przyjacielem, który radzi ci się nie przejmować.",
+        "sampleAnswer": "I see what you mean, but it's not that easy to just switch off."
+      },
+      "quickReaction": {
+        "question": "Don't you think you're overreacting a bit?",
+        "sampleAnswer": "I see what you mean, but it's the third time this has happened."
+      }
+    },
+    {
+      "publicId": "PH-0016",
+      "legacyId": null,
+      "categoryId": "PRA",
+      "constructionId": "CN-08",
+      "level": "B2",
+      "speechAct": "reaction",
+      "situation": "Szef chce przyspieszyć premierę o dwa tygodnie.",
+      "pl": "Rozumiem, o co panu chodzi, ale wtedy nie zdążymy niczego porządnie przetestować.",
+      "en": "I see what you mean, but that wouldn't leave us any time to test it properly.",
+      "alternatives": [
+        "I see where you're coming from, but we'd be skipping testing altogether."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Rozumiem, o co ci chodzi, ale klient prosił o coś innego.",
+          "en": "I see what you mean, but that's not what the client asked for."
+        },
+        {
+          "pl": "Rozumiem, o co ci chodzi, ale to by nas za dużo kosztowało.",
+          "en": "I see what you mean, but that'd cost us too much."
+        }
+      ],
+      "transferExercise": {
+        "task": "Grzecznie sprzeciw się pomysłowi dodatkowego spotkania.",
+        "sampleAnswer": "I see what you mean, but couldn't we cover that in an email?"
+      },
+      "quickReaction": {
+        "question": "Can't we just hire a freelancer and be done with it?",
+        "sampleAnswer": "I see what you mean, but it'd take them a week just to get up to speed."
+      }
+    },
+    {
+      "publicId": "PH-0017",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-09",
+      "level": "B1",
+      "speechAct": "reaction",
+      "situation": "Znajomy twierdzi, że za kilka lat nikt nie będzie czytał książek.",
+      "pl": "Nie byłbym taki pewien. Sporo osób nadal woli papier.",
+      "en": "I'm not so sure about that. Loads of people still prefer paper.",
+      "alternatives": [
+        "Hmm, I don't know about that. Plenty of people still love real books."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Nie byłbym taki pewien, czy to się opłaca.",
+          "en": "I'm not so sure it's worth it."
+        },
+        {
+          "pl": "Nie byłbym taki pewien, czy on to naprawdę powiedział.",
+          "en": "I'm not so sure he actually said that."
+        }
+      ],
+      "transferExercise": {
+        "task": "Podważ tezę, że młodzi nie chcą pracować.",
+        "sampleAnswer": "I'm not so sure about that. I think they just won't put up with bad bosses."
+      },
+      "quickReaction": {
+        "question": "Money can buy happiness, don't you think?",
+        "sampleAnswer": "I'm not so sure about that. It buys comfort, but that's not quite the same."
+      }
+    },
+    {
+      "publicId": "PH-0018",
+      "legacyId": null,
+      "categoryId": "ST",
+      "constructionId": "CN-09",
+      "level": "B1",
+      "speechAct": "reaction",
+      "situation": "Kolega przekonuje, że w weekend na pewno będzie ładnie.",
+      "pl": "Nie byłbym taki pewien. Ostatnio prognozy ciągle się mylą.",
+      "en": "I'm not so sure about that. The forecast's been all over the place lately.",
+      "alternatives": [
+        "I wouldn't count on it. They keep getting the forecast wrong."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Nie byłbym taki pewien, czy sklep będzie otwarty.",
+          "en": "I'm not so sure the shop'll be open."
+        },
+        {
+          "pl": "Nie byłbym taki pewien, że zdążymy.",
+          "en": "I'm not so sure we'll make it."
+        }
+      ],
+      "transferExercise": {
+        "task": "Wyraź wątpliwość, że korki będą dziś małe.",
+        "sampleAnswer": "I'm not so sure about that. It's Friday, everyone's leaving town."
+      },
+      "quickReaction": {
+        "question": "The match tonight should be an easy win, right?",
+        "sampleAnswer": "I'm not so sure about that. They haven't been playing great recently."
+      }
+    },
+    {
+      "publicId": "PH-0019",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-10",
+      "level": "B2",
+      "speechAct": "reaction",
+      "situation": "W dyskusji o szkole zgadzasz się z częścią o zadaniach domowych.",
+      "pl": "Zgadzam się z tobą co do zadań domowych, dzieci mają ich zdecydowanie za dużo.",
+      "en": "I'm with you on the homework thing. Kids get way too much of it.",
+      "alternatives": [
+        "I totally agree with you about homework. It's far too much."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Zgadzam się z tobą co do hałasu, nie dałbym rady tam mieszkać.",
+          "en": "I'm with you on the noise. I couldn't live there."
+        },
+        {
+          "pl": "Zgadzam się z tobą w tej sprawie.",
+          "en": "I'm with you on that one."
+        }
+      ],
+      "transferExercise": {
+        "task": "Zgódź się częściowo z kimś, kto krytykuje reklamy.",
+        "sampleAnswer": "I'm with you on the pop-ups, but some ads are actually quite clever."
+      },
+      "quickReaction": {
+        "question": "Public transport should be free, shouldn't it?",
+        "sampleAnswer": "I'm with you on making it cheaper, but free might be a stretch."
+      }
+    },
+    {
+      "publicId": "PH-0020",
+      "legacyId": null,
+      "categoryId": "PRA",
+      "constructionId": "CN-10",
+      "level": "B2",
+      "speechAct": "reaction",
+      "situation": "Na zebraniu popierasz pomysł koleżanki, by uprościć formularz.",
+      "pl": "Zgadzam się z Anią co do formularza, jest po prostu za długi.",
+      "en": "I'm with Anna on the sign-up form. It's just too long.",
+      "alternatives": [
+        "I'm with you on that, Anna. The form's way too long."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Zgadzam się z tobą co do terminu, jest nierealny.",
+          "en": "I'm with you on the deadline. It's not realistic."
+        },
+        {
+          "pl": "Zgadzam się z tobą, że trzeba to najpierw policzyć.",
+          "en": "I'm with you on running the numbers first."
+        }
+      ],
+      "transferExercise": {
+        "task": "Poprzyj propozycję, żeby nie dzwonić do klientów wieczorem.",
+        "sampleAnswer": "I'm with you on that. Nobody wants a sales call at eight p.m."
+      },
+      "quickReaction": {
+        "question": "Should we drop the old product line?",
+        "sampleAnswer": "I'm with you on cutting the slow sellers, but I'd keep the classics."
+      }
+    },
+    {
+      "publicId": "PH-0021",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-11",
+      "level": "B2",
+      "speechAct": "reaction",
+      "situation": "Rozmówca mówi, że AI ułatwi wszystkim pracę.",
+      "pl": "Może i tak, ale jednocześnie część ludzi ją po prostu straci.",
+      "en": "That might be true, but at the same time some people are just going to lose their jobs.",
+      "alternatives": [
+        "Maybe so, but at the same time, some jobs will simply disappear."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Może i tak, ale jednocześnie trzeba czasem odpocząć.",
+          "en": "That might be true, but at the same time you need a break now and then."
+        },
+        {
+          "pl": "Może i tak, ale jednocześnie to nie rozwiązuje problemu.",
+          "en": "That might be true, but at the same time it doesn't solve anything."
+        }
+      ],
+      "transferExercise": {
+        "task": "Przyznaj, że duże miasto daje możliwości, i dodaj drugą stronę.",
+        "sampleAnswer": "That might be true, but at the same time you pay a fortune to live there."
+      },
+      "quickReaction": {
+        "question": "Online courses are as good as real classes, aren't they?",
+        "sampleAnswer": "That might be true for some people, but at the same time it's really easy to give up."
+      }
+    },
+    {
+      "publicId": "PH-0022",
+      "legacyId": null,
+      "categoryId": "REL",
+      "constructionId": "CN-11",
+      "level": "B2",
+      "speechAct": "reaction",
+      "situation": "Przyjaciółka broni kogoś, kto zawsze mówi brutalnie szczerze.",
+      "pl": "Może i tak, ale jednocześnie można być szczerym i nie być niemiłym.",
+      "en": "That might be true, but at the same time you can be honest without being rude.",
+      "alternatives": [
+        "Fair enough, but at the same time, being honest doesn't mean being harsh."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Może i tak, ale jednocześnie on ma prawo być zły.",
+          "en": "That might be true, but at the same time he's got every right to be upset."
+        },
+        {
+          "pl": "Może i tak, ale jednocześnie nie możesz ciągle ustępować.",
+          "en": "That might be true, but at the same time you can't always be the one who gives in."
+        }
+      ],
+      "transferExercise": {
+        "task": "Przyznaj rację i dodaj zastrzeżenie o pożyczaniu pieniędzy znajomym.",
+        "sampleAnswer": "That might be true, but at the same time money can really wreck a friendship."
+      },
+      "quickReaction": {
+        "question": "Friends should always tell each other everything, right?",
+        "sampleAnswer": "That might be nice in theory, but at the same time everyone needs a bit of privacy."
+      }
+    },
+    {
+      "publicId": "PH-0023",
+      "legacyId": null,
+      "categoryId": "POD",
+      "constructionId": "CN-12",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Znajomy pyta, czy lepiej lecieć, czy jechać nad morze.",
+      "pl": "To zależy od tego, ile mamy bagażu i czy chcemy się zatrzymywać po drodze.",
+      "en": "It depends on how much stuff we're taking and whether we want to stop on the way.",
+      "alternatives": [
+        "Depends how much we're packing and if we fancy stopping along the way."
+      ],
+      "transferExamples": [
+        {
+          "pl": "To zależy od budżetu.",
+          "en": "It depends on the budget."
+        },
+        {
+          "pl": "To zależy od tego, z kim jedziesz.",
+          "en": "It depends on who you're going with."
+        }
+      ],
+      "transferExercise": {
+        "task": "Odpowiedz warunkowo, czy warto jechać tam w sierpniu.",
+        "sampleAnswer": "It depends on whether you can handle the crowds."
+      },
+      "quickReaction": {
+        "question": "Is it better to book in advance or last minute?",
+        "sampleAnswer": "It depends on the season. In summer, I'd definitely book early."
+      }
+    },
+    {
+      "publicId": "PH-0024",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-12",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Pytanie o to, czy media społecznościowe są szkodliwe.",
+      "pl": "To zależy od tego, jak z nich korzystasz. Mnie pomagają utrzymać kontakt.",
+      "en": "It depends on how you use it. For me, it's a way of keeping in touch.",
+      "alternatives": [
+        "It really depends what you do with it. I mostly use it to stay in touch."
+      ],
+      "transferExamples": [
+        {
+          "pl": "To zależy od tego, co rozumiesz przez sukces.",
+          "en": "It depends on what you mean by success."
+        },
+        {
+          "pl": "To zależy od wielu rzeczy.",
+          "en": "It depends on a lot of things."
+        }
+      ],
+      "transferExercise": {
+        "task": "Odpowiedz, czy studia są dziś potrzebne.",
+        "sampleAnswer": "It depends on what you want to do. For some jobs, you can't skip it."
+      },
+      "quickReaction": {
+        "question": "Is it rude to check your phone at the table?",
+        "sampleAnswer": "It depends on why. If you're expecting something urgent, fair enough."
+      }
+    },
+    {
+      "publicId": "PH-0025",
+      "legacyId": null,
+      "categoryId": "TEL",
+      "constructionId": "CN-13",
+      "level": "B1",
+      "speechAct": "question",
+      "situation": "Rozmówca mówi przez telefon, że będzie „wkrótce”.",
+      "pl": "Co dokładnie masz na myśli, mówiąc „wkrótce”: dziś czy w tym tygodniu?",
+      "en": "What exactly do you mean by 'soon'? Today, or sometime this week?",
+      "alternatives": [
+        "When you say 'soon', do you mean today or later this week?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Co masz na myśli, mówiąc „elastyczne godziny”?",
+          "en": "What do you mean by 'flexible hours'?"
+        },
+        {
+          "pl": "Co masz na myśli, mówiąc, że jest „trochę uszkodzony”?",
+          "en": "What do you mean by 'slightly damaged'?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Dopytaj, co znaczy „dodatkowe opłaty”.",
+        "sampleAnswer": "Sorry, what do you mean by 'extra charges'?"
+      },
+      "quickReaction": {
+        "question": "We'll sort it out shortly, okay?",
+        "sampleAnswer": "Sure, but what do you mean by 'shortly'? I need it by Thursday."
+      }
+    },
+    {
+      "publicId": "PH-0026",
+      "legacyId": null,
+      "categoryId": "ST",
+      "constructionId": "CN-13",
+      "level": "B1",
+      "speechAct": "question",
+      "situation": "Znajomy mówi, że nowa dzielnica jest „dziwna”.",
+      "pl": "Co masz na myśli, mówiąc, że jest dziwna?",
+      "en": "What do you mean by 'weird'? Like, unsafe, or just different?",
+      "alternatives": [
+        "Weird in what way? Do you mean unsafe?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Co masz na myśli, mówiąc „normalne życie”?",
+          "en": "What do you mean by 'a normal life'?"
+        },
+        {
+          "pl": "Co przez to rozumiesz?",
+          "en": "What do you mean by that?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Dopytaj kogoś, kto mówi, że film był „ciężki”.",
+        "sampleAnswer": "What do you mean by 'heavy'? Sad, or just hard to follow?"
+      },
+      "quickReaction": {
+        "question": "My weekend was a bit of a disaster.",
+        "sampleAnswer": "Oh no. What do you mean by 'disaster'? What happened?"
+      }
+    },
+    {
+      "publicId": "PH-0027",
+      "legacyId": null,
+      "categoryId": "ST",
+      "constructionId": "CN-14",
+      "level": "B2",
+      "speechAct": "question",
+      "situation": "Kolega, który miał być na urlopie, siedzi w biurze.",
+      "pl": "Jak to, że jesteś w pracy? Myślałem, że masz urlop do piątku.",
+      "en": "How come you're in? I thought you were off till Friday.",
+      "alternatives": [
+        "What are you doing here? Weren't you off until Friday?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Jak to, że nic o tym nie słyszałem?",
+          "en": "How come I haven't heard about this?"
+        },
+        {
+          "pl": "Jak to, że wróciłeś tak wcześnie?",
+          "en": "How come you're back so early?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Zapytaj zdziwiony, czemu ktoś nie je.",
+        "sampleAnswer": "How come you're not eating anything?"
+      },
+      "quickReaction": {
+        "question": "I've stopped drinking coffee.",
+        "sampleAnswer": "Really? How come? You used to live on the stuff."
+      }
+    },
+    {
+      "publicId": "PH-0028",
+      "legacyId": null,
+      "categoryId": "REL",
+      "constructionId": "CN-14",
+      "level": "B2",
+      "speechAct": "question",
+      "situation": "Przyjaciel przestał się spotykać z dawną paczką.",
+      "pl": "Jak to się stało, że już się z nimi nie widujesz? Pokłóciliście się?",
+      "en": "How come you don't hang out with them anymore? Did you fall out?",
+      "alternatives": [
+        "How come you've stopped seeing them? Did something happen?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Jak to, że nic mi nie powiedziałaś?",
+          "en": "How come you didn't tell me?"
+        },
+        {
+          "pl": "Jak to, że tak się tym przejmujesz?",
+          "en": "How come it's bothering you so much?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Delikatnie zapytaj, czemu ktoś nie odbiera telefonów od brata.",
+        "sampleAnswer": "How come you're not picking up when your brother calls?"
+      },
+      "quickReaction": {
+        "question": "I'm not going to my cousin's wedding.",
+        "sampleAnswer": "Oh, how come? I thought you two were close."
+      }
+    },
+    {
+      "publicId": "PH-0029",
+      "legacyId": null,
+      "categoryId": "PRA",
+      "constructionId": "CN-15",
+      "level": "B2",
+      "speechAct": "follow-up",
+      "situation": "Klient długo opisuje problem, a ty chcesz sprawdzić, czy dobrze rozumiesz.",
+      "pl": "Czyli mówi pan, że płatność przeszła, ale zamówienie się nie pojawiło?",
+      "en": "So what you're saying is, the payment went through but the order never showed up?",
+      "alternatives": [
+        "So, if I've got this right, you were charged but there's no order?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Czyli mówisz, że musimy zacząć od nowa?",
+          "en": "So what you're saying is, we have to start over?"
+        },
+        {
+          "pl": "Czyli twierdzisz, że to nasza wina?",
+          "en": "So what you're saying is, it's our fault?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Sparafrazuj szefa, który chce więcej szczegółów w raportach.",
+        "sampleAnswer": "So what you're saying is, you'd like the numbers broken down by week?"
+      },
+      "quickReaction": {
+        "question": "It works on my laptop, but not on my phone, and only since yesterday.",
+        "sampleAnswer": "So what you're saying is, something changed yesterday on mobile?"
+      }
+    },
+    {
+      "publicId": "PH-0030",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-15",
+      "level": "B2",
+      "speechAct": "follow-up",
+      "situation": "Rozmówca krytykuje dzisiejsze szkoły i chcesz streścić jego tezę.",
+      "pl": "Czyli twierdzisz, że szkoła uczy pod testy, a nie do życia?",
+      "en": "So what you're saying is, schools teach you to pass exams, not to deal with real life?",
+      "alternatives": [
+        "So your point is that it's all about exams and not about real life?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Czyli mówisz, że to kwestia wychowania?",
+          "en": "So what you're saying is, it comes down to how you're raised?"
+        },
+        {
+          "pl": "Czyli mówisz, że nie ma dobrego rozwiązania?",
+          "en": "So what you're saying is, there's no good answer?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Sparafrazuj kogoś, kto twierdzi, że reklamy nami sterują.",
+        "sampleAnswer": "So what you're saying is, we don't really choose what we buy?"
+      },
+      "quickReaction": {
+        "question": "If everything's automated, people will have too much time and no purpose.",
+        "sampleAnswer": "So what you're saying is, work gives people more than just money?"
+      }
+    },
+    {
+      "publicId": "PH-0031",
+      "legacyId": null,
+      "categoryId": "POD",
+      "constructionId": "CN-16",
+      "level": "B1",
+      "speechAct": "question",
+      "situation": "Znajoma wróciła z Japonii i chcesz ją pociągnąć za język.",
+      "pl": "No i jak było w Japonii? Coś cię zaskoczyło?",
+      "en": "So what was Japan like? Did anything catch you off guard?",
+      "alternatives": [
+        "How was Japan, then? Anything that surprised you?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Jak było z jedzeniem?",
+          "en": "What was the food like?"
+        },
+        {
+          "pl": "Jacy byli ludzie?",
+          "en": "What were the people like?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Zapytaj kogoś o nocny pociąg, którym jechał.",
+        "sampleAnswer": "What was the night train like? Did you actually get any sleep?"
+      },
+      "quickReaction": {
+        "question": "I've just got back from Iceland.",
+        "sampleAnswer": "Oh wow, what was it like? Was it as cold as people say?"
+      }
+    },
+    {
+      "publicId": "PH-0032",
+      "legacyId": null,
+      "categoryId": "HIS",
+      "constructionId": "CN-16",
+      "level": "B1",
+      "speechAct": "question",
+      "situation": "Kolega wspomina, że kiedyś pracował na statku wycieczkowym.",
+      "pl": "Serio? Jak to było mieszkać tyle miesięcy na statku?",
+      "en": "No way! What was it like living on a ship for months?",
+      "alternatives": [
+        "Seriously? What was life on board like?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Jak było w szkole z internatem?",
+          "en": "What was boarding school like?"
+        },
+        {
+          "pl": "Jak wyglądało dorastanie w małym mieście?",
+          "en": "What was it like growing up in a small town?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Zapytaj o pierwszy dzień w nowej pracy.",
+        "sampleAnswer": "What was your first day like?"
+      },
+      "quickReaction": {
+        "question": "I grew up on a farm.",
+        "sampleAnswer": "Really? What was that like? Did you have to get up really early?"
+      }
+    },
+    {
+      "publicId": "PH-0033",
+      "legacyId": null,
+      "categoryId": "REL",
+      "constructionId": "CN-17",
+      "level": "B1",
+      "speechAct": "reaction",
+      "situation": "Znajomy opowiada, że od miesiąca źle śpi przez pracę.",
+      "pl": "Brzmi to wyczerpująco. Rozmawiałeś o tym z kimś w pracy?",
+      "en": "That sounds exhausting. Have you talked to anyone at work about it?",
+      "alternatives": [
+        "That sounds really draining. Does anyone at work know?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "To brzmi naprawdę frustrująco.",
+          "en": "That sounds really frustrating."
+        },
+        {
+          "pl": "To brzmi, jakbyś potrzebował przerwy.",
+          "en": "That sounds like you could use a break."
+        }
+      ],
+      "transferExercise": {
+        "task": "Zareaguj na wiadomość o trudnej przeprowadzce.",
+        "sampleAnswer": "That sounds stressful. Do you need a hand with anything?"
+      },
+      "quickReaction": {
+        "question": "I've been looking after my dad on top of a full-time job.",
+        "sampleAnswer": "That sounds like a lot to handle. How are you holding up?"
+      }
+    },
+    {
+      "publicId": "PH-0034",
+      "legacyId": null,
+      "categoryId": "ST",
+      "constructionId": "CN-17",
+      "level": "B1",
+      "speechAct": "reaction",
+      "situation": "Koleżanka mówi, że zapisała się na kurs tańca.",
+      "pl": "Brzmi świetnie! Od dawna chciałaś to zrobić?",
+      "en": "Oh, that sounds fun! Is it something you've wanted to do for a while?",
+      "alternatives": [
+        "That sounds like a laugh! Have you always fancied it?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Brzmi rozsądnie.",
+          "en": "That sounds reasonable."
+        },
+        {
+          "pl": "Brzmi trochę ryzykownie.",
+          "en": "That sounds a bit risky."
+        }
+      ],
+      "transferExercise": {
+        "task": "Zareaguj entuzjastycznie na plan weekendu w górach.",
+        "sampleAnswer": "That sounds amazing. Where are you heading exactly?"
+      },
+      "quickReaction": {
+        "question": "We're thinking of getting a dog.",
+        "sampleAnswer": "That sounds lovely. Any idea what kind?"
+      }
+    },
+    {
+      "publicId": "PH-0035",
+      "legacyId": null,
+      "categoryId": "ST",
+      "constructionId": "CN-18",
+      "level": "B2",
+      "speechAct": "follow-up",
+      "situation": "Rozmowa o pogodzie zwalnia i chcesz przejść do urlopów.",
+      "pl": "Skoro mowa o słońcu, zarezerwowałeś już coś na lato?",
+      "en": "Speaking of sunshine, have you booked anything for the summer yet?",
+      "alternatives": [
+        "Talking of sunny weather, any holiday plans?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Skoro mowa o pracy, jak twój nowy szef?",
+          "en": "Speaking of work, how's your new boss?"
+        },
+        {
+          "pl": "A propos Kuby, widziałeś go ostatnio?",
+          "en": "Speaking of Kuba, have you seen him lately?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Przejdź od rozmowy o filmach do wspólnego wyjścia.",
+        "sampleAnswer": "Speaking of films, do you fancy going to the cinema on Friday?"
+      },
+      "quickReaction": {
+        "question": "I had the most amazing curry last night.",
+        "sampleAnswer": "Nice. Speaking of food, have you tried that new place by the station?"
+      }
+    },
+    {
+      "publicId": "PH-0036",
+      "legacyId": null,
+      "categoryId": "TEC",
+      "constructionId": "CN-18",
+      "level": "B2",
+      "speechAct": "follow-up",
+      "situation": "Ktoś narzeka na baterię, a ty chcesz opowiedzieć o aplikacji.",
+      "pl": "Skoro mowa o telefonach, znalazłem ostatnio świetną aplikację do planowania.",
+      "en": "Speaking of phones, I came across a really good planning app the other day.",
+      "alternatives": [
+        "That reminds me, I found a great app for planning stuff recently."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Skoro mowa o grach, grałeś w coś nowego?",
+          "en": "Speaking of games, have you played anything new?"
+        },
+        {
+          "pl": "Skoro o tym mowa, muszę zrobić kopię zdjęć.",
+          "en": "Speaking of which, I need to back up my photos."
+        }
+      ],
+      "transferExercise": {
+        "task": "Przejdź od rozmowy o słuchawkach do ulubionego podcastu.",
+        "sampleAnswer": "Speaking of headphones, have you got any podcasts you'd recommend?"
+      },
+      "quickReaction": {
+        "question": "My laptop took twenty minutes to start this morning.",
+        "sampleAnswer": "Speaking of old tech, I've finally got rid of my printer."
+      }
+    },
+    {
+      "publicId": "PH-0037",
+      "legacyId": null,
+      "categoryId": "HIS",
+      "constructionId": "CN-19",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Opowiadasz, jak zmieniały się twoje nawyki.",
+      "pl": "Kiedyś siedziałem do drugiej w nocy, a teraz o jedenastej już śpię.",
+      "en": "I used to stay up till two, and now I'm out cold by eleven.",
+      "alternatives": [
+        "I used to be a real night owl, but these days I'm asleep by eleven."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Kiedyś bałem się mówić po angielsku.",
+          "en": "I used to be scared of speaking English."
+        },
+        {
+          "pl": "Kiedyś myślałem, że praca w biurze to dla mnie.",
+          "en": "I used to think an office job was for me."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, co kiedyś robiłeś w każde wakacje.",
+        "sampleAnswer": "I used to spend every summer at my grandma's."
+      },
+      "quickReaction": {
+        "question": "Have you always been this organised?",
+        "sampleAnswer": "God, no. I used to lose my keys pretty much every day."
+      }
+    },
+    {
+      "publicId": "PH-0038",
+      "legacyId": null,
+      "categoryId": "TEC",
+      "constructionId": "CN-19",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Rozmowa o tym, jak słuchacie muzyki.",
+      "pl": "Kiedyś kupowałem płyty, teraz po prostu włączam to, co podsunie mi aplikacja.",
+      "en": "I used to buy CDs, but now I just play whatever the app throws at me.",
+      "alternatives": [
+        "I used to collect CDs. Now I just go with whatever gets recommended."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Kiedyś miałem telefon z klawiaturą.",
+          "en": "I used to have a phone with actual buttons."
+        },
+        {
+          "pl": "Kiedyś nie znosiłem kupowania przez internet.",
+          "en": "I used to hate buying things online."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, w co kiedyś grałeś godzinami.",
+        "sampleAnswer": "I used to play football games for hours on end."
+      },
+      "quickReaction": {
+        "question": "Do you still read the news on paper?",
+        "sampleAnswer": "No, I used to, but now I just scroll through the headlines on my phone."
+      }
+    },
+    {
+      "publicId": "PH-0039",
+      "legacyId": null,
+      "categoryId": "HIS",
+      "constructionId": "CN-20",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Opowiadasz o sobocie, która miała wyglądać inaczej.",
+      "pl": "Mieliśmy iść do kina, a skończyło się na tym, że przegadaliśmy całą noc w kuchni.",
+      "en": "We were meant to go to the cinema, but we ended up chatting in the kitchen all night.",
+      "alternatives": [
+        "The plan was the cinema, but we ended up talking in the kitchen till morning."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Skończyło się na tym, że poszliśmy pieszo.",
+          "en": "We ended up walking."
+        },
+        {
+          "pl": "Skończyło się na tym, że zrobiłem wszystko sam.",
+          "en": "I ended up doing the whole thing myself."
+        }
+      ],
+      "transferExercise": {
+        "task": "Opowiedz, jak skończyła się próba naprawy czegoś samemu.",
+        "sampleAnswer": "I tried to fix the tap myself and ended up flooding the bathroom."
+      },
+      "quickReaction": {
+        "question": "So did you buy the sofa in the end?",
+        "sampleAnswer": "No, we ended up getting a second-hand one for half the price."
+      }
+    },
+    {
+      "publicId": "PH-0040",
+      "legacyId": null,
+      "categoryId": "RES",
+      "constructionId": "CN-20",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Wspominasz kolację, na której nic nie poszło zgodnie z planem.",
+      "pl": "Stolika nie było, więc skończyło się na tym, że jedliśmy kebab na ławce. I było super.",
+      "en": "They'd lost our booking, so we ended up eating kebabs on a bench. It was great, actually.",
+      "alternatives": [
+        "Our table had vanished, so we ended up having kebabs on a bench."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Skończyło się na tym, że podzieliliśmy rachunek.",
+          "en": "We ended up splitting the bill."
+        },
+        {
+          "pl": "Skończyło się na tym, że wziąłem deser na wynos.",
+          "en": "I ended up taking dessert home."
+        }
+      ],
+      "transferExercise": {
+        "task": "Opowiedz, jak zakupy po jedną rzecz skończyły się inaczej.",
+        "sampleAnswer": "I went in for milk and ended up spending two hundred."
+      },
+      "quickReaction": {
+        "question": "What did you have in the end?",
+        "sampleAnswer": "I ended up ordering the same thing as always."
+      }
+    },
+    {
+      "publicId": "PH-0041",
+      "legacyId": null,
+      "categoryId": "HIS",
+      "constructionId": "CN-21",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Opowiadasz o niespodziewanym telefonie.",
+      "pl": "Już miałem wychodzić z domu, kiedy zadzwonili, że spotkanie odwołane.",
+      "en": "I was about to leave the house when they rang to say the meeting was off.",
+      "alternatives": [
+        "I was just heading out when I got a call that the meeting had been cancelled."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Już miałem zasypiać, kiedy włączył się alarm.",
+          "en": "I was about to fall asleep when the alarm went off."
+        },
+        {
+          "pl": "Już miałem zapłacić, kiedy zorientowałem się, że nie mam portfela.",
+          "en": "I was about to pay when I realised I didn't have my wallet."
+        }
+      ],
+      "transferExercise": {
+        "task": "Opowiedz o chwili, gdy prawie coś wysłałeś.",
+        "sampleAnswer": "I was about to send it when I noticed the wrong name at the top."
+      },
+      "quickReaction": {
+        "question": "Did you end up quitting that job?",
+        "sampleAnswer": "Well, I was about to hand in my notice when they offered me a raise."
+      }
+    },
+    {
+      "publicId": "PH-0042",
+      "legacyId": null,
+      "categoryId": "TEL",
+      "constructionId": "CN-21",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Dzwonisz do kogoś, kto właśnie miał dzwonić do ciebie.",
+      "pl": "Co za zbieg okoliczności, właśnie miałem do ciebie dzwonić, kiedy zobaczyłem twój numer.",
+      "en": "That's funny, I was about to call you when your name popped up.",
+      "alternatives": [
+        "No way, I was just about to ring you!"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Właśnie miałem się rozłączyć, kiedy ktoś odebrał.",
+          "en": "I was about to hang up when someone finally answered."
+        },
+        {
+          "pl": "Właśnie miałem o to zapytać.",
+          "en": "I was just about to ask that."
+        }
+      ],
+      "transferExercise": {
+        "task": "Wytłumacz, że właśnie miałeś wysłać e-mail, gdy ktoś zadzwonił.",
+        "sampleAnswer": "I was about to email you the details when the phone rang."
+      },
+      "quickReaction": {
+        "question": "Did you get my message about tomorrow?",
+        "sampleAnswer": "Yes! I was about to reply when my battery died."
+      }
+    },
+    {
+      "publicId": "PH-0043",
+      "legacyId": null,
+      "categoryId": "ST",
+      "constructionId": "CN-22",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Nowy znajomy pyta o twoje hobby.",
+      "pl": "Od jakichś dwóch lat biegam, na początku tylko po to, żeby się ruszać.",
+      "en": "I've been running for about two years. At first it was just to get off the sofa.",
+      "alternatives": [
+        "I've been into running for a couple of years now."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Czekam tu od czterdziestu minut.",
+          "en": "I've been waiting here for forty minutes."
+        },
+        {
+          "pl": "Uczę się angielskiego od dawna, ale dopiero teraz zacząłem mówić.",
+          "en": "I've been learning English for years, but I've only just started speaking it."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, od jak dawna mieszkasz tam, gdzie teraz.",
+        "sampleAnswer": "I've been living here for nearly five years."
+      },
+      "quickReaction": {
+        "question": "So how long have you known each other?",
+        "sampleAnswer": "We've been working together for ages, but we've only been friends for a year or so."
+      }
+    },
+    {
+      "publicId": "PH-0044",
+      "legacyId": null,
+      "categoryId": "PRA",
+      "constructionId": "CN-22",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Rozmowa o doświadczeniu zawodowym z nowym partnerem.",
+      "pl": "Od czterech lat prowadzę mały sklep internetowy z akcesoriami.",
+      "en": "I've been running a small online accessories shop for four years.",
+      "alternatives": [
+        "I've had a little online shop selling accessories for about four years."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Pracuję nad tym od rana.",
+          "en": "I've been working on this all morning."
+        },
+        {
+          "pl": "Od miesiąca testujemy nowy system płatności.",
+          "en": "We've been testing a new payment system for a month."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, od jak dawna walczycie z jednym problemem.",
+        "sampleAnswer": "We've been dealing with this delivery issue for weeks."
+      },
+      "quickReaction": {
+        "question": "Are you new to this kind of work?",
+        "sampleAnswer": "Not really. I've been doing something similar for about six years."
+      }
+    },
+    {
+      "publicId": "PH-0045",
+      "legacyId": null,
+      "categoryId": "ST",
+      "constructionId": "CN-23",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Znajomy pyta, co nowego u ciebie.",
+      "pl": "Zastanawiam się nad przeprowadzką bliżej pracy, bo dojazdy mnie wykańczają.",
+      "en": "I'm thinking of moving closer to work. The commute's killing me.",
+      "alternatives": [
+        "I'm toying with the idea of moving nearer the office."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Myślę o tym, żeby wziąć psa ze schroniska.",
+          "en": "I'm thinking of getting a rescue dog."
+        },
+        {
+          "pl": "Zastanawiam się nad sprzedaniem samochodu.",
+          "en": "I'm thinking of selling my car."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz o planie zapisania się na jakiś kurs.",
+        "sampleAnswer": "I'm thinking of signing up for a cooking class."
+      },
+      "quickReaction": {
+        "question": "Got any plans for next year?",
+        "sampleAnswer": "I'm thinking of taking a couple of months off to travel."
+      }
+    },
+    {
+      "publicId": "PH-0046",
+      "legacyId": null,
+      "categoryId": "PRA",
+      "constructionId": "CN-23",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Zwierzasz się koledze z planów na rozwój sprzedaży.",
+      "pl": "Zastanawiam się nad rozszerzeniem sprzedaży na Niemcy, ale najpierw chcę to dobrze policzyć.",
+      "en": "I'm thinking of expanding into Germany, but I want to run the numbers first.",
+      "alternatives": [
+        "I've been considering selling to Germany, but I need to crunch the numbers first."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Myślę o zmianie pracy.",
+          "en": "I'm thinking of changing jobs."
+        },
+        {
+          "pl": "Zastanawiam się, czy nie poprosić o podwyżkę.",
+          "en": "I'm thinking of asking for a raise."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, że rozważasz zmianę dostawcy.",
+        "sampleAnswer": "I'm thinking of switching suppliers after what happened."
+      },
+      "quickReaction": {
+        "question": "What's the next step for your business?",
+        "sampleAnswer": "I'm thinking of hiring someone part-time to handle orders."
+      }
+    },
+    {
+      "publicId": "PH-0047",
+      "legacyId": null,
+      "categoryId": "RES",
+      "constructionId": "CN-24",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Kelner proponuje stolik przy wejściu.",
+      "pl": "Wolałbym usiąść w środku niż przy drzwiach, jeśli to możliwe.",
+      "en": "I'd rather sit inside than by the door, if that's okay.",
+      "alternatives": [
+        "Could we sit further in? I'd rather not be by the door."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Wolę zapłacić kartą niż szukać bankomatu.",
+          "en": "I'd rather pay by card than look for a cash machine."
+        },
+        {
+          "pl": "Wolałbym herbatę niż kawę o tej porze.",
+          "en": "I'd rather have tea than coffee at this hour."
+        }
+      ],
+      "transferExercise": {
+        "task": "Wybierz między daniem ostrym a łagodnym i dodaj powód.",
+        "sampleAnswer": "I'd rather have something mild than sweat through dinner."
+      },
+      "quickReaction": {
+        "question": "Would you like the set menu?",
+        "sampleAnswer": "I think I'd rather order separately than be stuck with three courses."
+      }
+    },
+    {
+      "publicId": "PH-0048",
+      "legacyId": null,
+      "categoryId": "POD",
+      "constructionId": "CN-24",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Planujecie urlop i ktoś proponuje hotel z all inclusive.",
+      "pl": "Wolę wynająć mieszkanie i łazić po mieście, niż leżeć cały tydzień przy basenie.",
+      "en": "I'd rather rent a flat and wander round the town than lie by the pool all week.",
+      "alternatives": [
+        "I'd much rather get a flat and explore than sit by a pool for a week."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Wolę zostać w domu, niż iść na imprezę.",
+          "en": "I'd rather stay in than go to a party."
+        },
+        {
+          "pl": "Wolę zapytać, niż zgadywać.",
+          "en": "I'd rather ask than guess."
+        }
+      ],
+      "transferExercise": {
+        "task": "Wybierz między pociągiem a samolotem.",
+        "sampleAnswer": "I'd rather take the train than hang around an airport."
+      },
+      "quickReaction": {
+        "question": "Beach or mountains this year?",
+        "sampleAnswer": "Mountains. I'd rather be worn out from walking than bored on a towel."
+      }
+    },
+    {
+      "publicId": "PH-0049",
+      "legacyId": null,
+      "categoryId": "TEC",
+      "constructionId": "CN-25",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Znajomy pyta, czy oglądasz popularny reality show.",
+      "pl": "Nie bardzo, bardziej kręcą mnie dokumenty, zwłaszcza o prawdziwych aferach.",
+      "en": "Not really. I'm more into documentaries, especially ones about real scandals.",
+      "alternatives": [
+        "Not my thing. I'm more of a documentary person."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Bardziej kręci mnie gotowanie niż jedzenie na mieście.",
+          "en": "I'm more into cooking than eating out."
+        },
+        {
+          "pl": "Ostatnio bardziej wciągnęły mnie audiobooki.",
+          "en": "I've been more into audiobooks lately."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, jaki rodzaj muzyki wolisz.",
+        "sampleAnswer": "I'm more into older rock than what's on the radio."
+      },
+      "quickReaction": {
+        "question": "Do you play any sports?",
+        "sampleAnswer": "I'm more into watching than playing, to be honest."
+      }
+    },
+    {
+      "publicId": "PH-0050",
+      "legacyId": null,
+      "categoryId": "ST",
+      "constructionId": "CN-25",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Nowi znajomi planują wieczór w klubie.",
+      "pl": "Szczerze mówiąc, bardziej lubię spokojne wieczory z planszówkami.",
+      "en": "To be honest, I'm more into quiet nights with board games.",
+      "alternatives": [
+        "I'm more of a board-games-at-home kind of person, honestly."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Bardziej ciągnie mnie w góry niż na plażę.",
+          "en": "I'm more into hiking than sunbathing."
+        },
+        {
+          "pl": "Nie przepadam za sportem w telewizji, wolę sam pograć.",
+          "en": "I'm more into playing than watching."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, co wolisz robić zamiast siłowni.",
+        "sampleAnswer": "I'm more into cycling than lifting weights."
+      },
+      "quickReaction": {
+        "question": "Are you coming clubbing with us?",
+        "sampleAnswer": "I'm more into pubs where you can actually hear each other."
+      }
+    },
+    {
+      "publicId": "PH-0051",
+      "legacyId": null,
+      "categoryId": "RES",
+      "constructionId": "CN-26",
+      "level": "B1",
+      "speechAct": "question",
+      "situation": "Znajomi nie mogą się zdecydować, gdzie iść.",
+      "pl": "Może po prostu się przejdźmy i zobaczmy, gdzie będzie wolny stolik?",
+      "en": "Why don't we just walk around and see where there's a free table?",
+      "alternatives": [
+        "How about we just wander about and grab whatever table's free?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Może byśmy się zrzucili na prezent?",
+          "en": "Why don't we all chip in for a present?"
+        },
+        {
+          "pl": "Może byśmy coś zamówili?",
+          "en": "Why don't we order something in?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Zaproponuj przełożenie spotkania z powodu deszczu.",
+        "sampleAnswer": "Why don't we leave it till Sunday, when it's supposed to be dry?"
+      },
+      "quickReaction": {
+        "question": "I can't make it on Friday. Any ideas?",
+        "sampleAnswer": "Why don't we do Saturday lunch instead?"
+      }
+    },
+    {
+      "publicId": "PH-0052",
+      "legacyId": null,
+      "categoryId": "REL",
+      "constructionId": "CN-26",
+      "level": "B1",
+      "speechAct": "question",
+      "situation": "Kłótnia z partnerem robi się gorąca.",
+      "pl": "Może zróbmy przerwę i pogadajmy o tym, jak oboje ochłoniemy?",
+      "en": "Why don't we take a break and talk about it once we've both calmed down?",
+      "alternatives": [
+        "Can we leave it for now and come back to it when we've cooled off?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Może byśmy do niej po prostu zadzwonili?",
+          "en": "Why don't we just give her a call?"
+        },
+        {
+          "pl": "Może byśmy to sobie wyjaśnili?",
+          "en": "Why don't we clear the air?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Zaproponuj sprawiedliwy podział obowiązków.",
+        "sampleAnswer": "Why don't we take turns, so it's not always you doing it?"
+      },
+      "quickReaction": {
+        "question": "We never seem to have any time together.",
+        "sampleAnswer": "Why don't we keep one evening a week just for us?"
+      }
+    },
+    {
+      "publicId": "PH-0053",
+      "legacyId": null,
+      "categoryId": "PRA",
+      "constructionId": "CN-27",
+      "level": "B2",
+      "speechAct": "question",
+      "situation": "Negocjujesz z klientem termin dostawy.",
+      "pl": "Czy pasowałoby, gdybyśmy wysłali połowę teraz, a resztę w przyszłym tygodniu?",
+      "en": "Would it work if we sent half now and the rest next week?",
+      "alternatives": [
+        "How would you feel about getting half now and the rest next week?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Czy pasowałoby panu, gdybym zadzwonił po południu?",
+          "en": "Would it work if I called you in the afternoon?"
+        },
+        {
+          "pl": "Czy przeszłoby, gdybyśmy rozłożyli płatność na raty?",
+          "en": "Would it work if we split the payment into instalments?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Zaproponuj szefowi inny sposób raportowania.",
+        "sampleAnswer": "Would it work if I sent you a short update every Friday instead?"
+      },
+      "quickReaction": {
+        "question": "We really need everything by Monday.",
+        "sampleAnswer": "I understand. Would it work if the most urgent items arrived Monday?"
+      }
+    },
+    {
+      "publicId": "PH-0054",
+      "legacyId": null,
+      "categoryId": "PRO",
+      "constructionId": "CN-27",
+      "level": "B2",
+      "speechAct": "question",
+      "situation": "Kolega z mieszkania i ty chcecie tego samego dnia zaprosić gości.",
+      "pl": "A gdybym ja zaprosił swoich w piątek, a ty swoich w sobotę, pasowałoby?",
+      "en": "Would it work if I had my friends over on Friday and you had yours on Saturday?",
+      "alternatives": [
+        "How about I take Friday and you take Saturday? Would that work?"
+      ],
+      "transferExamples": [
+        {
+          "pl": "Czy pasowałoby, gdybyśmy się zamienili zmianami?",
+          "en": "Would it work if we swapped shifts?"
+        },
+        {
+          "pl": "A gdybyśmy zrobili to online?",
+          "en": "Would it work if we did it online?"
+        }
+      ],
+      "transferExercise": {
+        "task": "Zaproponuj rozwiązanie problemu z jednym samochodem.",
+        "sampleAnswer": "Would it work if I dropped you off and you got a lift back?"
+      },
+      "quickReaction": {
+        "question": "I need the car at the same time as you.",
+        "sampleAnswer": "Would it work if I left an hour earlier?"
+      }
+    },
+    {
+      "publicId": "PH-0055",
+      "legacyId": null,
+      "categoryId": "PRO",
+      "constructionId": "CN-28",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Kontaktujesz się z obsługą sklepu.",
+      "pl": "Mam problem z zalogowaniem się, mimo że dwa razy zresetowałem hasło.",
+      "en": "I'm having trouble logging in, even though I've reset my password twice.",
+      "alternatives": [
+        "I can't seem to log in, and I've already reset my password twice."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Mam problem z połączeniem z siecią.",
+          "en": "I'm having trouble connecting to the Wi-Fi."
+        },
+        {
+          "pl": "Mam problem ze skupieniem się w tym hałasie.",
+          "en": "I'm having trouble concentrating with all this noise."
+        }
+      ],
+      "transferExercise": {
+        "task": "Zgłoś problem z płatnością.",
+        "sampleAnswer": "I'm having trouble paying. It keeps rejecting my card."
+      },
+      "quickReaction": {
+        "question": "How can I help you today?",
+        "sampleAnswer": "I'm having trouble tracking my parcel. The link doesn't work."
+      }
+    },
+    {
+      "publicId": "PH-0056",
+      "legacyId": null,
+      "categoryId": "PRO",
+      "constructionId": "CN-28",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Mówisz przełożonemu, że utknąłeś z zadaniem.",
+      "pl": "Mam kłopot z uzyskaniem odpowiedzi od dostawcy i to blokuje całą resztę.",
+      "en": "I'm having trouble getting an answer out of the supplier, and it's holding everything up.",
+      "alternatives": [
+        "I can't get the supplier to reply, and everything else is stuck because of it."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Trudno mi się wyrobić ze wszystkim.",
+          "en": "I'm having trouble keeping up with everything."
+        },
+        {
+          "pl": "Trudno mi ich przekonać do tego pomysłu.",
+          "en": "I'm having trouble getting them on board."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, że nie możesz znaleźć potrzebnych danych.",
+        "sampleAnswer": "I'm having trouble tracking down last year's figures."
+      },
+      "quickReaction": {
+        "question": "Why isn't the report finished yet?",
+        "sampleAnswer": "I'm having trouble making the numbers from the two systems match."
+      }
+    },
+    {
+      "publicId": "PH-0057",
+      "legacyId": null,
+      "categoryId": "PRO",
+      "constructionId": "CN-29",
+      "level": "B1",
+      "speechAct": "reaction",
+      "situation": "Znajomy ma zepsuty telefon i waha się, czy go naprawiać.",
+      "pl": "Na twoim miejscu najpierw zapytałbym, ile kosztuje naprawa.",
+      "en": "If I were you, I'd find out how much the repair costs first.",
+      "alternatives": [
+        "I'd get a quote for the repair before doing anything else, if I were you."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Na twoim miejscu zachowałbym paragon.",
+          "en": "If I were you, I'd hang on to the receipt."
+        },
+        {
+          "pl": "Na twoim miejscu nie czekałbym do ostatniej chwili.",
+          "en": "If I were you, I wouldn't leave it till the last minute."
+        }
+      ],
+      "transferExercise": {
+        "task": "Doradź komuś, kto zgubił portfel.",
+        "sampleAnswer": "If I were you, I'd block my cards straight away."
+      },
+      "quickReaction": {
+        "question": "I think I've been charged twice. What should I do?",
+        "sampleAnswer": "If I were you, I'd ring the bank and then email the shop."
+      }
+    },
+    {
+      "publicId": "PH-0058",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-29",
+      "level": "B1",
+      "speechAct": "statement",
+      "situation": "Znajoma waha się, czy przyjąć lepiej płatną, ale stresującą pracę.",
+      "pl": "Na twoim miejscu zastanowiłbym się, czy te pieniądze są warte twoich nerwów.",
+      "en": "If I were you, I'd ask myself whether the money's worth the stress.",
+      "alternatives": [
+        "I'd really think about whether the extra cash is worth it, if I were you."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Na twoim miejscu pogadałbym z kimś, kto tam pracował.",
+          "en": "If I were you, I'd talk to someone who's worked there."
+        },
+        {
+          "pl": "Na twoim miejscu dałbym sobie kilka dni.",
+          "en": "If I were you, I'd give it a few days."
+        }
+      ],
+      "transferExercise": {
+        "task": "Doradź komuś, kto boi się poprosić o podwyżkę.",
+        "sampleAnswer": "If I were you, I'd write down what you've achieved and just ask."
+      },
+      "quickReaction": {
+        "question": "Should I move abroad for a year?",
+        "sampleAnswer": "If I were you, I'd go for it. You can always come back."
+      }
+    },
+    {
+      "publicId": "PH-0059",
+      "legacyId": null,
+      "categoryId": "OPI",
+      "constructionId": "CN-30",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Dyskusja o tym, co zmienilibyście w swoim mieście.",
+      "pl": "Gdybym miał wpływ na budżet miasta, najpierw postawiłbym na tramwaje.",
+      "en": "If I had a say in the city budget, I'd put the money into trams first.",
+      "alternatives": [
+        "If I had any say in how the city spends money, trams would come first."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Gdybym miał wybór, pracowałbym cztery dni.",
+          "en": "If I had the choice, I'd work four days a week."
+        },
+        {
+          "pl": "Gdybym miał więcej czasu, więcej bym czytał.",
+          "en": "If I had more time, I'd read a lot more."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, co zmieniłbyś w szkołach, gdybyś mógł.",
+        "sampleAnswer": "If I had the chance to change schools, I'd teach kids how to manage money."
+      },
+      "quickReaction": {
+        "question": "What would you change about where you live?",
+        "sampleAnswer": "If I had the power, I'd get cars out of the city centre."
+      }
+    },
+    {
+      "publicId": "PH-0060",
+      "legacyId": null,
+      "categoryId": "HIS",
+      "constructionId": "CN-30",
+      "level": "B2",
+      "speechAct": "statement",
+      "situation": "Wracasz myślami do tego, co zrobiłbyś z wolnym rokiem.",
+      "pl": "Gdybym miał cały rok wolny, pojechałbym powoli przez Amerykę Południową.",
+      "en": "If I had a whole year off, I'd slowly make my way across South America.",
+      "alternatives": [
+        "If I had a year to myself, I'd take my time travelling through South America."
+      ],
+      "transferExamples": [
+        {
+          "pl": "Gdybym miał ogród, spędzałbym w nim każdy wieczór.",
+          "en": "If I had a garden, I'd spend every evening out there."
+        },
+        {
+          "pl": "Gdybym miał drugą szansę, wybrałbym inne studia.",
+          "en": "If I had another go, I'd study something else."
+        }
+      ],
+      "transferExercise": {
+        "task": "Powiedz, co byś zrobił z niespodziewaną wygraną.",
+        "sampleAnswer": "If I had that kind of money, I'd pay off the flat and stop worrying."
+      },
+      "quickReaction": {
+        "question": "What would you do if you didn't have to work?",
+        "sampleAnswer": "If I had all that free time, I'd probably learn to build furniture."
+      }
+    }
+  ]
+}

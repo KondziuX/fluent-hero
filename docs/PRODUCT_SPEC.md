@@ -29,6 +29,7 @@ Dodawanie własnych zdań • edytowanie • wybór kategorii • oznaczanie prz
 Trudne frazy wracają podczas bieżącej sesji • indywidualna historia każdej frazy • kolejne powtórki wg stopnia opanowania • harmonogram początkowy **1, 3, 7, 14, 30 dni**, dostosowywany do faktycznych wyników.
 
 ## Wymagania utrwalone w Etapie 3 (2026-12-26)
+- Podział nowych fraz **70% priorytety / 30% reszta** jako domyślna, **konfigurowalna** wartość.
 - **25–30 konstrukcji rdzeniowych**; propozycja w [CONTENT_PLAN.md](CONTENT_PLAN.md).
 - MVP: **minimum 5 scenariuszy rozmów i 5 tematów opinii**.
 - Trudna fraza wraca **po ok. 3–5 kartach**, z zabezpieczeniem przed zapętleniem.

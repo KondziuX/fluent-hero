@@ -28,6 +28,8 @@ middleware.ts   Clerk + ograniczenie dostępu (w Next 16 docelowo proxy.ts)
 ## Planowany model danych (Etap 5+)
 `phrases` (stabilne `public_id`, `legacy_id` z `G1-01`…, `owner_user_id` NULL = treść wbudowana) • `constructions` • `categories` • `user_priorities` • `transfer_prompts` • `reaction_prompts` • `conversation_scenarios` + `scenario_turns` • `opinion_topics` • `user_phrase_selection` • `phrase_reviews` (append-only, źródło prawdy) • `phrase_progress` (pochodna) • `training_sessions` • `user_settings`.
 
+`user_settings.priority_share`: udział nowych fraz z priorytetów, domyślnie 70 (%), konfigurowalny, walidowany po stronie serwera (0–100).
+
 ## Zapisy: atomowość i idempotencja
 Klient generuje `client_event_id`; unikalny indeks `(user_id, client_event_id)`.
 

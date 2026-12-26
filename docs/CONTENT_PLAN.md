@@ -1,6 +1,6 @@
 # Plan treści — Etap 3A
 
-Status: **propozycja do akceptacji właściciela** (2026-12-26). Żadne frazy nie zostały jeszcze wpisane do aplikacji ani bazy. Metoda nadrzędna: [LEARNING_METHOD.md](LEARNING_METHOD.md).
+Status: **struktura zatwierdzona przez właściciela** (Etap 3A, 2026-12-26), razem z 6 decyzjami. Pierwsza partia 60 fraz: [batch-01.md](../content/phrases/batch-01.md) (czeka na ocenę); w aplikacji i bazie nie ma jeszcze żadnej z nich. Metoda nadrzędna: [LEARNING_METHOD.md](LEARNING_METHOD.md).
 
 Zasada przewodnia: jednostką nauki jest **konstrukcja**, a fraza to jej przykład. Właściciel zna słownictwo, więc treść ćwiczy jego **użycie**, nie nowe słówka.
 
@@ -25,7 +25,7 @@ Każda fraza ma opcjonalną **funkcję rozmowy**: `question` (pytanie), `follow-
 
 ### 80/20 — trzy priorytety
 - Użytkownik wybiera 3 z 10 kategorii i może je zmieniać w dowolnym momencie.
-- Propozycja: ok. **70% nowych fraz** z priorytetów, 30% z pozostałych. Powtórki zależą tylko od terminu, nie od priorytetu.
+- Domyślnie **70% nowych fraz** z priorytetów i 30% z pozostałych; proporcja jest **konfigurowalna** w ustawieniach. Powtórki zależą tylko od terminu, nie od priorytetu.
 - Zmiana priorytetów nie usuwa ani nie resetuje historii.
 
 ### Kolejność tworzenia treści
@@ -104,7 +104,7 @@ Krok 7 we wszystkich: „Umiem” przesuwa na kolejny odstęp 1 → 3 → 7 → 
 4. **Transfer:** polecasz koledze telefon. Powiedz, który i dlaczego.
 5. **Reakcja (~5 s):** *Do you think people use their phones too much?*
 6. **Rozmowa (60 s):** *Is it better to live in a big city or a small town?* Dwie opinie, każda z „because”.
-7. **Powtórka:** sytuacja „Szef pyta o nowy sposób pracy zespołu” — wypowiedz opinię z powodem.
+7. **Powtórka w dniach 1 → 3 → 7 → 14 → 30** (każdy odstęp po udanej poprzedniej; „Jeszcze nie” wraca w sesji po 3–5 kartach, najwyżej 2 razy, potem od 1 dnia). Zadanie: sytuacja „Szef pyta o nowy sposób pracy zespołu” — wypowiedz opinię z powodem.
 
 ### Pętla B — CN-07 „That's a good point, but …”
 1. **Poznaj:** najpierw uznajesz argument, potem dodajesz swój. „That's a good point, but what about the cost?”
@@ -113,7 +113,7 @@ Krok 7 we wszystkich: „Umiem” przesuwa na kolejny odstęp 1 → 3 → 7 → 
 4. **Transfer:** przyjaciel namawia cię na wakacje samochodem. Uznaj argument i sprzeciw się.
 5. **Reakcja:** *Cash is useless now. Everyone should pay by card.*
 6. **Rozmowa:** klient mówi, że konkurencja jest tańsza. Trzy wymiany: uznaj, odpowiedz, zapytaj.
-7. **Powtórka:** nowy argument rozmówcy bez podpowiedzi konstrukcji.
+7. **Powtórka w dniach 1 → 3 → 7 → 14 → 30** (każdy odstęp po udanej poprzedniej; „Jeszcze nie” wraca w sesji po 3–5 kartach, najwyżej 2 razy, potem od 1 dnia). Zadanie: nowy argument rozmówcy bez podpowiedzi konstrukcji.
 
 ### Pętla C — CN-24 „I'd rather … than …”
 1. **Poznaj:** wybór jednej z dwóch rzeczy. „I'd rather walk than take the bus.” Po „rather” i „than” czasownik bez „to”.
@@ -122,7 +122,7 @@ Krok 7 we wszystkich: „Umiem” przesuwa na kolejny odstęp 1 → 3 → 7 → 
 4. **Transfer:** kelner proponuje stolik na zewnątrz lub w środku. Wybierz i dodaj powód.
 5. **Reakcja:** *Would you rather work early or late?*
 6. **Rozmowa:** planujesz weekend ze znajomym; odrzuć dwie propozycje i zaproponuj swoją (CN-26).
-7. **Powtórka:** „Szef pyta: spotkanie online czy w biurze?”
+7. **Powtórka w dniach 1 → 3 → 7 → 14 → 30** (każdy odstęp po udanej poprzedniej; „Jeszcze nie” wraca w sesji po 3–5 kartach, najwyżej 2 razy, potem od 1 dnia). Zadanie: „Szef pyta: spotkanie online czy w biurze?”
 
 ### Pętla D — CN-20 „I ended up …ing”
 1. **Poznaj:** jak coś się ostatecznie skończyło, często inaczej niż w planie. „We ended up staying the whole night.”
@@ -131,7 +131,7 @@ Krok 7 we wszystkich: „Umiem” przesuwa na kolejny odstęp 1 → 3 → 7 → 
 4. **Transfer:** spóźniłeś się na pociąg. Jak to się skończyło?
 5. **Reakcja:** *So what did you do on Saturday?*
 6. **Rozmowa (90 s):** opowiedz o planie, który się nie udał: co planowałeś, co się stało (CN-21), jak się skończyło.
-7. **Powtórka:** nowy temat historii („zakupy przez internet”).
+7. **Powtórka w dniach 1 → 3 → 7 → 14 → 30** (każdy odstęp po udanej poprzedniej; „Jeszcze nie” wraca w sesji po 3–5 kartach, najwyżej 2 razy, potem od 1 dnia). Zadanie: nowy temat historii („zakupy przez internet”).
 
 ### Pętla E — CN-29 „If I were you, I'd …”
 1. **Poznaj:** łagodna rada. „If I were you, I'd wait a few days.”
@@ -140,7 +140,7 @@ Krok 7 we wszystkich: „Umiem” przesuwa na kolejny odstęp 1 → 3 → 7 → 
 4. **Transfer:** znajomy chce kupić drogi laptop do prostych zadań.
 5. **Reakcja:** *My boss keeps emailing me at night. What should I do?*
 6. **Rozmowa:** przyjaciel waha się, czy zmienić pracę: dopytaj (CN-13, CN-14), potem doradź i uzasadnij.
-7. **Powtórka:** nowy problem bez wzoru.
+7. **Powtórka w dniach 1 → 3 → 7 → 14 → 30** (każdy odstęp po udanej poprzedniej; „Jeszcze nie” wraca w sesji po 3–5 kartach, najwyżej 2 razy, potem od 1 dnia). Zadanie: nowy problem bez wzoru.
 
 **Droga od frazy do własnych myśli:** kroki 2–3 dają gotowe zdanie z modelem, krok 4 zmienia sytuację, krok 5 zabiera tekst po polsku, krok 6 wymaga kilku zdań z własną treścią, krok 7 nie podpowiada nawet konstrukcji.
 
@@ -171,7 +171,8 @@ Przebieg każdego (30–120 s): **opinia → uzasadnienie → przykład → kont
 | OP-05 | Big city or small town? | praca, rozrywka | koszty, hałas | „Life in a small town gets boring.” | CN-24, CN-12, CN-10 |
 | OP-06 | Is money the most important thing in a job? | bezpieczeństwo | atmosfera, rozwój | „You can't pay rent with a nice atmosphere.” | CN-11, CN-29, CN-30 |
 
-## 7. Parametry do akceptacji (propozycje, nie wymagania)
+## 7. Parametry zatwierdzone
 - Trudna fraza wraca po 3–5 kartach, **najwyżej 2 razy w sesji**; potem trafia na następny dzień. Gdy do końca sesji zostało mniej niż 3 karty, wraca raz na końcu.
-- Podział 70/30 między priorytety a resztę.
+- Podział 70/30 między priorytety a resztę — wartość domyślna, konfigurowalna.
+- Stare fiszki powitalne (A1): import jako nieaktywne, niewliczane do 200.
 - Pierwsza partia 60 fraz przed pełnymi 200.
