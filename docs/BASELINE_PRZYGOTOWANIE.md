@@ -9,7 +9,7 @@ Uzupełnia [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) (tam szczegóły
 | # | Krok | Kto | Stan 2026-12-26 |
 |---|---|---|---|
 | A1 | `ALLOWED_DB_HOSTS` w `.env.local` | właściciel | ✅ sprawdzone |
-| A2 | `ALLOWED_USER_IDS` w `.env.local` | właściciel | brak |
+| A2 | `ALLOWED_USER_IDS` w `.env.local` | właściciel | ✅ sprawdzone |
 | A3 | Narzędzia PostgreSQL (`pg_dump`, `pg_restore`) | właściciel | brak |
 | A4 | Backup `pg_dump` i jego weryfikacja | właściciel + Claude | — |
 | A5 | Test logowania i odmowy dostępu | właściciel + Claude | — |
