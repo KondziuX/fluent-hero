@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "batch": "batch-01",
-  "status": "review",
+  "status": "approved",
   "phrases": [
     {
       "publicId": "PH-0001",
@@ -43,7 +43,7 @@
       "level": "B1",
       "speechAct": "statement",
       "situation": "Spotkanie zespołu: co poprawić w sklepie internetowym.",
-      "pl": "Myślę, że powinniśmy najpierw poprawić koszyk, bo tam tracimy klientów.",
+      "pl": "Myślę, że powinniśmy najpierw poprawić finalizację zamówienia, bo tam tracimy klientów.",
       "en": "I think we should fix the checkout first because that's where we're losing people.",
       "alternatives": [
         "I think the checkout should come first because that's where customers drop off."
@@ -619,7 +619,7 @@
       "level": "B2",
       "speechAct": "reaction",
       "situation": "Na zebraniu popierasz pomysł koleżanki, by uprościć formularz.",
-      "pl": "Zgadzam się z Anią co do formularza, jest po prostu za długi.",
+      "pl": "Zgadzam się z Anią co do formularza rejestracji, jest po prostu za długi.",
       "en": "I'm with Anna on the sign-up form. It's just too long.",
       "alternatives": [
         "I'm with you on that, Anna. The form's way too long."
@@ -924,7 +924,7 @@
       ],
       "transferExercise": {
         "task": "Sparafrazuj szefa, który chce więcej szczegółów w raportach.",
-        "sampleAnswer": "So what you're saying is, you'd like the numbers broken down by week?"
+        "sampleAnswer": "So what you're saying is, you'd like more detail in the reports?"
       },
       "quickReaction": {
         "question": "It works on my laptop, but not on my phone, and only since yesterday.",
@@ -1147,7 +1147,7 @@
         }
       ],
       "transferExercise": {
-        "task": "Przejdź od rozmowy o słuchawkach do ulubionego podcastu.",
+        "task": "Przejdź od rozmowy o słuchawkach do pytania o polecane podcasty.",
         "sampleAnswer": "Speaking of headphones, have you got any podcasts you'd recommend?"
       },
       "quickReaction": {
@@ -1259,10 +1259,10 @@
       "level": "B2",
       "speechAct": "statement",
       "situation": "Wspominasz kolację, na której nic nie poszło zgodnie z planem.",
-      "pl": "Stolika nie było, więc skończyło się na tym, że jedliśmy kebab na ławce. I było super.",
-      "en": "They'd lost our booking, so we ended up eating kebabs on a bench. It was great, actually.",
+      "pl": "Nie było dla nas stolika, więc skończyło się na tym, że jedliśmy kebab na ławce. I było super.",
+      "en": "There was no table for us, so we ended up eating kebabs on a bench. It was great, actually.",
       "alternatives": [
-        "Our table had vanished, so we ended up having kebabs on a bench."
+        "We couldn't get a table, so we ended up having kebabs on a bench."
       ],
       "transferExamples": [
         {
@@ -1322,8 +1322,8 @@
       "constructionId": "CN-21",
       "level": "B2",
       "speechAct": "statement",
-      "situation": "Dzwonisz do kogoś, kto właśnie miał dzwonić do ciebie.",
-      "pl": "Co za zbieg okoliczności, właśnie miałem do ciebie dzwonić, kiedy zobaczyłem twój numer.",
+      "situation": "Dzwoni do ciebie osoba, do której właśnie miałeś zadzwonić.",
+      "pl": "Co za zbieg okoliczności, właśnie miałem do ciebie dzwonić, kiedy wyświetliło się twoje imię.",
       "en": "That's funny, I was about to call you when your name popped up.",
       "alternatives": [
         "No way, I was just about to ring you!"
@@ -1468,7 +1468,7 @@
       ],
       "transferExercise": {
         "task": "Powiedz, że rozważasz zmianę dostawcy.",
-        "sampleAnswer": "I'm thinking of switching suppliers after what happened."
+        "sampleAnswer": "I'm thinking of switching suppliers."
       },
       "quickReaction": {
         "question": "What's the next step for your business?",
@@ -1483,8 +1483,8 @@
       "level": "B1",
       "speechAct": "statement",
       "situation": "Kelner proponuje stolik przy wejściu.",
-      "pl": "Wolałbym usiąść w środku niż przy drzwiach, jeśli to możliwe.",
-      "en": "I'd rather sit inside than by the door, if that's okay.",
+      "pl": "Wolałbym usiąść trochę głębiej niż tuż przy drzwiach, jeśli to możliwe.",
+      "en": "I'd rather sit further inside than right by the door, if that's possible.",
       "alternatives": [
         "Could we sit further in? I'd rather not be by the door."
       ],
@@ -1590,8 +1590,8 @@
           "en": "I'm more into hiking than sunbathing."
         },
         {
-          "pl": "Nie przepadam za sportem w telewizji, wolę sam pograć.",
-          "en": "I'm more into playing than watching."
+          "pl": "Wolę sam grać w różne sporty, niż je oglądać.",
+          "en": "I'm more into playing sport than watching it."
         }
       ],
       "transferExercise": {
@@ -1883,8 +1883,8 @@
         }
       ],
       "transferExercise": {
-        "task": "Powiedz, co zmieniłbyś w szkołach, gdybyś mógł.",
-        "sampleAnswer": "If I had the chance to change schools, I'd teach kids how to manage money."
+        "task": "Powiedz, co zmieniłbyś w systemie edukacji, gdybyś mógł.",
+        "sampleAnswer": "If I had the chance to change the education system, I'd teach kids how to manage money."
       },
       "quickReaction": {
         "question": "What would you change about where you live?",

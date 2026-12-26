@@ -2,6 +2,9 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Etap 3A zakończony (2026-12-26)
+- content: poprawki PH-0002, 0029, 0036, 0040, 0042, 0047, 0059 (właściciel) oraz 0020, 0046, 0050 (przegląd rozbieżności); partia 01 = `approved`.
+
 ## Partia 01 fraz (2026-12-26)
 - Etap 3A zatwierdzony; dodatkowo: 70/30 konfigurowalne, pełny harmonogram SRS w pętlach, `pg_dump` obowiązkowy przed baseline.
 - content: 60 fraz B1/B2 (`content/phrases/batch-01.json` i `.md`), status `review`.

@@ -1,7 +1,7 @@
-# Partia 01 — 60 fraz B1/B2 (do oceny)
+# Partia 01 — 60 fraz B1/B2 (zatwierdzona 2026-12-26)
 
 Wersja do czytania. Źródłem danych jest [batch-01.json](batch-01.json); przy poprawkach zmieniamy JSON i ten plik razem.
-Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
+Ewentualne późniejsze poprawki zgłaszaj po ID; ID fraz się nie zmieniają.
 
 | Kategoria | Fraz |
 |---|---|
@@ -31,7 +31,7 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 ### PH-0002 · Praca, biznes i e-commerce · B1 · statement
 *Spotkanie zespołu: co poprawić w sklepie internetowym.*
 
-- **PL:** Myślę, że powinniśmy najpierw poprawić koszyk, bo tam tracimy klientów.
+- **PL:** Myślę, że powinniśmy najpierw poprawić finalizację zamówienia, bo tam tracimy klientów.
 - **EN:** I think we should fix the checkout first because that's where we're losing people.
 - **Też można:** I think the checkout should come first because that's where customers drop off.
 - **Przykłady transferu:** Myślę, że nie warto teraz obniżać cen, bo i tak mamy małą marżę. → *I think we shouldn't cut prices right now because our margin's already thin.* • Myślę, że przyda nam się ktoś do obsługi klienta, bo nie wyrabiamy. → *I think we need someone on customer support because we can't keep up.*
@@ -229,7 +229,7 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 ### PH-0020 · Praca, biznes i e-commerce · B2 · reaction
 *Na zebraniu popierasz pomysł koleżanki, by uprościć formularz.*
 
-- **PL:** Zgadzam się z Anią co do formularza, jest po prostu za długi.
+- **PL:** Zgadzam się z Anią co do formularza rejestracji, jest po prostu za długi.
 - **EN:** I'm with Anna on the sign-up form. It's just too long.
 - **Też można:** I'm with you on that, Anna. The form's way too long.
 - **Przykłady transferu:** Zgadzam się z tobą co do terminu, jest nierealny. → *I'm with you on the deadline. It's not realistic.* • Zgadzam się z tobą, że trzeba to najpierw policzyć. → *I'm with you on running the numbers first.*
@@ -333,7 +333,7 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 - **EN:** So what you're saying is, the payment went through but the order never showed up?
 - **Też można:** So, if I've got this right, you were charged but there's no order?
 - **Przykłady transferu:** Czyli mówisz, że musimy zacząć od nowa? → *So what you're saying is, we have to start over?* • Czyli twierdzisz, że to nasza wina? → *So what you're saying is, it's our fault?*
-- **Ćwiczenie transferu:** Sparafrazuj szefa, który chce więcej szczegółów w raportach. → *So what you're saying is, you'd like the numbers broken down by week?*
+- **Ćwiczenie transferu:** Sparafrazuj szefa, który chce więcej szczegółów w raportach. → *So what you're saying is, you'd like more detail in the reports?*
 - **Szybka reakcja:** „It works on my laptop, but not on my phone, and only since yesterday.” → *So what you're saying is, something changed yesterday on mobile?*
 
 ### PH-0030 · Opinie i argumentowanie · B2 · follow-up
@@ -409,7 +409,7 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 - **EN:** Speaking of phones, I came across a really good planning app the other day.
 - **Też można:** That reminds me, I found a great app for planning stuff recently.
 - **Przykłady transferu:** Skoro mowa o grach, grałeś w coś nowego? → *Speaking of games, have you played anything new?* • Skoro o tym mowa, muszę zrobić kopię zdjęć. → *Speaking of which, I need to back up my photos.*
-- **Ćwiczenie transferu:** Przejdź od rozmowy o słuchawkach do ulubionego podcastu. → *Speaking of headphones, have you got any podcasts you'd recommend?*
+- **Ćwiczenie transferu:** Przejdź od rozmowy o słuchawkach do pytania o polecane podcasty. → *Speaking of headphones, have you got any podcasts you'd recommend?*
 - **Szybka reakcja:** „My laptop took twenty minutes to start this morning.” → *Speaking of old tech, I've finally got rid of my printer.*
 
 ## CN-19: I used to …
@@ -449,9 +449,9 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 ### PH-0040 · Restauracje i zakupy · B2 · statement
 *Wspominasz kolację, na której nic nie poszło zgodnie z planem.*
 
-- **PL:** Stolika nie było, więc skończyło się na tym, że jedliśmy kebab na ławce. I było super.
-- **EN:** They'd lost our booking, so we ended up eating kebabs on a bench. It was great, actually.
-- **Też można:** Our table had vanished, so we ended up having kebabs on a bench.
+- **PL:** Nie było dla nas stolika, więc skończyło się na tym, że jedliśmy kebab na ławce. I było super.
+- **EN:** There was no table for us, so we ended up eating kebabs on a bench. It was great, actually.
+- **Też można:** We couldn't get a table, so we ended up having kebabs on a bench.
 - **Przykłady transferu:** Skończyło się na tym, że podzieliliśmy rachunek. → *We ended up splitting the bill.* • Skończyło się na tym, że wziąłem deser na wynos. → *I ended up taking dessert home.*
 - **Ćwiczenie transferu:** Opowiedz, jak zakupy po jedną rzecz skończyły się inaczej. → *I went in for milk and ended up spending two hundred.*
 - **Szybka reakcja:** „What did you have in the end?” → *I ended up ordering the same thing as always.*
@@ -469,9 +469,9 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 - **Szybka reakcja:** „Did you end up quitting that job?” → *Well, I was about to hand in my notice when they offered me a raise.*
 
 ### PH-0042 · Rozmowy telefoniczne · B2 · statement
-*Dzwonisz do kogoś, kto właśnie miał dzwonić do ciebie.*
+*Dzwoni do ciebie osoba, do której właśnie miałeś zadzwonić.*
 
-- **PL:** Co za zbieg okoliczności, właśnie miałem do ciebie dzwonić, kiedy zobaczyłem twój numer.
+- **PL:** Co za zbieg okoliczności, właśnie miałem do ciebie dzwonić, kiedy wyświetliło się twoje imię.
 - **EN:** That's funny, I was about to call you when your name popped up.
 - **Też można:** No way, I was just about to ring you!
 - **Przykłady transferu:** Właśnie miałem się rozłączyć, kiedy ktoś odebrał. → *I was about to hang up when someone finally answered.* • Właśnie miałem o to zapytać. → *I was just about to ask that.*
@@ -519,7 +519,7 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 - **EN:** I'm thinking of expanding into Germany, but I want to run the numbers first.
 - **Też można:** I've been considering selling to Germany, but I need to crunch the numbers first.
 - **Przykłady transferu:** Myślę o zmianie pracy. → *I'm thinking of changing jobs.* • Zastanawiam się, czy nie poprosić o podwyżkę. → *I'm thinking of asking for a raise.*
-- **Ćwiczenie transferu:** Powiedz, że rozważasz zmianę dostawcy. → *I'm thinking of switching suppliers after what happened.*
+- **Ćwiczenie transferu:** Powiedz, że rozważasz zmianę dostawcy. → *I'm thinking of switching suppliers.*
 - **Szybka reakcja:** „What's the next step for your business?” → *I'm thinking of hiring someone part-time to handle orders.*
 
 ## CN-24: I'd rather … than …
@@ -527,8 +527,8 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 ### PH-0047 · Restauracje i zakupy · B1 · statement
 *Kelner proponuje stolik przy wejściu.*
 
-- **PL:** Wolałbym usiąść w środku niż przy drzwiach, jeśli to możliwe.
-- **EN:** I'd rather sit inside than by the door, if that's okay.
+- **PL:** Wolałbym usiąść trochę głębiej niż tuż przy drzwiach, jeśli to możliwe.
+- **EN:** I'd rather sit further inside than right by the door, if that's possible.
 - **Też można:** Could we sit further in? I'd rather not be by the door.
 - **Przykłady transferu:** Wolę zapłacić kartą niż szukać bankomatu. → *I'd rather pay by card than look for a cash machine.* • Wolałbym herbatę niż kawę o tej porze. → *I'd rather have tea than coffee at this hour.*
 - **Ćwiczenie transferu:** Wybierz między daniem ostrym a łagodnym i dodaj powód. → *I'd rather have something mild than sweat through dinner.*
@@ -562,7 +562,7 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 - **PL:** Szczerze mówiąc, bardziej lubię spokojne wieczory z planszówkami.
 - **EN:** To be honest, I'm more into quiet nights with board games.
 - **Też można:** I'm more of a board-games-at-home kind of person, honestly.
-- **Przykłady transferu:** Bardziej ciągnie mnie w góry niż na plażę. → *I'm more into hiking than sunbathing.* • Nie przepadam za sportem w telewizji, wolę sam pograć. → *I'm more into playing than watching.*
+- **Przykłady transferu:** Bardziej ciągnie mnie w góry niż na plażę. → *I'm more into hiking than sunbathing.* • Wolę sam grać w różne sporty, niż je oglądać. → *I'm more into playing sport than watching it.*
 - **Ćwiczenie transferu:** Powiedz, co wolisz robić zamiast siłowni. → *I'm more into cycling than lifting weights.*
 - **Szybka reakcja:** „Are you coming clubbing with us?” → *I'm more into pubs where you can actually hear each other.*
 
@@ -663,7 +663,7 @@ Uwagi zgłaszaj po ID, np. „PH-0007: inne zdanie”.
 - **EN:** If I had a say in the city budget, I'd put the money into trams first.
 - **Też można:** If I had any say in how the city spends money, trams would come first.
 - **Przykłady transferu:** Gdybym miał wybór, pracowałbym cztery dni. → *If I had the choice, I'd work four days a week.* • Gdybym miał więcej czasu, więcej bym czytał. → *If I had more time, I'd read a lot more.*
-- **Ćwiczenie transferu:** Powiedz, co zmieniłbyś w szkołach, gdybyś mógł. → *If I had the chance to change schools, I'd teach kids how to manage money.*
+- **Ćwiczenie transferu:** Powiedz, co zmieniłbyś w systemie edukacji, gdybyś mógł. → *If I had the chance to change the education system, I'd teach kids how to manage money.*
 - **Szybka reakcja:** „What would you change about where you live?” → *If I had the power, I'd get cars out of the city centre.*
 
 ### PH-0060 · Historie i doświadczenia · B2 · statement

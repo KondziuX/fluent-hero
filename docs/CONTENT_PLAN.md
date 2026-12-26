@@ -1,6 +1,6 @@
 # Plan treści — Etap 3A
 
-Status: **struktura zatwierdzona przez właściciela** (Etap 3A, 2026-12-26), razem z 6 decyzjami. Pierwsza partia 60 fraz: [batch-01.md](../content/phrases/batch-01.md) (czeka na ocenę); w aplikacji i bazie nie ma jeszcze żadnej z nich. Metoda nadrzędna: [LEARNING_METHOD.md](LEARNING_METHOD.md).
+Status: **struktura zatwierdzona przez właściciela** (Etap 3A, 2026-12-26), razem z 6 decyzjami. Pierwsza partia 60 fraz: [batch-01.md](../content/phrases/batch-01.md) (zatwierdzona, Etap 3A zakończony); w aplikacji i bazie nie ma jeszcze żadnej z nich. Metoda nadrzędna: [LEARNING_METHOD.md](LEARNING_METHOD.md).
 
 Zasada przewodnia: jednostką nauki jest **konstrukcja**, a fraza to jej przykład. Właściciel zna słownictwo, więc treść ćwiczy jego **użycie**, nie nowe słówka.
 
