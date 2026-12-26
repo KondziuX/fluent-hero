@@ -11,6 +11,7 @@ components/     komponenty UI
 data/           stare treści fiszek zapisane w kodzie (do migracji do bazy)
 db/             schema.ts, index.ts, guard.ts, skrypty (seed, update-*, clear-*, migrate-*)
 lib/            czyste funkcje: env, auth, access, db-guard (+ testy *.test.ts)
+public/sw.js    service worker (tylko statyczne pliki); app/manifest.ts, public/icons/
 middleware.ts   Clerk + ograniczenie dostępu (w Next 16 docelowo proxy.ts)
 ```
 

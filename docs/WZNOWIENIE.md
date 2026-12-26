@@ -1,6 +1,6 @@
 # Wznowienie pracy w nowej sesji Claude Code
 
-Stan (2026-12-26): **Etap 3 rozpoczęty, niezakończony.** [CONTENT_PLAN.md](CONTENT_PLAN.md) zatwierdzony, partia 01 zatwierdzona (Etap 3A zakończony); [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) nie został wykonany. Szczegółowy status: [PLAN.md](PLAN.md).
+Stan (2026-12-26): **Etap 4 zaimplementowany, czeka na ocenę.** Etap 3 częściowo zakończony: 3A ✅, baseline ([DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md)) świadomie odłożony. Szczegółowy status: [PLAN.md](PLAN.md).
 
 ## 1. Przygotowanie (PowerShell)
 ```powershell
@@ -42,7 +42,7 @@ Przeczytaj też docs/CONTENT_PLAN.md i docs/DRIZZLE_BASELINE_PLAN.md. Sprawdź a
 
 Obowiązują wszystkie zasady z CLAUDE.md: tylko dev-2.0, bez git push, bez wdrożeń, bez migracji/db:push/db:seed bez mojej zgody, bez npm audit fix --force, nie ruszać .clerk i .env.local, nie ujawniać sekretów. Nowe moduły: Clean Code, testy Vitest, lint bez nowych uwag.
 
-Etap 3 jest rozpoczęty. Kolejnych partii fraz nie twórz bez mojej prośby i nie wykonuj żadnego kroku baseline z bazą bez mojej osobnej zgody.
+Nie rozpoczynaj Etapu 5 ani baseline bez mojej zgody.
 ```
 
 ## 5. Kontrola przed pierwszą operacją na bazie

@@ -2,6 +2,14 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Etap 4 — nowy interfejs (2026-12-26)
+- feat(ui): ciemny motyw na tokenach (#101418 / #20262E / #5EE6A0), układ mobile-first, dolna nawigacja Start / Moje frazy / Postępy / Ustawienia.
+- feat(ui): nowy ekran Start i szkielety pozostałych ekranów; funkcje z przyszłych etapów oznaczone „Wkrótce”, bez fikcyjnych statystyk.
+- ui: ukryte XP, serca, sklep, ranking, misje i blokady lekcji (usunięte komponenty i strony; stare adresy przekierowują). Stare lekcje pod `/lekcje`. Dane w bazie bez zmian, XP nadal się zapisuje.
+- quiz: błędna odpowiedź nie odbiera już serc.
+- feat(pwa): manifest, ikony, service worker (cache tylko statycznych plików), strona offline.
+- 3B (baseline) odłożony decyzją właściciela; bez migracji i zmian schematu.
+
 ## Etap 3B — przygotowanie (2026-12-26)
 - docs: `BASELINE_PRZYGOTOWANIE.md` — zabezpieczenia przed baseline, backup `pg_dump`, test dostępu, kolejność. Baseline niewykonany.
 

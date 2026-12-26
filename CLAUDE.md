@@ -52,7 +52,7 @@ Komunikacja z właścicielem: **po polsku**. Interfejs aplikacji: po polsku.
 | `npm run dev` | serwer deweloperski (tylko localhost) |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm test` | Vitest (testy jednostkowe, bez bazy) |
-| `npm run lint` | `eslint .` (stan bazowy: 36 problemów, w tym 16 błędów — do sprzątania) |
+| `npm run lint` | `eslint .` (stan bazowy: 24 problemy, w tym 7 błędów, w starym kodzie — do sprzątania) |
 | `npm run build` | build produkcyjny (tylko z `DATABASE_URL` → dev-2.0) |
 
 ## Clean Code i architektura (z MASTER PROMPTU)

@@ -12,8 +12,8 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 | 1b | Aktualizacje bezpieczeństwa (Clerk, Next, Drizzle, Zod, `npm audit fix` bez `--force`) | ✅ zrobione |
 | 1c | Naprawa uruchamiania lokalnego (`-H localhost`), skrypt `lint` | ✅ zrobione |
 | **2** | Clean code, infrastruktura testowa, dokumentacja | ✅ **zatwierdzony przez właściciela** z udokumentowanymi wyjątkami (stary kod, ESLint) |
-| **3** | 3A: struktura treści ([CONTENT_PLAN.md](CONTENT_PLAN.md)) • 3B: baseline Drizzle ([DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md)) | 🔄 **rozpoczęty**: 3A ✅ **zakończony** (partia 01, 60 fraz, `approved`); 3B ma plan, **baseline niewykonany i niezweryfikowany** |
-| 4 | Szkielet 2.0: ciemny motyw, dolna nawigacja, PWA, ukrycie serc/sklepu/rankingu/misji/blokad w UI | |
+| **3** | 3A: struktura treści ([CONTENT_PLAN.md](CONTENT_PLAN.md)) • 3B: baseline Drizzle ([DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md)) | ◐ **częściowo zakończony**: 3A ✅ (partia 01, 60 fraz, `approved`); 3B **świadomie odłożony** przez właściciela (2026-12-26) — plan gotowy, baseline niewykonany |
+| **4** | Szkielet 2.0: ciemny motyw, dolna nawigacja, PWA, ukrycie serc/sklepu/rankingu/misji/blokad w UI | ✅ zaimplementowany, **czeka na ocenę właściciela** i test na telefonie |
 | 5 | Model treści (migracje addytywne) + idempotentny import ~30 fraz z `data/flashcards.ts` | |
 | 6 | Głos: TTS, wybór głosu, tempo, Ustawienia | |
 | 7 | Pętla nauki — rdzeń: fiszki głosowe, zapis idempotentny, `lib/srs.ts` (1/3/7/14/30) | |
@@ -27,7 +27,7 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 ## Dokładny stan po Etapie 2
 - **Stos:** Next 16.5.3, React 19.2.3, TypeScript 5.9 (strict), Tailwind 4.1, Clerk 6.39.12, drizzle-orm 0.45.4 / drizzle-kit 0.31.11, Zod 4.6.7, Vitest 4.1.12, Node 24.
 - **Weryfikacja końcowa:** `npm run typecheck` ✅ • `npm test` ✅ 16/16 • `npm run build` ✅ • `npm audit --omit=dev` = **0** • `npm audit` = 4 umiarkowane (dev-only, łańcuch drizzle-kit → `@esbuild-kit/*` → esbuild; „naprawa” npm to major-downgrade drizzle-kit — **nie stosować**).
-- **ESLint:** 36 problemów (16 błędów, 20 ostrzeżeń) — **wyłącznie w starym kodzie** (`actions/*`, `app/(main)/learn|shop|leaderboard`, `app/lesson/*`, `app/intro/*`). Zostają do wymiany w Etapach 4–7; nie łatać osobno.
+- **ESLint:** po Etapie 4 zostały 24 problemy (7 błędów, 17 ostrzeżeń), wyłącznie w starym kodzie (`actions/*`, `app/lesson/*`, `app/intro/*`, `db/*`). Po Etapie 2 było ich 36.
 - **Baza dev-2.0 (liczniki bazowe, bez zmian):** challenge_options 92 • challenge_progress 0 • challenges 23 • courses 1 • lesson_progress 5 • lessons 7 • units 1 • user_progress 2. Brak schematu `drizzle.__drizzle_migrations` (do baseline w Etapie 3). **Żadna migracja nie była uruchomiona.**
 - **Dane historyczne:** nietknięte. Stare konto Clerk usunięte przez właściciela celowo; jego wiersze to osierocona historia (bez przenoszenia). Nauka startuje od zera.
 
@@ -35,9 +35,11 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mieć testy Vitest dla logiki, (3) przechodzić `typecheck`, `npm test` i `eslint` **bez nowych błędów i ostrzeżeń** (plik nowy = 0 uwag), (4) nie używać `any`, (5) pobierać `userId` tylko z `auth()`. Wyjątek dotyczy wyłącznie starego kodu wymienionego wyżej.
 
 ## Pozostałe zadania techniczne
-- **Teraz:** przygotowanie do baseline krok po kroku wg [BASELINE_PRZYGOTOWANIE.md](BASELINE_PRZYGOTOWANIE.md); zaczynamy od A1.
+- **Teraz:** ocena Etapu 4 przez właściciela.
+- **Etap 5 wymaga najpierw 3B** (migracje addytywne po baseline i po `pg_dump`).
+- Etap 4, do sprawdzenia: instalacja PWA i wygląd na prawdziwym Androidzie (wymaga adresu HTTPS albo przekierowania portu przez USB); widgety Clerk są po angielsku (polska lokalizacja to nowa zależność `@clerk/localizations` — za zgodą).
 - Treść: partia 01 zatwierdzona; kolejne partie (do 200) w Etapie 13 lub na wyraźną prośbę.
-- Etap 3B: wykonanie [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) — każdy krok z bazą za osobną zgodą; najpierw otwarte kwestie bezpieczeństwa nr 1 i 6. **Przed baseline obowiązkowy niezależny `pg_dump`.**
+- Etap 3B (odłożony): wykonanie [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) — każdy krok z bazą za osobną zgodą; najpierw otwarte kwestie bezpieczeństwa nr 1 i 6. **Przed baseline obowiązkowy niezależny `pg_dump`.**
 - Migracja `middleware.ts` → `proxy.ts` (ostrzeżenie Next 16).
 - Ustawienie `turbopack.root` (ostrzeżenie o lockfile w katalogu nadrzędnym).
 - Neutralizacja/usunięcie jednorazowych skryptów `db/clear-old-progress.ts`, `db/update-*.ts`, `db/migrate-lesson-progress.ts` po Etapie 5 (za zgodą).
@@ -46,8 +48,8 @@ Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mie
 ## Otwarte kwestie bezpieczeństwa
 | # | Kwestia | Kto | Uwagi |
 |---|---|---|---|
-| 1 | `ALLOWED_DB_HOSTS` nie jest ustawione w `.env.local` | właściciel | Bez tego skrypty `db/*` i `drizzle-kit` odmawiają (zamierzone), a serwer dev tylko ostrzega |
-| 2 | `ALLOWED_USER_IDS` nie jest ustawione | właściciel | Lokalnie dostęp otwarty; **w produkcji bez listy dostęp jest zamknięty** |
+| 1 | `ALLOWED_DB_HOSTS` | — | ✅ ustawione i sprawdzone (2026-12-26) |
+| 2 | `ALLOWED_USER_IDS` | — | ✅ ustawione lokalnie (nowe konto). **W produkcji bez listy dostęp jest zamknięty** |
 | 3 | Restrictions w Clerk (allowlist / wyłączenie rejestracji) | właściciel | Zależne od planu Clerk; niesprawdzone |
 | 4 | Kopia katalogu `.clerk` | właściciel | Nie zrobiona; nie usuwać i nie modyfikować katalogu |
 | 5 | Klucze Clerk i connection stringi w menedżerze haseł | właściciel | Niepotwierdzone |
@@ -56,7 +58,7 @@ Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mie
 | 8 | Produkcyjna baza Neon | — | Niedotykana. Opcjonalne porównanie liczników w SQL Editor Neon (tylko odczyt) |
 | 9 | Aplikacja używa instancji Clerk **Development** (klucze testowe) | decyzja | Przejście na Production zmieniłoby ID użytkowników — nie robić bez osobnej decyzji |
 | 10 | Brak `proxy.ts`/dodatkowego sprawdzania `auth()` w starych stronach | do przebudowy | Middleware nie może być jedyną barierą — nowe akcje zawsze sprawdzają `auth()` |
-| 11 | Service worker (przyszły, Etap 4) | zasada | Cache tylko statycznego shellu; nigdy HTML zalogowanych, POST/Server Actions, `/api/*` |
+| 11 | Service worker | zasada | Zaimplementowany (`public/sw.js`): w pamięci tylko `/_next/static`, ikony i strona offline; test `lib/service-worker.test.ts` |
 | 12 | Plik `dev.log` leży na dysku (nietrackowany, ignorowany) | — | Może zawierać stare logi; nie commitować |
 
 ## Pokrycie wymagań MASTER PROMPTU przez etapy
