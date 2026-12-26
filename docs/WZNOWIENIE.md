@@ -1,6 +1,6 @@
 # Wznowienie pracy w nowej sesji Claude Code
 
-Stan: koniec Etapu 2 (zatwierdzony). **Etap 3 nie jest rozpoczęty.** Szczegółowy status: [PLAN.md](PLAN.md).
+Stan (2026-12-26): **Etap 3 rozpoczęty, niezakończony.** [CONTENT_PLAN.md](CONTENT_PLAN.md) czeka na akceptację; [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) nie został wykonany. Szczegółowy status: [PLAN.md](PLAN.md).
 
 ## 1. Przygotowanie (PowerShell)
 ```powershell
@@ -38,11 +38,11 @@ Kontynuujemy przebudowę Fluent Hero 2.0 w E:\Kondzio\Projekty\Fluent-Hero\fluen
 
 Najpierw przeczytaj w tej kolejności: CLAUDE.md, docs/PLAN.md, docs/LEARNING_METHOD.md, docs/PRODUCT_SPEC.md, docs/ARCHITECTURE.md, docs/AUDIT.md, CHANGELOG.md, docs/WZNOWIENIE.md oraz pamięć projektu. Nie dopisuj wymagań z głowy — jeśli czegoś brakuje, zgłoś lukę.
 
-Potem sprawdź (bez wypisywania sekretów): aktywną gałąź, git status, że DATABASE_URL wskazuje wyłącznie dev-2.0, oraz uruchom npm run typecheck, npm test i npm run build. Zgłoś wynik.
+Przeczytaj też docs/CONTENT_PLAN.md i docs/DRIZZLE_BASELINE_PLAN.md. Sprawdź aktywną gałąź i git status (bez wypisywania sekretów).
 
 Obowiązują wszystkie zasady z CLAUDE.md: tylko dev-2.0, bez git push, bez wdrożeń, bez migracji/db:push/db:seed bez mojej zgody, bez npm audit fix --force, nie ruszać .clerk i .env.local, nie ujawniać sekretów. Nowe moduły: Clean Code, testy Vitest, lint bez nowych uwag.
 
-Etapu 3 (baseline Drizzle + arkusz struktury kategorii fraz) NIE zaczynaj, dopóki nie napiszę „zaczynamy Etap 3”. Najpierw przedstaw mi raport stanu i plan Etapu 3 do zatwierdzenia.
+Etap 3 jest rozpoczęty. Nie twórz treści fraz przed akceptacją CONTENT_PLAN.md i nie wykonuj żadnego kroku baseline z bazą bez mojej osobnej zgody.
 ```
 
 ## 5. Kontrola przed pierwszą operacją na bazie

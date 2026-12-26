@@ -2,6 +2,12 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Etap 3 — rozpoczęty (2026-12-26)
+- docs: `CONTENT_PLAN.md` — kategorie, 30 konstrukcji, struktura frazy, 5 pętli, 5 scenariuszy, 6 tematów opinii (do akceptacji).
+- docs: `DRIZZLE_BASELINE_PLAN.md` — plan baseline oparty na zainstalowanym migratorze (niewykonany).
+- docs: doprecyzowane uprawnienia do fraz i idempotencja (`ARCHITECTURE.md`) oraz wymagania w `PRODUCT_SPEC.md` i `LEARNING_METHOD.md`.
+- Bez połączeń z bazą, migracji, zmian zależności i pusha.
+
 ## Poprawka 2026-12-23
 - fix(nav): usunięto linki „Powtórki” do nieistniejącej trasy `/reviews` (404). Powtórki wrócą w Etapie 7.
 

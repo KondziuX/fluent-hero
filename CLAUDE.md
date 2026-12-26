@@ -1,6 +1,6 @@
 # CLAUDE.md — zasady pracy nad Fluent Hero 2.0
 
-Prywatna aplikacja PWA (Android) do nauki **swobodnego mówienia po angielsku** (B1/B2), oparta na 6 filarach metody Piotra Kruka. Dokumenty: [docs/LEARNING_METHOD.md](docs/LEARNING_METHOD.md), [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/AUDIT.md](docs/AUDIT.md), [docs/PLAN.md](docs/PLAN.md), [CHANGELOG.md](CHANGELOG.md).
+Prywatna aplikacja PWA (Android) do nauki **swobodnego mówienia po angielsku** (B1/B2), oparta na 6 filarach metody Piotra Kruka. Dokumenty: [docs/LEARNING_METHOD.md](docs/LEARNING_METHOD.md), [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/AUDIT.md](docs/AUDIT.md), [docs/PLAN.md](docs/PLAN.md), [docs/CONTENT_PLAN.md](docs/CONTENT_PLAN.md), [docs/DRIZZLE_BASELINE_PLAN.md](docs/DRIZZLE_BASELINE_PLAN.md), [CHANGELOG.md](CHANGELOG.md).
 
 Wznowienie pracy w nowej sesji: [docs/WZNOWIENIE.md](docs/WZNOWIENIE.md). Aktualny status i otwarte kwestie bezpieczeństwa: [docs/PLAN.md](docs/PLAN.md).
 

@@ -24,7 +24,7 @@ Pozostałe 4: łańcuch `drizzle-kit → @esbuild-kit/* → esbuild` (serwer dew
 | `actions/*` | Serwer ufa wartościom z klienta (XP, liczniki); XP może być przyznawane wielokrotnie; nieatomowe `refillHearts`/`reduceHearts` | Nowe akcje: Zod, serwer wylicza wynik, idempotencja (Etap 7) |
 | `data/flashcards.ts` | Treść na stałe w kodzie (~30 fraz, ID `G1-01`…) | Migracja do bazy z `legacy_id` (Etap 5) |
 | `app/lesson/[lessonId]/page.tsx` | Twarde ID lekcji powiązane z serialami w bazie | Zastąpione modelem fraz/konstrukcji |
-| `components/mobile-nav.tsx` | Link do nieistniejącego `/reviews` (404) | Nowa nawigacja (Etap 4) |
+| `components/mobile-nav.tsx` | Link do nieistniejącego `/reviews` (404) | Usunięty 2026-12-23; nowa nawigacja w Etapie 4 |
 | `dialog-lesson.tsx` (402 linie) | Duży komponent, dosłowne dopasowanie odpowiedzi, kolory szesnastkowe w jasnym motywie | Przebudowa na ciemny motyw i samoocenę |
 | `lib/auth.ts` | Administrator po e-mailu | Do przeglądu przy przebudowie |
 | `db/clear-old-progress.ts` i inne `db/*.ts` | Destrukcyjne skrypty jednorazowe | **Nie uruchamiać**; chronione strażą bazy (odmowa bez `ALLOWED_DB_HOSTS`) |

@@ -23,16 +23,35 @@ middleware.ts   Clerk + ograniczenie dostępu (w Next 16 docelowo proxy.ts)
 - Gałąź Neon `dev-2.0` do pracy; produkcja i gałąź `backup-…` poza zasięgiem.
 - **Straż środowiska**: `db/guard.ts` (import jako pierwszy w skryptach i w `drizzle.config.ts`) oraz `db/index.ts` (w dev) sprawdzają endpoint z `DATABASE_URL` względem `ALLOWED_DB_HOSTS`. Logika w `lib/db-guard.ts` (czysta, testowana); komunikaty bez hasła.
 - Obecny schemat (8 tabel, stary system): courses, units, lessons, challenges, challenge_options, user_progress, challenge_progress, lesson_progress. Zostają nietknięte.
-- Brak historii migracji Drizzle — potrzebny **baseline** (Etap 3): `drizzle-kit pull` → porównanie ze schematem → migracja `0000_baseline` której **nie uruchamiamy**, tylko wpisujemy jej hash do `drizzle.__drizzle_migrations`.
+- Brak historii migracji Drizzle — potrzebny **baseline** (Etap 3). Procedura: [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md). O ponownym wykonaniu decyduje `created_at` w `drizzle.__drizzle_migrations`, nie hash.
 
 ## Planowany model danych (Etap 5+)
 `phrases` (stabilne `public_id`, `legacy_id` z `G1-01`…, `owner_user_id` NULL = treść wbudowana) • `constructions` • `categories` • `user_priorities` • `transfer_prompts` • `reaction_prompts` • `conversation_scenarios` + `scenario_turns` • `opinion_topics` • `user_phrase_selection` • `phrase_reviews` (append-only, źródło prawdy) • `phrase_progress` (pochodna) • `training_sessions` • `user_settings`.
 
 ## Zapisy: atomowość i idempotencja
-Klient generuje `client_event_id`; unikalny indeks `(user_id, client_event_id)`; zapis jako `db.batch()` (insert `ON CONFLICT DO NOTHING` + aktualizacja `phrase_progress` zależna od tego insertu). Powtórka żądania nie dubluje historii ani nie przesuwa harmonogramu.
+Klient generuje `client_event_id`; unikalny indeks `(user_id, client_event_id)`.
 
-## Warstwa repozytoriów
-Wszystkie zapytania o frazy i postęp przez `features/*/repo.ts` z `userId` z `auth()`. Frazy: `owner_user_id = userId OR owner_user_id IS NULL`. Testy izolacji użytkowników (A nie czyta/edytuje/usuwa fraz B, nawet znając ID).
+**Samo `db.batch()` nie daje idempotencji** — daje tylko jedną transakcję. Aktualizacja postępu musi zależeć od tego, czy zdarzenie **rzeczywiście zostało dodane**:
+- preferowane jedno polecenie SQL: `WITH ins AS (INSERT INTO phrase_reviews … ON CONFLICT (user_id, client_event_id) DO NOTHING RETURNING …) INSERT INTO phrase_progress … SELECT … FROM ins ON CONFLICT … DO UPDATE …`;
+- gdy zdarzenie już istnieje, `ins` jest puste i postęp się nie zmienia;
+- nowy stan liczony w SQL z bieżącego wiersza (np. `streak + 1`), a nie z wartości odczytanej wcześniej przez aplikację, żeby dwa równoległe zdarzenia się nie nadpisały.
+
+**Wymagane testy (Etap 7, na dev-2.0 lub poligonie):** ponowienie tego samego żądania, podwójne kliknięcie, dwa równoległe żądania z tym samym `client_event_id`, dwa równoległe różne zdarzenia tej samej frazy, błąd w połowie zapisu.
+
+## Warstwa repozytoriów i uprawnienia
+Wszystkie zapytania o frazy i postęp przez `features/*/repo.ts` z `userId` z `auth()`.
+
+| Operacja na frazie | Warunek |
+|---|---|
+| Odczyt | `owner_user_id = userId OR owner_user_id IS NULL` |
+| Edycja, archiwizacja | wyłącznie `owner_user_id = userId` |
+| Tworzenie | `owner_user_id` ustawia serwer na `userId`; klient go nie przekazuje |
+
+- Frazy wbudowane są dla zwykłego użytkownika **tylko do odczytu**. Warunek `owner_user_id IS NULL` nie może wystąpić w żadnym zapytaniu modyfikującym.
+- Prywatne frazy edytuje tylko właściciel. Treść wbudowaną zmienia wyłącznie kontrolowany import.
+- Własne frazy są archiwizowane (`archived_at`), nie usuwane; historia powtórek zostaje.
+- Testy izolacji: A nie czyta, nie edytuje i nie archiwizuje fraz B ani fraz wbudowanych, nawet znając ID.
+- Import JSON/CSV: walidacja Zod, limit rozmiaru, `publicId` i właściciel nadawane przez serwer (import nie może nadpisać cudzej ani wbudowanej frazy), ochrona przed formułami przy eksporcie CSV.
 
 ## PWA
 Manifest, ikony, service worker: cache wyłącznie statycznego shellu i strony offline; trasy zalogowane `network-only`. Weryfikacja: DevTools (Application → Cache Storage po wylogowaniu pusty) i prawdziwy Android.

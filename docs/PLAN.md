@@ -1,6 +1,6 @@
 # Plan etapów i aktualny status
 
-Stan na **2026-12-20 (koniec dnia)**. Gałąź lokalna `feature/fluent-hero-2` (14 commitów przed `main`, **nigdy niepushowana**), tag lokalny `backup/pre-2.0-2026-12-20`. Baza: Neon `dev-2.0`.
+Stan na **2026-12-26**. Gałąź lokalna `feature/fluent-hero-2` (**nigdy niepushowana**), tag lokalny `backup/pre-2.0-2026-12-20`. Baza: Neon `dev-2.0`.
 
 Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie właściciela, świeżym backupie i próbie na dev; **żadnych automatycznych pushów ani wdrożeń**; każdy krok to osobny lokalny commit. Pełne zasady: [../CLAUDE.md](../CLAUDE.md).
 
@@ -12,7 +12,7 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 | 1b | Aktualizacje bezpieczeństwa (Clerk, Next, Drizzle, Zod, `npm audit fix` bez `--force`) | ✅ zrobione |
 | 1c | Naprawa uruchamiania lokalnego (`-H localhost`), skrypt `lint` | ✅ zrobione |
 | **2** | Clean code, infrastruktura testowa, dokumentacja | ✅ **zatwierdzony przez właściciela** z udokumentowanymi wyjątkami (stary kod, ESLint) |
-| 3 | Baseline Drizzle + arkusz struktury kategorii/konstrukcji do akceptacji | ⏳ **następny, jeszcze nie rozpoczęty** |
+| **3** | 3A: struktura treści ([CONTENT_PLAN.md](CONTENT_PLAN.md)) • 3B: baseline Drizzle ([DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md)) | 🔄 **rozpoczęty**: 3A czeka na akceptację; 3B ma plan, **baseline niewykonany i niezweryfikowany** |
 | 4 | Szkielet 2.0: ciemny motyw, dolna nawigacja, PWA, ukrycie serc/sklepu/rankingu/misji/blokad w UI | |
 | 5 | Model treści (migracje addytywne) + idempotentny import ~30 fraz z `data/flashcards.ts` | |
 | 6 | Głos: TTS, wybór głosu, tempo, Ustawienia | |
@@ -35,11 +35,11 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mieć testy Vitest dla logiki, (3) przechodzić `typecheck`, `npm test` i `eslint` **bez nowych błędów i ostrzeżeń** (plik nowy = 0 uwag), (4) nie używać `any`, (5) pobierać `userId` tylko z `auth()`. Wyjątek dotyczy wyłącznie starego kodu wymienionego wyżej.
 
 ## Pozostałe zadania techniczne
-- Etap 3: `drizzle-kit pull` na dev-2.0 → porównanie z `db/schema.ts` → `0000_baseline` (**nie uruchamiać**, tylko wpis do `drizzle.__drizzle_migrations`) — wymaga zgody przed zapisem do bazy.
+- Etap 3A: akceptacja kategorii, konstrukcji i parametrów; potem pierwsza partia 60 fraz.
+- Etap 3B: wykonanie [DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md) — każdy krok z bazą za osobną zgodą; najpierw otwarte kwestie bezpieczeństwa nr 1 i 6.
 - Migracja `middleware.ts` → `proxy.ts` (ostrzeżenie Next 16).
 - Ustawienie `turbopack.root` (ostrzeżenie o lockfile w katalogu nadrzędnym).
 - Neutralizacja/usunięcie jednorazowych skryptów `db/clear-old-progress.ts`, `db/update-*.ts`, `db/migrate-lesson-progress.ts` po Etapie 5 (za zgodą).
-- Naprawa linku `/reviews` (404) — w ramach nowej nawigacji (Etap 4).
 - Plan aktualizacji drizzle-kit, gdy pojawi się wersja usuwająca łańcuch `@esbuild-kit`.
 
 ## Otwarte kwestie bezpieczeństwa
