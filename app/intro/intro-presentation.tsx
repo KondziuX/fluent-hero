@@ -117,12 +117,12 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
   const progressPercent = ((currentSlide + 1) / totalSlides) * 100;
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-gradient-to-br from-[#8B5CF6] via-[#7C3AED] to-[#2563EB]">
+    <div className="fixed inset-0 z-50 flex flex-col bg-background">
       {/* --- Progress bar --- */}
       <div className="absolute top-0 left-0 right-0 z-20">
-        <div className="h-1.5 bg-white/20 w-full">
+        <div className="h-1.5 bg-secondary w-full">
           <div
-            className="h-full bg-white/70 transition-all duration-500 ease-out"
+            className="h-full bg-primary transition-all duration-500 ease-out"
             style={{ width: `${progressPercent}%` }}
           />
         </div>
@@ -130,15 +130,15 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
 
       {/* --- Close button --- */}
       <button
-        onClick={() => router.push("/learn")}
-        className="absolute top-4 right-4 z-20 text-white/60 hover:text-white transition-colors text-sm min-w-[48px] min-h-[48px] flex items-center justify-center"
+        onClick={() => router.push("/lekcje")}
+        className="absolute top-4 right-4 z-20 text-muted-foreground hover:text-foreground transition-colors text-sm min-w-[48px] min-h-[48px] flex items-center justify-center"
         aria-label="Zamknij prezentację"
       >
         ✕
       </button>
 
       {/* --- Slide counter --- */}
-      <div className="absolute top-4 left-4 z-20 text-white/50 text-sm font-medium">
+      <div className="absolute top-4 left-4 z-20 text-muted-foreground text-sm font-medium">
         {currentSlide + 1} / {totalSlides}
       </div>
 
@@ -147,7 +147,7 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
         <div className="w-full max-w-2xl">
           <div
             key={currentSlide}
-            className="bg-white/10 backdrop-blur-md rounded-3xl p-10 md:p-14 shadow-2xl border border-white/10"
+            className="bg-card rounded-3xl p-10 md:p-14 shadow-2xl border border-border"
             style={{
               animation:
                 isAnimating && direction === "right"
@@ -158,7 +158,7 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
             }}
           >
             <h2
-              className="text-3xl md:text-4xl font-bold text-white text-center mb-4 animate-fade-in-up"
+              className="text-3xl md:text-4xl font-bold text-foreground text-center mb-4 animate-fade-in-up"
               style={{ animationDelay: "0.1s", animationDuration: "0.6s" }}
             >
               {slide.title}
@@ -166,7 +166,7 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
 
             {slide.subtitle && (
               <p
-                className="text-lg md:text-xl text-white/70 text-center max-w-lg mx-auto animate-fade-in-up"
+                className="text-lg md:text-xl text-muted-foreground text-center max-w-lg mx-auto animate-fade-in-up"
                 style={{ animationDelay: "0.25s", animationDuration: "0.6s" }}
               >
                 {slide.subtitle}
@@ -178,7 +178,7 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
                 className="flex flex-col items-center gap-2 mt-6 animate-fade-in-up"
                 style={{ animationDelay: "0.25s", animationDuration: "0.6s" }}
               >
-                <div className="flex items-center gap-3 text-white/80">
+                <div className="flex items-center gap-3 text-foreground">
                   <span className="text-2xl">🎯</span>
                   <span className="text-lg md:text-xl">{slide.goal}</span>
                 </div>
@@ -190,8 +190,8 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
                 className="flex items-center justify-center gap-2 mt-4 animate-fade-in-up"
                 style={{ animationDelay: "0.4s", animationDuration: "0.6s" }}
               >
-                <span className="text-white/50 text-sm">📚</span>
-                <span className="text-white/60 text-sm font-medium">{slide.count}</span>
+                <span className="text-muted-foreground text-sm">📚</span>
+                <span className="text-muted-foreground text-sm font-medium">{slide.count}</span>
               </div>
             )}
 
@@ -203,7 +203,7 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
                 <Button
                   size="lg"
                   onClick={handleStartLesson}
-                  className="bg-white text-[#7C3AED] hover:bg-white/90 font-bold text-lg px-10 py-7 rounded-2xl shadow-xl hover:scale-105 transition-all duration-200"
+                  className="bg-card text-primary hover:bg-card/90 font-bold text-lg px-10 py-7 rounded-2xl shadow-xl hover:scale-105 transition-all duration-200"
                 >
                   {slide.button}
                 </Button>
@@ -225,8 +225,8 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
               }}
               className={`transition-all duration-300 rounded-full min-w-0 min-h-0 ${
                 index === currentSlide
-                  ? "w-8 h-2.5 bg-white"
-                  : "w-2.5 h-2.5 bg-white/30 hover:bg-white/50"
+                  ? "w-8 h-2.5 bg-card"
+                  : "w-2.5 h-2.5 bg-card/30 hover:bg-card/50"
               }`}
               aria-label={`Przejdź do slajdu ${index + 1}`}
             />
@@ -239,8 +239,8 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
             disabled={currentSlide === 0}
             className={`flex items-center gap-1 text-sm font-medium transition-all min-w-[48px] min-h-[48px] ${
               currentSlide === 0
-                ? "text-white/20 cursor-not-allowed"
-                : "text-white/70 hover:text-white"
+                ? "text-muted-foreground cursor-not-allowed"
+                : "text-muted-foreground hover:text-foreground"
             }`}
             aria-label="Poprzedni slajd"
           >
@@ -251,7 +251,7 @@ export const IntroPresentation = ({ lessonId }: IntroPresentationProps) => {
           {currentSlide < totalSlides - 1 && (
             <button
               onClick={goNext}
-              className="flex items-center gap-1 text-sm font-medium text-white/70 hover:text-white transition-all min-w-[48px] min-h-[48px]"
+              className="flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground transition-all min-w-[48px] min-h-[48px]"
               aria-label="Następny slajd"
             >
               <span>Dalej</span>

@@ -44,7 +44,7 @@ export const upsertUserProgress = async (courseId: number) => {
 
   revalidatePath('/learn');
   revalidatePath('/courses');
-  redirect('/learn');
+  redirect('/lekcje');
 };
 
 export const reduceHearts = async (challengeId: number) => {

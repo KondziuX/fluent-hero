@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import { Check, X, Trophy, Target, Clock, ArrowRight } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { upsertChallengeProgress } from "@/actions/challenge-progress";
-import { reduceHearts } from "@/actions/user-progress";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
 
@@ -18,16 +17,13 @@ type Challenge = typeof challenges.$inferSelect & {
 interface QuizProps {
   initialLessonId: number;
   initialLessonChallenges: Challenge[];
-  initialHearts: number;
   initialPercentage: number;
 }
 
 export const Quiz = ({
   initialLessonChallenges,
-  initialHearts,
 }: QuizProps) => {
   const router = useRouter();
-  const [hearts, setHearts] = useState(initialHearts);
   const [pending, startTransition] = useTransition();
   const [activeIndex, setActiveIndex] = useState(0);
   
@@ -94,23 +90,7 @@ export const Quiz = ({
         });
     } else {
         setHasFailed(true);
-
-        startTransition(() => {
-          reduceHearts(challenge.id)
-            .then((response) => {
-              if (response?.error === "hearts") {
-                toast.error("Straciłeś wszystkie serca!");
-                router.push("/learn");
-                return;
-              }
-              
-              setStatus("wrong");
-              if (!response?.error) {
-                 setHearts((prev) => Math.max(prev - 1, 0));
-              }
-            })
-            .catch(() => toast.error("Coś poszło nie tak"));
-        });
+        setStatus("wrong");
       }
   };
 
@@ -120,39 +100,32 @@ export const Quiz = ({
     const minutes = Math.floor(duration / 1000 / 60);
     const seconds = Math.floor((duration / 1000) % 60);
     const formattedTime = `${minutes.toString().padStart(2, "0")}:${seconds.toString().padStart(2, "0")}`;
-
-    const xp = initialLessonChallenges.length * 10;
     const accuracy = Math.round((correctAnswers / initialLessonChallenges.length) * 100);
 
     return (
-        <div className="flex flex-col items-center justify-center min-h-screen gap-6 p-6 max-w-lg mx-auto w-full bg-[#F6F8FC]">
+        <div className="flex flex-col items-center justify-center min-h-screen gap-6 p-6 max-w-lg mx-auto w-full bg-background">
             <div className="flex flex-col items-center gap-y-4 mb-4">
-                <div className="bg-gradient-to-r from-[#16A34A] to-[#15803D] p-4 rounded-full animate-bounce shadow-[0_8px_24px_rgba(15,23,42,0.08)]">
-                    <Trophy className="h-10 w-10 text-white" />
+                <div className="bg-primary p-4 rounded-full animate-bounce shadow-[0_8px_24px_rgba(15,23,42,0.08)]">
+                    <Trophy className="h-10 w-10 text-primary-foreground" />
                 </div>
                 <h1 className="h1-mobile text-center">
                     Lekcja ukończona!
                 </h1>
-                <p className="text-[#64748B] text-center text-base">
+                <p className="text-muted-foreground text-center text-base">
                     Świetna robota! Oto Twoje wyniki.
                 </p>
             </div>
 
             <div className="grid grid-cols-2 gap-4 w-full">
-                <div className="p-4 rounded-2xl bg-white border border-[#E2E8F0] shadow-[0_8px_24px_rgba(15,23,42,0.08)] flex flex-col items-center gap-2">
-                    <Trophy className="h-6 w-6 text-[#F59E0B]" />
-                    <div className="font-bold text-2xl text-[#D97706]">+{xp}</div>
-                    <div className="label-text text-[#64748B]">XP</div>
+                <div className="p-4 rounded-2xl bg-card border border-border shadow-[0_8px_24px_rgba(15,23,42,0.08)] flex flex-col items-center gap-2">
+                    <Target className="h-6 w-6 text-primary" />
+                    <div className="font-bold text-2xl text-primary">{accuracy}%</div>
+                    <div className="label-text text-muted-foreground">Dokładność</div>
                 </div>
-                <div className="p-4 rounded-2xl bg-white border border-[#E2E8F0] shadow-[0_8px_24px_rgba(15,23,42,0.08)] flex flex-col items-center gap-2">
-                    <Target className="h-6 w-6 text-[#16A34A]" />
-                    <div className="font-bold text-2xl text-[#16A34A]">{accuracy}%</div>
-                    <div className="label-text text-[#64748B]">Dokładność</div>
-                </div>
-                <div className="col-span-2 p-4 rounded-2xl bg-white border border-[#E2E8F0] shadow-[0_8px_24px_rgba(15,23,42,0.08)] flex flex-col items-center gap-2">
-                    <Clock className="h-6 w-6 text-[#2563EB]" />
-                    <div className="font-bold text-2xl text-[#2563EB]">{formattedTime}</div>
-                    <div className="label-text text-[#64748B]">Czas</div>
+                <div className="p-4 rounded-2xl bg-card border border-border shadow-[0_8px_24px_rgba(15,23,42,0.08)] flex flex-col items-center gap-2">
+                    <Clock className="h-6 w-6 text-primary" />
+                    <div className="font-bold text-2xl text-primary">{formattedTime}</div>
+                    <div className="label-text text-muted-foreground">Czas</div>
                 </div>
             </div>
 
@@ -160,7 +133,7 @@ export const Quiz = ({
                  <Button
                     size="lg"
                     className="w-full rounded-full"
-                    onClick={() => router.push("/learn")}
+                    onClick={() => router.push("/lekcje")}
                  >
                     Kontynuuj
                  </Button>
@@ -173,8 +146,8 @@ export const Quiz = ({
   if (!challenge) {
     return (
       <div className="flex flex-col items-center justify-center h-full px-4">
-        <h1 className="text-2xl font-bold text-[#111827]">Lekcja zakończona!</h1>
-        <Button onClick={() => router.push("/learn")} className="mt-4 rounded-full">
+        <h1 className="text-2xl font-bold text-foreground">Lekcja zakończona!</h1>
+        <Button onClick={() => router.push("/lekcje")} className="mt-4 rounded-full">
           Wróć do mapy
         </Button>
       </div>
@@ -183,20 +156,17 @@ export const Quiz = ({
 
   // --- MAIN VIEW ---
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen gap-6 p-6 max-w-lg mx-auto w-full bg-[#F6F8FC]">
+    <div className="flex flex-col items-center justify-center min-h-screen gap-6 p-6 max-w-lg mx-auto w-full bg-background">
       
       {/* HEADER */}
-      <div className="w-full flex justify-between items-center text-[#64748B] mb-4">
+      <div className="w-full flex justify-between items-center text-muted-foreground mb-4">
         <div className="font-bold text-base">
           Pytanie {activeIndex + 1} / {initialLessonChallenges.length}
-        </div>
-        <div className="flex items-center gap-2 text-[#E11D48] font-bold text-lg">
-           ❤️ {hearts}
         </div>
       </div>
 
       {/* QUESTION */}
-      <h1 className="text-xl md:text-2xl font-bold text-center text-[#111827] mb-6">
+      <h1 className="text-xl md:text-2xl font-bold text-center text-foreground mb-6">
         {challenge.prompt}
       </h1>
 
@@ -204,16 +174,16 @@ export const Quiz = ({
       <div className="flex flex-col gap-3 w-full">
         {options.map((option) => {
             const isSelected = selectedOption === option.id;
-            let variantClass = "bg-white border-2 border-[#E2E8F0] hover:bg-[#F8FAFC] text-[#111827]";
+            let variantClass = "bg-card border-2 border-border hover:bg-secondary text-foreground";
             
             if (isSelected && status === "none") {
-                variantClass = "bg-[#EDE9FE] border-[#7C3AED] text-[#7C3AED]";
+                variantClass = "bg-primary/15 border-primary text-primary";
             } else if (isSelected && status === "correct") {
-                variantClass = "bg-[#F0FDF4] border-[#16A34A] text-[#16A34A]";
+                variantClass = "bg-primary/15 border-primary text-primary";
             } else if (isSelected && status === "wrong") {
-                variantClass = "bg-[#FEF2F2] border-[#E11D48] text-[#E11D48]";
+                variantClass = "bg-destructive/15 border-destructive text-destructive";
             } else if (status === "wrong" && option.isCorrect) {
-                 variantClass = "bg-[#F0FDF4] border-[#16A34A] text-[#16A34A] opacity-50";
+                 variantClass = "bg-primary/15 border-primary text-primary opacity-50";
             }
 
             return (
@@ -232,7 +202,7 @@ export const Quiz = ({
       </div>
 
       {/* FOOTER */}
-      <div className="fixed bottom-0 left-0 w-full p-6 bg-white border-t border-[#E2E8F0]">
+      <div className="fixed bottom-0 left-0 w-full p-6 bg-card border-t border-border">
         <div className="max-w-lg mx-auto">
           {status === "none" && (
             <Button 

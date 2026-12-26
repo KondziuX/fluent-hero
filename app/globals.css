@@ -5,6 +5,7 @@
 
 @theme inline {
   --color-background: var(--background);
+  --color-warning: var(--warning);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
@@ -48,88 +49,42 @@
 
 :root {
   --radius: 0.625rem;
+  color-scheme: dark;
 
-  /* === FLUENT HERO DESIGN SYSTEM === */
-  --background: #F6F8FC;
-  --foreground: #111827;
-
-  --card: #FFFFFF;
-  --card-foreground: #111827;
-
-  --popover: #FFFFFF;
-  --popover-foreground: #111827;
-
-  --primary: #7C3AED;
-  --primary-foreground: #FFFFFF;
-
-  --secondary: #F1F5F9;
-  --secondary-foreground: #111827;
-
-  --muted: #F1F5F9;
-  --muted-foreground: #64748B;
-
-  --accent: #F1F5F9;
-  --accent-foreground: #111827;
-
-  --destructive: #E11D48;
-  --destructive-foreground: #FFFFFF;
-
-  --border: #E2E8F0;
-  --input: #E2E8F0;
-  --ring: #7C3AED;
-
-  --chart-1: #7C3AED;
-  --chart-2: #2563EB;
-  --chart-3: #16A34A;
-  --chart-4: #F59E0B;
-  --chart-5: #E11D48;
-
-  --sidebar: #FFFFFF;
-  --sidebar-foreground: #475569;
-  --sidebar-primary: #7C3AED;
-  --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: #F1F5F9;
-  --sidebar-accent-foreground: #111827;
-  --sidebar-border: #E2E8F0;
-  --sidebar-ring: #7C3AED;
-
-  /* Brand gradient */
-  --brand-gradient: linear-gradient(135deg, #8B5CF6 0%, #2563EB 100%);
-}
-
-.dark {
-  --background: #0F172A;
-  --foreground: #F8FAFC;
-  --card: #1E293B;
-  --card-foreground: #F8FAFC;
-  --popover: #1E293B;
-  --popover-foreground: #F8FAFC;
-  --primary: #8B5CF6;
-  --primary-foreground: #FFFFFF;
-  --secondary: #1E293B;
-  --secondary-foreground: #F8FAFC;
-  --muted: #1E293B;
-  --muted-foreground: #94A3B8;
-  --accent: #1E293B;
-  --accent-foreground: #F8FAFC;
-  --destructive: #E11D48;
-  --destructive-foreground: #FFFFFF;
-  --border: #334155;
-  --input: #334155;
-  --ring: #8B5CF6;
-  --chart-1: #8B5CF6;
-  --chart-2: #2563EB;
-  --chart-3: #16A34A;
-  --chart-4: #F59E0B;
-  --chart-5: #E11D48;
-  --sidebar: #1E293B;
-  --sidebar-foreground: #94A3B8;
-  --sidebar-primary: #8B5CF6;
-  --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: #334155;
-  --sidebar-accent-foreground: #F8FAFC;
-  --sidebar-border: #334155;
-  --sidebar-ring: #8B5CF6;
+  /* === FLUENT HERO 2.0 — jedyny (ciemny) motyw === */
+  --background: #101418;
+  --foreground: #F2F5F7;
+  --card: #20262E;
+  --card-foreground: #F2F5F7;
+  --popover: #20262E;
+  --popover-foreground: #F2F5F7;
+  --primary: #5EE6A0;
+  --primary-foreground: #0A1F14;
+  --secondary: #2A323C;
+  --secondary-foreground: #F2F5F7;
+  --muted: #2A323C;
+  --muted-foreground: #A7B2BE;
+  --accent: #2A323C;
+  --accent-foreground: #F2F5F7;
+  --destructive: #FF6B7D;
+  --destructive-foreground: #1F0A0D;
+  --warning: #F5C154;
+  --border: #333D49;
+  --input: #333D49;
+  --ring: #5EE6A0;
+  --chart-1: #5EE6A0;
+  --chart-2: #6BB8FF;
+  --chart-3: #B79CFF;
+  --chart-4: #F5C154;
+  --chart-5: #FF6B7D;
+  --sidebar: #20262E;
+  --sidebar-foreground: #A7B2BE;
+  --sidebar-primary: #5EE6A0;
+  --sidebar-primary-foreground: #0A1F14;
+  --sidebar-accent: #2A323C;
+  --sidebar-accent-foreground: #F2F5F7;
+  --sidebar-border: #333D49;
+  --sidebar-ring: #5EE6A0;
 }
 
 @layer utilities {
@@ -199,28 +154,28 @@
   }
 
   .badge-brand {
-    background: var(--brand-gradient);
-    color: white;
+    background: var(--primary);
+    color: var(--primary-foreground);
   }
 
   .badge-success {
-    background-color: #DCFCE7;
-    color: #16A34A;
+    background-color: color-mix(in srgb, var(--primary) 18%, transparent);
+    color: var(--primary);
   }
 
   .badge-warning {
-    background-color: #FEF3C7;
-    color: #D97706;
+    background-color: color-mix(in srgb, var(--warning) 18%, transparent);
+    color: var(--warning);
   }
 
   .badge-danger {
-    background-color: #FEE2E2;
-    color: #E11D48;
+    background-color: color-mix(in srgb, var(--destructive) 18%, transparent);
+    color: var(--destructive);
   }
 
   .badge-muted {
-    background-color: #F1F5F9;
-    color: #64748B;
+    background-color: var(--muted);
+    color: var(--muted-foreground);
   }
 
   .badge-locked {
@@ -230,11 +185,10 @@
 
   /* --- CARD STYLES --- */
   .card-fluent {
-    background: #FFFFFF;
-    border: 1px solid #E2E8F0;
+    background: var(--card);
+    border: 1px solid var(--border);
     border-radius: 24px;
     padding: 20px;
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
   }
 
   /* --- TYPOGRAPHY --- */
@@ -297,7 +251,7 @@
 
   /* Focus-visible for interactive elements */
   :focus-visible {
-    outline: 2px solid #7C3AED;
+    outline: 2px solid var(--ring);
     outline-offset: 2px;
   }
 

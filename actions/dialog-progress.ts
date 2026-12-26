@@ -18,7 +18,6 @@ export const saveDialogProgress = async ({
   correctAnswers,
   hintsUsed,
   skippedCount,
-  xpEarned,
   durationSeconds,
 }: {
   lessonId: number;
@@ -26,7 +25,6 @@ export const saveDialogProgress = async ({
   correctAnswers: number;
   hintsUsed: number;
   skippedCount: number;
-  xpEarned: number;
   durationSeconds: number;
 }) => {
   const { userId } = await auth();
@@ -35,7 +33,8 @@ export const saveDialogProgress = async ({
     throw new Error('Unauthorized');
   }
 
-  // Award XP only for correct answers without hints
+  // XP zapisujemy jak dotąd (dane historyczne), ale nie pokazujemy go w interfejsie.
+  const xpEarned = correctAnswers * 10;
   if (xpEarned > 0) {
     await db.update(userProgress).set({
       xp: sql`${userProgress.xp} + ${xpEarned}`,

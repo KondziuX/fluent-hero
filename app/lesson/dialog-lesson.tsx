@@ -47,7 +47,6 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
   const [correctAnswers, setCorrectAnswers] = useState(0);
   const [hintsUsed, setHintsUsed] = useState(0);
   const [skippedCount, setSkippedCount] = useState(0);
-  const [xpEarned, setXpEarned] = useState(0);
 
   const [startTime] = useState<Date>(new Date());
   const [endTime, setEndTime] = useState<Date | null>(null);
@@ -109,7 +108,6 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
             correctAnswers,
             hintsUsed,
             skippedCount,
-            xpEarned,
             durationSeconds: Math.floor((now.getTime() - startTime.getTime()) / 1000),
           }).catch(() => {}).finally(() => setIsPending(false));
         } else {
@@ -143,7 +141,6 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
     correctAnswers,
     hintsUsed,
     skippedCount,
-    xpEarned,
     lessonId,
     dialogs.length,
     startTime,
@@ -168,7 +165,6 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
           correctAnswers,
           hintsUsed,
           skippedCount,
-          xpEarned,
           durationSeconds: Math.floor((now.getTime() - startTime.getTime()) / 1000),
         }).catch(() => {}).finally(() => setIsPending(false));
       } else {
@@ -186,7 +182,6 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
     correctAnswers,
     hintsUsed,
     skippedCount,
-    xpEarned,
     lessonId,
     dialogIndex,
     dialogs.length,
@@ -209,7 +204,6 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
       setCorrectAnswers((prev) => prev + 1);
 
       if (!hintUsed) {
-        setXpEarned((prev) => prev + 10);
       }
 
       setTimeout(() => {
@@ -276,7 +270,6 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
         correctAnswers={correctAnswers}
         hintsUsed={hintsUsed}
         skippedCount={skippedCount}
-        xpEarned={xpEarned}
         durationSeconds={durationSeconds}
         isPending={isPending}
       />
@@ -287,8 +280,8 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
   if (!currentDialog) {
     return (
       <div className="flex flex-col items-center justify-center min-h-screen px-4">
-        <h1 className="text-2xl font-bold text-[#111827]">Brak dialogów</h1>
-        <Button onClick={() => router.push("/learn")} className="mt-4 rounded-full">
+        <h1 className="text-2xl font-bold text-foreground">Brak dialogów</h1>
+        <Button onClick={() => router.push("/lekcje")} className="mt-4 rounded-full">
           Wróć do mapy
         </Button>
       </div>
@@ -307,26 +300,26 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
   const isUserTurn = currentTurn?.speaker === "user";
 
   return (
-    <div className="flex flex-col min-h-screen bg-[#F6F8FC]">
+    <div className="flex flex-col min-h-screen bg-background">
       {/* --- GRADIENT HEADER --- */}
-      <div className="bg-gradient-to-r from-[#8B5CF6] via-[#7C3AED] to-[#2563EB] text-white px-6 pt-8 pb-16 rounded-b-[2rem] shadow-[0_8px_24px_rgba(15,23,42,0.08)]">
+      <div className="bg-card text-foreground px-6 pt-8 pb-16 rounded-b-[2rem] shadow-[0_8px_24px_rgba(15,23,42,0.08)]">
         <div className="max-w-lg mx-auto">
           <button
-            onClick={() => router.push("/learn")}
-            className="mb-4 flex items-center gap-1 text-white/80 hover:text-white transition-colors"
+            onClick={() => router.push("/lekcje")}
+            className="mb-4 flex items-center gap-1 text-muted-foreground hover:text-foreground transition-colors"
             aria-label="Powrót do mapy"
           >
             <ArrowLeft className="h-5 w-5" />
             <span className="text-sm">Przerwij sesję</span>
           </button>
 
-          <div className="inline-block bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider">
+          <div className="inline-block bg-secondary text-primary text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider">
             Boss fight
           </div>
 
           <h1 className="text-2xl font-bold mb-1">Mini-dialogi końcowe</h1>
 
-          <p className="text-white/80 text-sm">
+          <p className="text-muted-foreground text-sm">
             Dialog {dialogIndex + 1} z {dialogs.length} &middot; Krok {currentUserTurnIndex} z {totalUserTurns}
           </p>
         </div>
@@ -334,14 +327,14 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
 
       {/* --- SESSION INFO --- */}
       <div className="max-w-lg mx-auto w-full px-6 -mt-8 mb-6">
-        <div className="bg-white rounded-2xl shadow-[0_8px_24px_rgba(15,23,42,0.08)] border border-[#E2E8F0] p-4 flex items-center justify-between">
+        <div className="bg-card rounded-2xl shadow-[0_8px_24px_rgba(15,23,42,0.08)] border border-border p-4 flex items-center justify-between">
           <button
-            onClick={() => router.push("/learn")}
-            className="text-sm text-[#64748B] hover:text-[#111827] transition-colors"
+            onClick={() => router.push("/lekcje")}
+            className="text-sm text-muted-foreground hover:text-foreground transition-colors"
           >
             Przerwij sesję
           </button>
-          <span className="text-sm font-semibold text-[#475569]">
+          <span className="text-sm font-semibold text-muted-foreground">
             {currentDialog.title}
           </span>
           <div className="w-16" />
@@ -363,8 +356,8 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
               <div
                 className={`max-w-[80%] rounded-2xl px-4 py-3 ${
                   bubble.speaker === "system"
-                    ? "bg-white border border-[#E2E8F0] text-[#111827] rounded-bl-sm"
-                    : "bg-gradient-to-r from-[#8B5CF6] to-[#2563EB] text-white rounded-br-sm"
+                    ? "bg-card border border-border text-foreground rounded-bl-sm"
+                    : "bg-primary text-primary-foreground rounded-br-sm"
                 }`}
               >
                 <p className="text-sm leading-relaxed">{bubble.text}</p>
@@ -374,7 +367,7 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
 
           {feedback === "wrong" && (
             <div className="flex justify-center">
-              <div className="bg-[#FEF2F2] border border-[#FECACA] text-[#E11D48] rounded-xl px-4 py-2 flex items-center gap-2 text-sm">
+              <div className="bg-destructive/15 border border-destructive/15 text-destructive rounded-xl px-4 py-2 flex items-center gap-2 text-sm">
                 <XCircle className="h-4 w-4" />
                 <span>Niepoprawna odpowiedź. Spróbuj ponownie.</span>
               </div>
@@ -383,7 +376,7 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
 
           {isFeedbackCorrect && (
             <div className="flex justify-center">
-              <div className="bg-[#F0FDF4] border border-[#BBF7D0] text-[#16A34A] rounded-xl px-4 py-2 flex items-center gap-2 text-sm">
+              <div className="bg-primary/15 border border-primary/15 text-primary rounded-xl px-4 py-2 flex items-center gap-2 text-sm">
                 <CheckCircle2 className="h-4 w-4" />
                 <span>Poprawnie!</span>
               </div>
@@ -392,7 +385,7 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
 
           {showHint && currentTurn?.hint && (
             <div className="flex justify-center">
-              <div className="bg-[#FFFBEB] border border-[#FDE68A] text-[#D97706] rounded-xl px-4 py-2 flex items-center gap-2 text-sm">
+              <div className="bg-warning/15 border border-warning/15 text-warning rounded-xl px-4 py-2 flex items-center gap-2 text-sm">
                 <Lightbulb className="h-4 w-4" />
                 <span>{currentTurn.hint}</span>
               </div>
@@ -404,7 +397,7 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
 
         {/* --- INPUT AREA (only for user turns) --- */}
         {isUserTurn && !isFeedbackCorrect && (
-          <div className="bg-white rounded-2xl shadow-[0_8px_24px_rgba(15,23,42,0.08)] border border-[#E2E8F0] p-4 mb-8 space-y-3">
+          <div className="bg-card rounded-2xl shadow-[0_8px_24px_rgba(15,23,42,0.08)] border border-border p-4 mb-8 space-y-3">
             <div className="flex gap-2">
               <Input
                 value={inputValue}
@@ -417,7 +410,7 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
               <Button
                 onClick={handleSubmit}
                 disabled={!inputValue.trim()}
-                className="bg-gradient-to-r from-[#8B5CF6] to-[#2563EB] hover:opacity-90"
+                className="bg-primary hover:opacity-90"
               >
                 <Send className="h-4 w-4" />
               </Button>
@@ -428,7 +421,7 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
                 size="sm"
                 onClick={handleShowHint}
                 disabled={showHint}
-                className="text-[#D97706] border-[#FDE68A] hover:bg-[#FFFBEB] rounded-full"
+                className="text-warning border-warning/15 hover:bg-warning/15 rounded-full"
               >
                 <Lightbulb className="h-4 w-4 mr-1" />
                 Pokaż podpowiedź
@@ -437,7 +430,7 @@ export const DialogLesson = ({ lessonId }: DialogLessonProps) => {
                 variant="outline"
                 size="sm"
                 onClick={handleSkip}
-                className="text-[#64748B] border-[#E2E8F0] hover:bg-[#F8FAFC] rounded-full"
+                className="text-muted-foreground border-border hover:bg-secondary rounded-full"
               >
                 <SkipForward className="h-4 w-4 mr-1" />
                 Pomiń

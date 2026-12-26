@@ -155,8 +155,8 @@ export const FlashcardLesson = ({ lessonId }: FlashcardLessonProps) => {
   if (!currentCard) {
     return (
       <div className="flex flex-col items-center justify-center min-h-screen px-4">
-        <h1 className="text-2xl font-bold text-[#111827]">Brak fiszek</h1>
-        <Button onClick={() => router.push("/learn")} className="mt-4 rounded-full">
+        <h1 className="text-2xl font-bold text-foreground">Brak fiszek</h1>
+        <Button onClick={() => router.push("/lekcje")} className="mt-4 rounded-full">
           Wróć do mapy
         </Button>
       </div>
@@ -166,20 +166,20 @@ export const FlashcardLesson = ({ lessonId }: FlashcardLessonProps) => {
   const progressPercent = totalCards > 0 ? (evaluatedCount / totalCards) * 100 : 0;
 
   return (
-    <div className="flex flex-col min-h-screen bg-[#F6F8FC]">
+    <div className="flex flex-col min-h-screen bg-background">
       {/* --- GRADIENT HEADER --- */}
-      <div className="bg-gradient-to-r from-[#8B5CF6] via-[#7C3AED] to-[#2563EB] text-white px-6 pt-8 pb-16 rounded-b-[2rem] shadow-[0_8px_24px_rgba(15,23,42,0.08)]">
+      <div className="bg-card text-foreground px-6 pt-8 pb-16 rounded-b-[2rem] shadow-[0_8px_24px_rgba(15,23,42,0.08)]">
         <div className="max-w-lg mx-auto">
           <button
-            onClick={() => router.push("/learn")}
-            className="mb-4 flex items-center gap-1 text-white/80 hover:text-white transition-colors"
+            onClick={() => router.push("/lekcje")}
+            className="mb-4 flex items-center gap-1 text-muted-foreground hover:text-foreground transition-colors"
             aria-label="Powrót do mapy"
           >
             <ArrowLeft className="h-5 w-5" />
             <span className="text-sm">Przerwij sesję</span>
           </button>
 
-          <div className="inline-block bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider">
+          <div className="inline-block bg-secondary text-primary text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider">
             Metoda 10 minut dziennie
           </div>
 
@@ -187,7 +187,7 @@ export const FlashcardLesson = ({ lessonId }: FlashcardLessonProps) => {
             {lessonData.title}
           </h1>
 
-          <p className="text-white/80 text-sm">
+          <p className="text-muted-foreground text-sm">
             {lessonData.description}
           </p>
         </div>
@@ -195,14 +195,14 @@ export const FlashcardLesson = ({ lessonId }: FlashcardLessonProps) => {
 
       {/* --- SESSION INFO --- */}
       <div className="max-w-lg mx-auto w-full px-6 -mt-8 mb-6">
-        <div className="bg-white rounded-2xl shadow-[0_8px_24px_rgba(15,23,42,0.08)] border border-[#E2E8F0] p-4 flex items-center justify-between">
+        <div className="bg-card rounded-2xl shadow-[0_8px_24px_rgba(15,23,42,0.08)] border border-border p-4 flex items-center justify-between">
           <button
-            onClick={() => router.push("/learn")}
-            className="text-sm text-[#64748B] hover:text-[#111827] transition-colors"
+            onClick={() => router.push("/lekcje")}
+            className="text-sm text-muted-foreground hover:text-foreground transition-colors"
           >
             Przerwij sesję
           </button>
-          <span className="text-sm font-semibold text-[#475569]">
+          <span className="text-sm font-semibold text-muted-foreground">
             Karta {evaluatedCount + 1} z {totalCards}
           </span>
           <div className="w-16" />
@@ -235,30 +235,30 @@ export const FlashcardLesson = ({ lessonId }: FlashcardLessonProps) => {
         >
           <div className={`flip-card-inner ${isFlipped ? "flipped" : ""}`}>
             {/* --- FRONT (Polish) --- */}
-            <div className="flip-card-front bg-white shadow-[0_8px_24px_rgba(15,23,42,0.08)] border border-[#E2E8F0]">
-              <div className="text-xs font-bold text-[#7C3AED] uppercase tracking-wider mb-4">
+            <div className="flip-card-front bg-card shadow-[0_8px_24px_rgba(15,23,42,0.08)] border border-border">
+              <div className="text-xs font-bold text-primary uppercase tracking-wider mb-4">
                 Polski
               </div>
-              <p className="text-2xl md:text-3xl font-bold text-[#111827] text-center leading-relaxed">
+              <p className="text-2xl md:text-3xl font-bold text-foreground text-center leading-relaxed">
                 {currentCard.front}
               </p>
               {currentCard.hint && (
-                <p className="text-sm text-[#64748B] text-center mt-4 max-w-xs leading-relaxed">
+                <p className="text-sm text-muted-foreground text-center mt-4 max-w-xs leading-relaxed">
                   {currentCard.hint}
                 </p>
               )}
               {!isFlipped && (
-                <p className="text-xs text-[#94A3B8] mt-6">
+                <p className="text-xs text-muted-foreground mt-6">
                   Kliknij kartę, aby zobaczyć tłumaczenie
                 </p>
               )}
             </div>
 
             {/* --- BACK (English) --- */}
-            <div className="flip-card-back bg-gradient-to-br from-[#1E293B] to-[#0F172A] shadow-xl border border-[#334155]">
+            <div className="flip-card-back bg-card shadow-xl border-2 border-primary">
               <div className="absolute top-4 right-4 pointer-events-none">
                 <button
-                  className="text-white/30 cursor-not-allowed"
+                  className="text-muted-foreground cursor-not-allowed"
                   aria-disabled="true"
                   aria-label="Odtwarzanie audio (niedostępne)"
                   disabled
@@ -268,13 +268,13 @@ export const FlashcardLesson = ({ lessonId }: FlashcardLessonProps) => {
                 </button>
               </div>
 
-              <div className="text-xs font-bold text-[#93C5FD] uppercase tracking-wider mb-4">
+              <div className="text-xs font-bold text-primary uppercase tracking-wider mb-4">
                 Angielski
               </div>
-              <p className="text-2xl md:text-3xl font-bold text-white text-center leading-relaxed">
+              <p className="text-2xl md:text-3xl font-bold text-foreground text-center leading-relaxed">
                 {currentCard.back}
               </p>
-              <p className="text-xs text-[#64748B] mt-6">
+              <p className="text-xs text-muted-foreground mt-6">
                 Kliknij, aby powrócić
               </p>
             </div>
@@ -287,7 +287,7 @@ export const FlashcardLesson = ({ lessonId }: FlashcardLessonProps) => {
             <Button
               size="lg"
               variant="outline"
-              className="flex-1 border-2 border-[#FECACA] text-[#E11D48] hover:bg-[#FEF2F2] hover:text-[#BE123C] font-semibold py-6 rounded-full"
+              className="flex-1 border-2 border-destructive/15 text-destructive hover:bg-destructive/15 hover:text-destructive font-semibold py-6 rounded-full"
               onClick={() => handleEvaluate("hard")}
               aria-label="Oceń jako trudne"
             >
@@ -296,7 +296,7 @@ export const FlashcardLesson = ({ lessonId }: FlashcardLessonProps) => {
             <Button
               size="lg"
               variant="outline"
-              className="flex-1 border-2 border-[#FDE68A] text-[#D97706] hover:bg-[#FFFBEB] hover:text-[#B45309] font-semibold py-6 rounded-full"
+              className="flex-1 border-2 border-warning/15 text-warning hover:bg-warning/15 hover:text-warning font-semibold py-6 rounded-full"
               onClick={() => handleEvaluate("learning")}
               aria-label="Oceń jako do nauki"
             >
@@ -304,7 +304,7 @@ export const FlashcardLesson = ({ lessonId }: FlashcardLessonProps) => {
             </Button>
             <Button
               size="lg"
-              className="flex-1 bg-gradient-to-r from-[#16A34A] to-[#15803D] hover:opacity-90 text-white font-semibold py-6 rounded-full"
+              className="flex-1 bg-primary hover:opacity-90 text-primary-foreground font-semibold py-6 rounded-full"
               onClick={() => handleEvaluate("known")}
               aria-label="Oceń jako opanowane"
             >
