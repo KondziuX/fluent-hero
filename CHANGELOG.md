@@ -2,6 +2,12 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Etap 6 i interfejs Etapu 7 (2026-12-26)
+- feat(voice): lektor Web Speech API (pl-PL, en-US, en-GB), wybór głosu, 1× i 0,75×, odsłuch próbny, obsługa braku głosu; ustawienia na urządzeniu.
+- feat(training): fiszki głosowe na 60 zatwierdzonych frazach, sesje po 10, powroty trudnych fraz po 3–5 kartach (maks. 2), konstrukcja wyróżniona w zdaniu.
+- ui: ikony i opisy trybów, nagłówek „Fluent Hero”; „Kontynuuj trening” prowadzi do fiszek.
+- **Wyniki są tylko w pamięci przeglądarki.** Trwały zapis i SRS — później; Etap 7 nieukończony.
+
 ## Etap 4 — nowy interfejs (2026-12-26)
 - feat(ui): ciemny motyw na tokenach (#101418 / #20262E / #5EE6A0), układ mobile-first, dolna nawigacja Start / Moje frazy / Postępy / Ustawienia.
 - feat(ui): nowy ekran Start i szkielety pozostałych ekranów; funkcje z przyszłych etapów oznaczone „Wkrótce”, bez fikcyjnych statystyk.

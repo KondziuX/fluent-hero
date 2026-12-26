@@ -13,10 +13,10 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 | 1c | Naprawa uruchamiania lokalnego (`-H localhost`), skrypt `lint` | ✅ zrobione |
 | **2** | Clean code, infrastruktura testowa, dokumentacja | ✅ **zatwierdzony przez właściciela** z udokumentowanymi wyjątkami (stary kod, ESLint) |
 | **3** | 3A: struktura treści ([CONTENT_PLAN.md](CONTENT_PLAN.md)) • 3B: baseline Drizzle ([DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md)) | ◐ **częściowo zakończony**: 3A ✅ (partia 01, 60 fraz, `approved`); 3B **świadomie odłożony** przez właściciela (2026-12-26) — plan gotowy, baseline niewykonany |
-| **4** | Szkielet 2.0: ciemny motyw, dolna nawigacja, PWA, ukrycie serc/sklepu/rankingu/misji/blokad w UI | ✅ zaimplementowany, **czeka na ocenę właściciela** i test na telefonie |
+| **4** | Szkielet 2.0: ciemny motyw, dolna nawigacja, PWA, ukrycie serc/sklepu/rankingu/misji/blokad w UI | ✅ kierunek zaakceptowany przez właściciela; test PWA na telefonie przed nami |
 | 5 | Model treści (migracje addytywne) + idempotentny import ~30 fraz z `data/flashcards.ts` | |
-| 6 | Głos: TTS, wybór głosu, tempo, Ustawienia | |
-| 7 | Pętla nauki — rdzeń: fiszki głosowe, zapis idempotentny, `lib/srs.ts` (1/3/7/14/30) | |
+| **6** | Głos: TTS, wybór głosu, tempo, Ustawienia | ✅ zaimplementowany, czeka na sprawdzenie właściciela (dźwięk na komputerze i Androidzie) |
+| 7 | Pętla nauki — rdzeń: fiszki głosowe, zapis idempotentny, `lib/srs.ts` (1/3/7/14/30) | ◐ **częściowo**: interfejs fiszek i sesja w pamięci; **brak trwałego zapisu i SRS** (czekają na 3B i 5) |
 | 8 | Transfer + Szybka reakcja | |
 | 9 | Symulacja rozmowy + Wyrażanie opinii (`ConversationEngine`) | |
 | 10 | 80/20 i Moje frazy (prywatne, testy izolacji) | |
@@ -35,7 +35,8 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mieć testy Vitest dla logiki, (3) przechodzić `typecheck`, `npm test` i `eslint` **bez nowych błędów i ostrzeżeń** (plik nowy = 0 uwag), (4) nie używać `any`, (5) pobierać `userId` tylko z `auth()`. Wyjątek dotyczy wyłącznie starego kodu wymienionego wyżej.
 
 ## Pozostałe zadania techniczne
-- **Teraz:** ocena Etapu 4 przez właściciela.
+- **Teraz:** właściciel testuje fiszki głosowe i lektora.
+- Etap 7, do zrobienia: akcja serwerowa w miejsce `features/training/recorder.ts`, frazy z Neon w `features/phrases/repo.ts`, `lib/srs.ts`, priorytety 70/30 przy doborze fraz (po Etapie 10).
 - **Etap 5 wymaga najpierw 3B** (migracje addytywne po baseline i po `pg_dump`).
 - Etap 4, do sprawdzenia: instalacja PWA i wygląd na prawdziwym Androidzie (wymaga adresu HTTPS albo przekierowania portu przez USB); widgety Clerk są po angielsku (polska lokalizacja to nowa zależność `@clerk/localizations` — za zgodą).
 - Treść: partia 01 zatwierdzona; kolejne partie (do 200) w Etapie 13 lub na wyraźną prośbę.

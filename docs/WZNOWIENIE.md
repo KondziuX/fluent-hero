@@ -1,6 +1,6 @@
 # Wznowienie pracy w nowej sesji Claude Code
 
-Stan (2026-12-26): **Etap 4 zaimplementowany, czeka na ocenę.** Etap 3 częściowo zakończony: 3A ✅, baseline ([DRIZZLE_BASELINE_PLAN.md](DRIZZLE_BASELINE_PLAN.md)) świadomie odłożony. Szczegółowy status: [PLAN.md](PLAN.md).
+Stan (2026-12-26): **Etapy 4 i 6 zaimplementowane; Etap 7 częściowo** (fiszki bez trwałego zapisu i SRS). 3B (baseline) i Etap 5 odłożone przez właściciela. Szczegółowy status: [PLAN.md](PLAN.md).
 
 ## 1. Przygotowanie (PowerShell)
 ```powershell

@@ -41,6 +41,13 @@ Klient generuje `client_event_id`; unikalny indeks `(user_id, client_event_id)`.
 
 **Wymagane testy (Etap 7, na dev-2.0 lub poligonie):** ponowienie tego samego żądania, podwójne kliknięcie, dwa równoległe żądania z tym samym `client_event_id`, dwa równoległe różne zdarzenia tej samej frazy, błąd w połowie zapisu.
 
+## Moduły treningu i głosu (Etap 6–7)
+- `features/voice` — `voices.ts` (czysta logika), `use-speech.ts` (Web Speech API), `voice-settings.tsx`. Ustawienia w `localStorage`.
+- `features/training` — `session.ts` (kolejka i powroty, czyste funkcje), `recorder.ts` (port zapisu; dziś pamięć), komponenty fiszek.
+- `features/phrases` — `repo.ts` (źródło fraz; dziś `content/*.json`), `highlight.ts`.
+
+Podłączenie Neon podmienia tylko `repo.ts` i implementację `ReviewRecorder`; ekrany zostają.
+
 ## Warstwa repozytoriów i uprawnienia
 Wszystkie zapytania o frazy i postęp przez `features/*/repo.ts` z `userId` z `auth()`.
 
