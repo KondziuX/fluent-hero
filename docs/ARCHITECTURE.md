@@ -46,6 +46,7 @@ Klient generuje `client_event_id`; unikalny indeks `(user_id, client_event_id)`.
 - `features/training` — `session.ts` (kolejka i powroty, czyste funkcje), `recorder.ts` (port zapisu; dziś pamięć), komponenty fiszek.
 - `features/phrases` — `repo.ts` (źródło fraz; dziś `content/*.json`), `highlight.ts`.
 - `features/personalization` — `preferences.ts` i `selection.ts` (czysta logika 80/20), zapis w `localStorage` pod kluczem z ID konta z `auth()`.
+- `features/my-phrases` — `model.ts` (operacje), `storage.ts` (zapis lokalny na konto), `transfer.ts` (JSON/CSV). Neon zastąpi `storage.ts`; identyfikatory `MY-…` zostają.
 
 Podłączenie Neon podmienia tylko `repo.ts` i implementację `ReviewRecorder`; ekrany zostają.
 

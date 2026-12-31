@@ -2,6 +2,12 @@
 
 Format: najnowsze na górze. Gałąź `feature/fluent-hero-2`. Starsze wpisy „bez pusha” opisują stan z chwili ich powstania.
 
+## Etap 10B — Moje frazy (2026-12-31)
+- feat(my-phrases): dodawanie i edycja fraz PL/EN z kategorią, konstrukcją i kontekstem; wyszukiwanie, filtry, archiwizacja zamiast usuwania; stabilne ID.
+- feat(my-phrases): trening głosowy wybranych fraz na obecnych fiszkach.
+- feat(my-phrases): import i eksport JSON/CSV z walidacją, podglądem i ochroną przed duplikatami; import niczego nie nadpisuje.
+- Zapis tylko lokalny, osobno dla konta; bez synchronizacji, bazy i SRS. Etap 10A zatwierdzony.
+
 ## Etap 10A — priorytety nauki (2026-12-31)
 - feat(personalization): wybór trzech z 10 kategorii i proporcja 50–100% (domyślnie 70/30) w Ustawieniach.
 - feat(training): fiszki losują karty według priorytetów; brakujące miejsca uzupełniają pozostałe kategorie. To losowanie, nie SRS.

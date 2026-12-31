@@ -19,8 +19,8 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 | 7 | Pętla nauki — rdzeń: fiszki głosowe, zapis idempotentny, `lib/srs.ts` (1/3/7/14/30) | ◐ **częściowo**: interfejs fiszek i sesja w pamięci; **brak trwałego zapisu i SRS** (czekają na 3B i 5) |
 | **8** | Transfer + Szybka reakcja | ✅ zatwierdzony przez właściciela |
 | **9** | Symulacja rozmowy + Wyrażanie opinii (`ConversationEngine`) | ✅ zaimplementowany (stan w pamięci), czeka na sprawdzenie właściciela |
-| **10A** | 80/20: trzy priorytety i proporcja przy losowaniu fiszek | ✅ zaimplementowany (zapis lokalny), czeka na sprawdzenie właściciela |
-| 10B | Moje frazy (prywatne, testy izolacji) | |
+| **10A** | 80/20: trzy priorytety i proporcja przy losowaniu fiszek | ✅ zatwierdzony przez właściciela |
+| **10B** | Moje frazy: dodawanie, edycja, filtry, archiwum, import/eksport, trening | ✅ zaimplementowany (zapis lokalny), czeka na sprawdzenie właściciela; izolacja po stronie serwera dopiero z Neon |
 | 11 | Mikrosesje 2/5/10 min + tryb audio-only | |
 | 12 | Postępy i statystyki | |
 | 13 | Treść 150–200 fraz B1/B2 (partiami do akceptacji), opcjonalne STT, sprzątanie | |
@@ -36,7 +36,8 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mieć testy Vitest dla logiki, (3) przechodzić `typecheck`, `npm test` i `eslint` **bez nowych błędów i ostrzeżeń** (plik nowy = 0 uwag), (4) nie używać `any`, (5) pobierać `userId` tylko z `auth()`. Wyjątek dotyczy wyłącznie starego kodu wymienionego wyżej.
 
 ## Pozostałe zadania techniczne
-- **Teraz:** właściciel testuje priorytety (10A) i akceptuje przykładowe wypowiedzi (`content/conversations.json`, `content/topics.json`, status `draft`). Etap 10B nierozpoczęty.
+- **Teraz:** właściciel testuje „Moje frazy” (10B) i akceptuje przykładowe wypowiedzi (`content/conversations.json`, `content/topics.json`, status `draft`). Etap 11 nierozpoczęty.
+- Moje frazy: `localStorage` rozdziela konta, ale nie chroni danych i nie synchronizuje. Po 3B i 5 przenieść do Neon (filtr właściciela, testy izolacji) i zaimportować zapis lokalny po identyfikatorach `MY-…`.
 - Priorytety dotyczą tylko losowania fiszek głosowych; nie są SRS ani doborem nowych fraz (brak historii nauki). Po 3B i 5 przenieść zapis z `localStorage` do bazy.
 - Etap 8, ograniczenia: dla jednej konstrukcji są tylko 2 pytania (reakcja) i 2–8 zadań (transfer); pełne 10 daje zestaw mieszany. Więcej treści w kolejnych partiach.
 - Etap 7, do zrobienia: akcja serwerowa w miejsce `features/training/recorder.ts`, frazy z Neon w `features/phrases/repo.ts`, `lib/srs.ts`, priorytety 70/30 także przy doborze nowych fraz (dziś tylko losowanie, Etap 10A).
