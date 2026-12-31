@@ -1,12 +1,9 @@
-import { connection } from 'next/server';
+import { auth } from '@clerk/nextjs/server';
+import { PriorityFlashcards } from '@/features/personalization/priority-flashcards';
 import { listTrainingPhrases } from '@/features/phrases/repo';
-import { FlashcardSession } from '@/features/training/flashcard-session';
-import { selectPhrases } from '@/features/training/session';
 
 export default async function VoiceFlashcardsPage() {
-  // Każde wejście losuje nowy zestaw, więc strona nie może być statyczna.
-  await connection();
-  const phrases = selectPhrases(await listTrainingPhrases());
-
-  return <FlashcardSession key={phrases.map((p) => p.publicId).join()} phrases={phrases} />;
+  const { userId } = await auth();
+  // Middleware chroni tę stronę; bez konta preferencje po prostu pozostają domyślne.
+  return <PriorityFlashcards userId={userId ?? 'anonymous'} phrases={await listTrainingPhrases()} />;
 }
