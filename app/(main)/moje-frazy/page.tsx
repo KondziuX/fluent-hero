@@ -1,18 +1,13 @@
-import { Panel, Screen, SoonBadge } from '@/components/screen';
-import { Button } from '@/components/ui/button';
+import { auth } from '@clerk/nextjs/server';
+import { redirect } from 'next/navigation';
+import { MyPhrasesScreen } from '@/features/my-phrases/my-phrases-screen';
+import { listTrainingPhrases } from '@/features/phrases/repo';
 
-export default function MyPhrasesPage() {
-  return (
-    <Screen title="Moje frazy" subtitle="Twoje własne zdania do ćwiczenia.">
-      <Panel>
-        <SoonBadge />
-        <p className="mt-3">
-          Dodawanie, edycja, import i eksport fraz pojawią się w Etapie 10.
-        </p>
-      </Panel>
-      <Button size="lg" className="rounded-2xl" disabled>
-        Dodaj frazę
-      </Button>
-    </Screen>
-  );
+export default async function MyPhrasesPage() {
+  const { userId } = await auth();
+  if (!userId) redirect('/');
+  // Wbudowane zdania służą tylko do wykrywania duplikatów.
+  const builtIn = (await listTrainingPhrases()).map(({ pl, en }) => ({ pl, en }));
+
+  return <MyPhrasesScreen key={userId} userId={userId} builtIn={builtIn} />;
 }

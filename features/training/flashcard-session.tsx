@@ -5,16 +5,17 @@ import { useState } from 'react';
 import { Panel, Screen } from '@/components/screen';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
-import type { TrainingPhrase } from '@/features/phrases/repo';
 import { useSpeech } from '@/features/voice/use-speech';
-import { Flashcard } from './flashcard';
+import { Flashcard, type CardPhrase } from './flashcard';
 import { reviewRecorder } from './recorder';
 import { createSession, rate, type Rating } from './session';
 
 const NOT_SAVED =
   'Wyniki tej sesji nie są jeszcze zapisywane na stałe. Trwały zapis postępów dodamy później.';
 
-export function FlashcardSession({ phrases }: { phrases: TrainingPhrase[] }) {
+type Props = { phrases: CardPhrase[]; title?: string; backHref?: string };
+
+export function FlashcardSession({ phrases, title = 'Fiszki głosowe', backHref = '/learn' }: Props) {
   const [state, setState] = useState(() => createSession(phrases.map((p) => p.publicId)));
   const speech = useSpeech();
   const current = phrases.find((p) => p.publicId === state.queue[0]);
@@ -64,7 +65,7 @@ export function FlashcardSession({ phrases }: { phrases: TrainingPhrase[] }) {
   const remaining = state.known.length + state.difficult.length;
 
   return (
-    <Screen title="Fiszki głosowe" backHref="/learn">
+    <Screen title={title} backHref={backHref}>
       <div>
         <p className="text-muted-foreground">
           Ukończone: {remaining} z {state.size}
