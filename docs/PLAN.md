@@ -1,8 +1,8 @@
 # Plan etapów i aktualny status
 
-Stan na **2026-12-31**. Gałąź lokalna `feature/fluent-hero-2` (**nigdy niepushowana**), tag lokalny `backup/pre-2.0-2026-12-20`. Baza: Neon `dev-2.0`.
+Stan na **2026-12-31**. Gałąź lokalna `feature/fluent-hero-2` (publikowana na `origin/feature/fluent-hero-2`; repozytorium publiczne), tag lokalny `backup/pre-2.0-2026-12-20`. Baza: Neon `dev-2.0`.
 
-Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie właściciela, świeżym backupie i próbie na dev; **żadnych automatycznych pushów ani wdrożeń**; każdy krok to osobny lokalny commit. Pełne zasady: [../CLAUDE.md](../CLAUDE.md).
+Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie właściciela, świeżym backupie i próbie na dev; **po każdym przetestowanym etapie commit i automatyczny push wyłącznie na `origin/feature/fluent-hero-2`** (po kontroli sekretów); bez pusha na `main`, bez force push i bez automatycznych wdrożeń; każdy krok to osobny commit. Pełne zasady: [../CLAUDE.md](../CLAUDE.md).
 
 ## Status etapów
 
@@ -56,7 +56,7 @@ Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mie
 | 4 | Kopia katalogu `.clerk` | właściciel | Nie zrobiona; nie usuwać i nie modyfikować katalogu |
 | 5 | Klucze Clerk i connection stringi w menedżerze haseł | właściciel | Niepotwierdzone |
 | 6 | `pg_dump` (narzędzia klienckie ≥ 17) | właściciel | Nie zainstalowane; dziś kopia = tylko gałąź Neon `backup-2026-12-20-pre-2.0` (słabsza) |
-| 7 | Konfiguracja wdrożenia | właściciel | W repo brak `vercel.json`/`.github`/Dockerfile; nieznane, czy hosting jest podłączony do `KondziuX/fluent-hero`. **Do czasu wyjaśnienia nie robić pusha** |
+| 7 | Konfiguracja wdrożenia | właściciel | W repo brak `vercel.json`/`.github`/Dockerfile; na GitHubie brak wdrożeń, workflowów i statusów (2026-12-31). Webhooków i aplikacji GitHub nie dało się sprawdzić bez logowania. Właściciel zezwolił na push gałęzi 2.0; po każdym pushu sprawdzić, czy nie pojawiło się wdrożenie |
 | 8 | Produkcyjna baza Neon | — | Niedotykana. Opcjonalne porównanie liczników w SQL Editor Neon (tylko odczyt) |
 | 9 | Aplikacja używa instancji Clerk **Development** (klucze testowe) | decyzja | Przejście na Production zmieniłoby ID użytkowników — nie robić bez osobnej decyzji |
 | 10 | Brak `proxy.ts`/dodatkowego sprawdzania `auth()` w starych stronach | do przebudowy | Middleware nie może być jedyną barierą — nowe akcje zawsze sprawdzają `auth()` |

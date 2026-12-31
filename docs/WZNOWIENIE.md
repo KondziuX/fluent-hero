@@ -1,6 +1,6 @@
 # Wznowienie pracy w nowej sesji Claude Code
 
-Stan (2026-12-26): **Etapy 4 i 6 zaimplementowane; Etap 7 częściowo** (fiszki bez trwałego zapisu i SRS). 3B (baseline) i Etap 5 odłożone przez właściciela. Szczegółowy status: [PLAN.md](PLAN.md).
+Stan (2026-12-31): **Etapy 4, 6, 8 i 9 zaimplementowane; Etap 7 częściowo** (fiszki bez trwałego zapisu i SRS). 3B (baseline) i Etap 5 odłożone przez właściciela. Etap 10 nierozpoczęty. Szczegółowy status: [PLAN.md](PLAN.md).
 
 ## 1. Przygotowanie (PowerShell)
 ```powershell
@@ -40,7 +40,7 @@ Najpierw przeczytaj w tej kolejności: CLAUDE.md, docs/PLAN.md, docs/LEARNING_ME
 
 Przeczytaj też docs/CONTENT_PLAN.md i docs/DRIZZLE_BASELINE_PLAN.md. Sprawdź aktywną gałąź i git status (bez wypisywania sekretów).
 
-Obowiązują wszystkie zasady z CLAUDE.md: tylko dev-2.0, bez git push, bez wdrożeń, bez migracji/db:push/db:seed bez mojej zgody, bez npm audit fix --force, nie ruszać .clerk i .env.local, nie ujawniać sekretów. Nowe moduły: Clean Code, testy Vitest, lint bez nowych uwag.
+Obowiązują wszystkie zasady z CLAUDE.md: tylko dev-2.0, po przetestowanym etapie commit i push wyłącznie na origin/feature/fluent-hero-2 po kontroli sekretów (bez main i force push), bez wdrożeń, bez migracji/db:push/db:seed bez mojej zgody, bez npm audit fix --force, nie ruszać .clerk i .env.local, nie ujawniać sekretów. Nowe moduły: Clean Code, testy Vitest, lint bez nowych uwag.
 
 Nie rozpoczynaj Etapu 5 ani baseline bez mojej zgody.
 ```

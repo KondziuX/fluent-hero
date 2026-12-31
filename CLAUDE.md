@@ -29,7 +29,11 @@ Komunikacja z właścicielem: **po polsku**. Interfejs aplikacji: po polsku.
 - Żadnych kluczy płatnych API po stronie przeglądarki. Płatne AI tylko za zgodą właściciela, klucz wyłącznie na serwerze.
 
 ### Git i wdrożenia
-- Gałąź robocza: `feature/fluent-hero-2`. **Żadnego `git push`**, żadnego wdrożenia produkcyjnego.
+- Gałąź robocza: `feature/fluent-hero-2`. Repozytorium jest **publiczne** (świadoma decyzja właściciela, 2026-12-31).
+- **Automatyczny push** (zgoda właściciela, 2026-12-31): po każdym zakończonym i poprawnie przetestowanym etapie wykonaj lokalny commit i push. Wyłącznie `git push origin feature/fluent-hero-2`.
+- **Przed każdym pushem** sprawdź: (1) aktywną gałąź, (2) zakres publikowanych zmian (`git diff --stat origin/feature/fluent-hero-2..HEAD`), (3) historię nieopublikowanych commitów, także stany pośrednie, (4) brak sekretów i prywatnych danych (klucze, hasła, adresy i hosty bazy, ID użytkowników, adresy e-mail w plikach i ścieżki z nazwą konta systemowego).
+- **Zakazane:** push na `main` i inne gałęzie, force push, wypychanie tagów, automatyczny deploy, publikacja sekretów.
+- **Zatrzymaj się** i zgłoś właścicielowi w razie konfliktu (odrzucony push), wykrycia sekretu lub nieoczekiwanej integracji (workflow, wdrożenie, status CI).
 - Jedna operacja git na wywołanie; przed commitem sprawdź gałąź i listę plików w poczekalni (`git diff --cached --name-status`). Przy błędzie przerwij.
 - Każdy logiczny krok = osobny lokalny commit. Commity kończą się linią `Co-Authored-By`.
 - Nie nadpisuj niezacommitowanych zmian. Nie ruszaj plików w katalogu nadrzędnym `Fluent-Hero\` (ma własny `package.json`/`node_modules`).

@@ -1,6 +1,9 @@
 # Changelog
 
-Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
+Format: najnowsze na górze. Gałąź `feature/fluent-hero-2`. Starsze wpisy „bez pusha” opisują stan z chwili ich powstania.
+
+## Zasady publikacji (2026-12-31)
+- docs: właściciel zezwolił na automatyczny push po przetestowanym etapie, wyłącznie na `origin/feature/fluent-hero-2`; repozytorium pozostaje publiczne. Zakaz `main`, force push, deploy i publikacji sekretów. Baza, dev-2.0 i migracje — bez zmian.
 
 ## Etap 9 — Symulacja rozmowy i Wyrażanie opinii (2026-12-31)
 - feat(conversation): scenariusze SC-01–SC-05 z przygotowanym dialogiem za interfejsem `ConversationEngine`; lektor, opcjonalne podpowiedzi, przykłady i samoocena po rozmowie.

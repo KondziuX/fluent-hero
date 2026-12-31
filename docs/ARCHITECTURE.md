@@ -78,4 +78,4 @@ Czytelne nazewnictwo • logika biznesowa oddzielona od interfejsu • pojedyncz
 Vitest, tylko logika czysta (bez bazy): `lib/db-guard.test.ts`, `lib/access.test.ts`. Testy integracyjne zapisów — na `dev-2.0` w późniejszych etapach.
 
 ## Hosting
-Brak konfiguracji wdrożenia w repozytorium (`vercel.json`, `.github`, Dockerfile). Nie zakładamy żadnego hostingu; push nie jest wykonywany.
+Brak konfiguracji wdrożenia w repozytorium (`vercel.json`, `.github`, Dockerfile). Nie zakładamy żadnego hostingu; gałąź 2.0 jest publikowana na GitHubie bez wdrożeń (zasady: CLAUDE.md).
