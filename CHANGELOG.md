@@ -2,6 +2,12 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Etap 9 — Symulacja rozmowy i Wyrażanie opinii (2026-12-31)
+- feat(conversation): scenariusze SC-01–SC-05 z przygotowanym dialogiem za interfejsem `ConversationEngine`; lektor, opcjonalne podpowiedzi, przykłady i samoocena po rozmowie.
+- feat(opinions): tematy OP-01–OP-06, pętla opinia → uzasadnienie → przykład → kontrargument → odpowiedź → podsumowanie; licznik 30–120 s niczego nie przerywa.
+- content: przykładowe odpowiedzi i wypowiedzi — szkic do akceptacji właściciela.
+- Działa bez mikrofonu i głosu; bez automatycznej oceny i pomiaru mówienia; stan tylko w pamięci. Etap 8 zatwierdzony.
+
 ## Etap 8 — Transfer i Szybka reakcja (2026-12-31)
 - feat(training): moduł „Szybka reakcja” z dwoma ćwiczeniami na 60 zatwierdzonych frazach; wybór konstrukcji lub zestaw mieszany, do 10 zadań.
 - Transfer: konstrukcja i nowa sytuacja, przykład na żądanie. Reakcja: pytanie po angielsku, licznik 3/5/8/10 s lub bez, start po odsłuchu; bez kar.
