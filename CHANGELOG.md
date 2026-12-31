@@ -2,6 +2,13 @@
 
 Format: najnowsze na górze. Wszystkie zmiany lokalne na gałęzi `feature/fluent-hero-2` (bez pusha).
 
+## Etap 8 — Transfer i Szybka reakcja (2026-12-31)
+- feat(training): moduł „Szybka reakcja” z dwoma ćwiczeniami na 60 zatwierdzonych frazach; wybór konstrukcji lub zestaw mieszany, do 10 zadań.
+- Transfer: konstrukcja i nowa sytuacja, przykład na żądanie. Reakcja: pytanie po angielsku, licznik 3/5/8/10 s lub bez, start po odsłuchu; bez kar.
+- Odsłuch 1× i 0,75×, samoocena; działa bez mikrofonu i bez głosu. Stan tylko w pamięci, bez automatycznej oceny.
+- feat(voice): lektor zgłasza koniec odsłuchu i można go zatrzymać.
+- Test właściciela lektora i fiszek zakończony pozytywnie.
+
 ## Etap 6 i interfejs Etapu 7 (2026-12-26)
 - feat(voice): lektor Web Speech API (pl-PL, en-US, en-GB), wybór głosu, 1× i 0,75×, odsłuch próbny, obsługa braku głosu; ustawienia na urządzeniu.
 - feat(training): fiszki głosowe na 60 zatwierdzonych frazach, sesje po 10, powroty trudnych fraz po 3–5 kartach (maks. 2), konstrukcja wyróżniona w zdaniu.
