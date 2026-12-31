@@ -20,14 +20,14 @@ export const TRAINING_MODES = [
     title: 'Symulacja rozmowy',
     description: 'Rozmówca zadaje pytania, a ty odpowiadasz własnymi słowami.',
     stage: 9,
-    available: false,
+    available: true,
   },
   {
     slug: 'wyrazanie-opinii',
     title: 'Wyrażanie opinii',
     description: 'Mówisz 30–120 sekund na temat, uzasadniasz i odpowiadasz na kontrargumenty.',
     stage: 9,
-    available: false,
+    available: true,
   },
   {
     slug: 'tryb-audio',

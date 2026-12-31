@@ -1,0 +1,75 @@
+{
+  "status": "draft",
+  "scenarios": [
+    {
+      "id": "SC-01",
+      "title": "Znajomy po długiej przerwie",
+      "role": "znajomy",
+      "situation": "Spotykasz na ulicy znajomego, którego nie widziałeś od dawna.",
+      "goal": "Podtrzymaj rozmowę i zapytaj o coś.",
+      "checklist": ["Powiedziałem, co u mnie słychać", "Dodałem coś od siebie, nie tylko jedno zdanie", "Zadałem rozmówcy pytanie", "Zaproponowałem termin spotkania"],
+      "turns": [
+        { "en": "Long time no see! What have you been up to?", "goal": "Opowiedz, czym się ostatnio zajmujesz.", "constructionIds": ["CN-22"], "samples": ["Not much, really. I've been working on a side project for a few months.", "I've been renovating my flat for ages. How about you?"] },
+        { "en": "Oh really? Tell me more.", "goal": "Rozwiń temat i dorzuć szczegół.", "constructionIds": ["CN-22", "CN-23"], "samples": ["Well, I've been doing it in the evenings, so it's slow, but I enjoy it.", "I'm thinking of turning it into a small business one day."] },
+        { "en": "Anyway, what about your plans?", "goal": "Powiedz o planach i zapytaj o coś.", "constructionIds": ["CN-23", "CN-17"], "samples": ["I'm thinking of going to Spain in spring. Have you been there?", "I'm thinking of changing jobs. What about you? Your new place sounds great."] },
+        { "en": "We should meet up. When are you free?", "goal": "Zgódź się i zaproponuj termin.", "constructionIds": ["CN-26", "CN-17"], "samples": ["That sounds great. Why don't we grab a coffee on Friday?", "Why don't we meet on Saturday afternoon? I'm free after two."] }
+      ]
+    },
+    {
+      "id": "SC-02",
+      "title": "Klient i cena",
+      "role": "klient",
+      "situation": "Sprzedajesz produkt w sklepie internetowym. Klient ma zastrzeżenia do ceny.",
+      "goal": "Wyjaśnij cenę i zaproponuj rozwiązanie.",
+      "checklist": ["Uznałem zastrzeżenie klienta", "Podałem konkretny powód ceny", "Sprawdziłem, czego klient potrzebuje", "Zaproponowałem rozwiązanie"],
+      "turns": [
+        { "en": "I like it, but it's more than I expected.", "goal": "Uznaj uwagę i dodaj swój argument.", "constructionIds": ["CN-07"], "samples": ["That's a good point, but it comes with a two-year warranty.", "That's a good point, but it'll last you much longer than the cheaper ones."] },
+        { "en": "Why is it more expensive?", "goal": "Podaj główny powód.", "constructionIds": ["CN-05"], "samples": ["The main reason is that we use much better materials.", "The main reason is that every order is checked by hand before we send it."] },
+        { "en": "I'm not convinced.", "goal": "Sparafrazuj wątpliwość i dopytaj.", "constructionIds": ["CN-15", "CN-07"], "samples": ["So what you're saying is the quality is fine, but the budget is tight?", "So what you're saying is you're not sure you need all the features?"] },
+        { "en": "What can you do for me?", "goal": "Zaproponuj konkretne rozwiązanie.", "constructionIds": ["CN-27"], "samples": ["Would it work if you paid in three instalments?", "Would it work if we gave you free delivery and a longer return period?"] }
+      ]
+    },
+    {
+      "id": "SC-03",
+      "title": "Przełożony i termin",
+      "role": "przełożony",
+      "situation": "Twój projekt może nie zdążyć na czas. Rozmawiasz o tym z przełożonym.",
+      "goal": "Zgłoś problem i obroń swoją propozycję.",
+      "checklist": ["Jasno powiedziałem, jaki jest problem", "Grzecznie się nie zgodziłem", "Zaproponowałem rozwiązanie z terminem"],
+      "turns": [
+        { "en": "How's the project going?", "goal": "Zasygnalizuj, że jest kłopot.", "constructionIds": ["CN-03"], "samples": ["Mostly fine. The thing is, we're a bit behind with testing.", "The thing is, it's taking longer than we planned."] },
+        { "en": "What's the problem exactly?", "goal": "Opisz problem konkretnie.", "constructionIds": ["CN-28"], "samples": ["I'm having trouble getting the data from the other team.", "We're having trouble connecting the new system to the old one."] },
+        { "en": "We can't really move the deadline.", "goal": "Grzecznie się nie zgódź.", "constructionIds": ["CN-08"], "samples": ["I see what you mean, but rushing it could cost us more later.", "I see what you mean, but we can't release it without testing."] },
+        { "en": "So what do you suggest?", "goal": "Zaproponuj rozwiązanie.", "constructionIds": ["CN-27"], "samples": ["Would it work if we delivered the main part on time and the rest a week later?", "Would it work if someone from the other team helped us for a few days?"] }
+      ]
+    },
+    {
+      "id": "SC-04",
+      "title": "Kelner w restauracji",
+      "role": "kelner",
+      "situation": "Jesteś w restauracji. Zamawiasz, a potem coś się nie zgadza.",
+      "goal": "Zamów, dopytaj o coś i zgłoś pomyłkę.",
+      "checklist": ["Zamówiłem jedzenie i napój", "Dopytałem o coś z menu", "Zgłosiłem problem uprzejmie"],
+      "turns": [
+        { "en": "Are you ready to order?", "goal": "Zamów danie i powiedz, co wolisz.", "constructionIds": ["CN-24"], "samples": ["Yes, I'd rather have the fish than the steak tonight.", "Almost. What do you mean by 'house special'?"] },
+        { "en": "What would you like to drink?", "goal": "Zamów napój, możesz dopytać.", "constructionIds": ["CN-24", "CN-13"], "samples": ["I'd rather have something without alcohol. A lemonade, please.", "Just some sparkling water, please."] },
+        { "en": "Is everything okay?", "goal": "Zgłoś pomyłkę w zamówieniu.", "constructionIds": ["CN-28"], "samples": ["Actually, I ordered the fish and this is chicken.", "Sorry, I'm having trouble cutting this steak. I think it's overcooked."] },
+        { "en": "Would you like anything else?", "goal": "Zakończ zamówienie.", "constructionIds": ["CN-24"], "samples": ["No, thank you. Could we have the bill, please?", "I'd rather skip dessert, but a coffee would be lovely."] }
+      ]
+    },
+    {
+      "id": "SC-05",
+      "title": "Telefon w sprawie rezerwacji",
+      "role": "recepcja",
+      "situation": "Dzwonisz, żeby przełożyć rezerwację.",
+      "goal": "Przełóż termin i potwierdź ustalenia.",
+      "checklist": ["Powiedziałem, po co dzwonię", "Powtórzyłem prośbę innymi słowami", "Zaproponowałem inny termin", "Potwierdziłem ustalenia"],
+      "turns": [
+        { "en": "Hello, how can I help?", "goal": "Powiedz, po co dzwonisz.", "constructionIds": ["CN-27"], "samples": ["Hi, I've got a booking for Friday. Would it work if I moved it to Sunday?", "Hello, I'm calling to change the date of my reservation."] },
+        { "en": "Sorry, the line's bad. Could you say that again?", "goal": "Powtórz prościej i jaśniej.", "constructionIds": ["CN-04"], "samples": ["Sure. What I mean is, I'd like to change my booking to another day.", "Of course. What I mean is, I can't make it on Friday."] },
+        { "en": "That day's fully booked.", "goal": "Zaproponuj inny termin.", "constructionIds": ["CN-27"], "samples": ["Would it work if we came on Monday instead?", "Oh, I see. Would it work if we arrived a bit later in the week?"] },
+        { "en": "So, can you confirm the details?", "goal": "Podsumuj, co ustaliliście.", "constructionIds": ["CN-15", "CN-04"], "samples": ["Sure. A table for two on Monday at seven, under Smith.", "So what you're saying is we're booked for Monday at seven, for two people?"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "status": "draft",
+  "topics": [
+    {
+      "id": "OP-01",
+      "question": "Is remote work better than working in an office?",
+      "pl": "Czy praca zdalna jest lepsza niż w biurze?",
+      "pros": ["czas", "skupienie"],
+      "cons": ["samotność", "komunikacja"],
+      "counterargument": "People learn less when they're alone.",
+      "constructionIds": ["CN-01", "CN-06", "CN-07"],
+      "sample": {
+        "opinion": "I think remote work is better, at least for most desk jobs.",
+        "reason": "I think so because you don't waste time commuting and it's easier to focus.",
+        "example": "Take my friend, for example. They save two hours a day and finish more work.",
+        "reply": "That's a good point, but you can still learn a lot on calls if the team makes time for it.",
+        "summary": "So all in all, I'd work from home most of the week and go in when it really helps."
+      }
+    },
+    {
+      "id": "OP-02",
+      "question": "Is it better to buy online or in a local shop?",
+      "pl": "Lepiej kupować w internecie czy w lokalnym sklepie?",
+      "pros": ["wygoda", "wybór"],
+      "cons": ["zwroty", "lokalny biznes"],
+      "counterargument": "Small shops disappear because of this.",
+      "constructionIds": ["CN-05", "CN-11", "CN-12"],
+      "sample": {
+        "opinion": "I usually prefer buying online, but it depends on what I need.",
+        "reason": "The main reason is that I can compare prices and it saves me a trip.",
+        "example": "For example, I ordered a kettle last week and it arrived the next day.",
+        "reply": "That might be true, but at the same time lots of small shops now sell online too.",
+        "summary": "So all in all, online for ordinary things, local shops when I want advice."
+      }
+    },
+    {
+      "id": "OP-03",
+      "question": "Will AI make our jobs better or worse?",
+      "pl": "Czy AI poprawi, czy pogorszy naszą pracę?",
+      "pros": ["mniej nudnych zadań"],
+      "cons": ["utrata pracy"],
+      "counterargument": "Many people will simply be replaced.",
+      "constructionIds": ["CN-02", "CN-09", "CN-30"],
+      "sample": {
+        "opinion": "I'd say it'll make most jobs better, but not all of them.",
+        "reason": "That's because it can take over the boring, repetitive stuff.",
+        "example": "Writing reports, for example, used to take me half a day.",
+        "reply": "I'm not so sure about that. Some jobs will disappear, but new ones will show up too.",
+        "summary": "So all in all, it'll help if people get a real chance to learn new skills."
+      }
+    },
+    {
+      "id": "OP-04",
+      "question": "Do we spend too much time on our phones?",
+      "pl": "Czy spędzamy za dużo czasu w telefonach?",
+      "pros": ["rozproszenie", "sen"],
+      "cons": ["kontakt", "narzędzie pracy"],
+      "counterargument": "A phone is just a tool.",
+      "constructionIds": ["CN-08", "CN-19", "CN-06"],
+      "sample": {
+        "opinion": "I think a lot of us do, me included.",
+        "reason": "We pick it up without thinking, and it ruins our focus and our sleep.",
+        "example": "I used to read before bed, and now I just scroll.",
+        "reply": "I see what you mean, but most apps are designed to keep you there.",
+        "summary": "So all in all, the phone isn't the problem, but we need some limits."
+      }
+    },
+    {
+      "id": "OP-05",
+      "question": "Big city or small town?",
+      "pl": "Duże miasto czy małe miasteczko?",
+      "pros": ["praca", "rozrywka"],
+      "cons": ["koszty", "hałas"],
+      "counterargument": "Life in a small town gets boring.",
+      "constructionIds": ["CN-24", "CN-12", "CN-10"],
+      "sample": {
+        "opinion": "I'd rather live in a small town than in a big city.",
+        "reason": "It's quieter, cheaper and you don't spend ages in traffic.",
+        "example": "In a small town you can walk to work in ten minutes.",
+        "reply": "It depends on what you enjoy. If you like nature, there's plenty to do.",
+        "summary": "So all in all, I'm with you on the culture part, but I'd still pick the quiet life."
+      }
+    },
+    {
+      "id": "OP-06",
+      "question": "Is money the most important thing in a job?",
+      "pl": "Czy pieniądze są w pracy najważniejsze?",
+      "pros": ["bezpieczeństwo"],
+      "cons": ["atmosfera", "rozwój"],
+      "counterargument": "You can't pay rent with a nice atmosphere.",
+      "constructionIds": ["CN-11", "CN-29", "CN-30"],
+      "sample": {
+        "opinion": "It's important, but I don't think it's the most important thing.",
+        "reason": "Once your bills are covered, the people and the chance to grow matter more.",
+        "example": "If I had two offers, I'd pick the one with the better team, even for a bit less.",
+        "reply": "That might be true, but at the same time a bad boss can make any salary feel too small.",
+        "summary": "So all in all, you need enough money first, and then a place you don't hate."
+      }
+    }
+  ]
+}
