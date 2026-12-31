@@ -13,7 +13,7 @@ export const TRAINING_MODES = [
     title: 'Szybka reakcja',
     description: 'Nowa sytuacja i kilka sekund na zbudowanie własnego zdania.',
     stage: 8,
-    available: false,
+    available: true,
   },
   {
     slug: 'symulacja-rozmowy',

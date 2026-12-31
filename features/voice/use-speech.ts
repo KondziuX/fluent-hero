@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useState, useSyncExternalStore } from 'react';
+import { useCallback, useRef, useState, useSyncExternalStore } from 'react';
 import {
   DEFAULT_VOICE_SETTINGS,
   parseVoiceSettings,
@@ -67,6 +67,8 @@ export function useSpeech() {
   const settings = useSyncExternalStore(subscribeSettings, readSettings, () => DEFAULT_VOICE_SETTINGS);
   const supported = useSyncExternalStore(subscribeVoices, isSupported, () => true);
   const [failed, setFailed] = useState(false);
+  /** Numer bieżącej wypowiedzi: zdarzenia z przerwanych są ignorowane. */
+  const generation = useRef(0);
 
   /** Pusta lista głosów może oznaczać, że jeszcze się nie załadowały — wtedy próbujemy mimo to. */
   const isMissing = useCallback(
@@ -75,8 +77,12 @@ export function useSpeech() {
   );
 
   const speak = useCallback(
-    (text: string, lang: SpeechLang, rate: number = settings.rate) => {
+    (text: string, lang: SpeechLang, rate: number = settings.rate, onDone?: () => void) => {
       if (isMissing(lang)) return;
+      const current = ++generation.current;
+      const done = () => {
+        if (current === generation.current) onDone?.();
+      };
       const utterance = new SpeechSynthesisUtterance(text);
       utterance.lang = lang;
       utterance.rate = rate;
@@ -85,12 +91,19 @@ export function useSpeech() {
       utterance.onstart = () => setFailed(false);
       utterance.onerror = (event) => {
         if (event.error !== 'interrupted' && event.error !== 'canceled') setFailed(true);
+        done();
       };
+      utterance.onend = done;
       window.speechSynthesis.cancel();
       window.speechSynthesis.speak(utterance);
     },
     [isMissing, settings, voices]
   );
 
-  return { voices, settings, saveSettings, speak, isMissing, failed };
+  const stop = useCallback(() => {
+    generation.current += 1;
+    if (isSupported()) window.speechSynthesis.cancel();
+  }, []);
+
+  return { voices, settings, saveSettings, speak, stop, isMissing, failed };
 }
