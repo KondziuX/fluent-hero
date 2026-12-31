@@ -19,7 +19,8 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 | 7 | Pętla nauki — rdzeń: fiszki głosowe, zapis idempotentny, `lib/srs.ts` (1/3/7/14/30) | ◐ **częściowo**: interfejs fiszek i sesja w pamięci; **brak trwałego zapisu i SRS** (czekają na 3B i 5) |
 | **8** | Transfer + Szybka reakcja | ✅ zatwierdzony przez właściciela |
 | **9** | Symulacja rozmowy + Wyrażanie opinii (`ConversationEngine`) | ✅ zaimplementowany (stan w pamięci), czeka na sprawdzenie właściciela |
-| 10 | 80/20 i Moje frazy (prywatne, testy izolacji) | |
+| **10A** | 80/20: trzy priorytety i proporcja przy losowaniu fiszek | ✅ zaimplementowany (zapis lokalny), czeka na sprawdzenie właściciela |
+| 10B | Moje frazy (prywatne, testy izolacji) | |
 | 11 | Mikrosesje 2/5/10 min + tryb audio-only | |
 | 12 | Postępy i statystyki | |
 | 13 | Treść 150–200 fraz B1/B2 (partiami do akceptacji), opcjonalne STT, sprzątanie | |
@@ -35,9 +36,10 @@ Zasady stałe: wszystko na `dev-2.0`; migracje produkcyjne dopiero po zgodzie w�
 Każdy nowy moduł musi: (1) spełniać zasady Clean Code z `CLAUDE.md`, (2) mieć testy Vitest dla logiki, (3) przechodzić `typecheck`, `npm test` i `eslint` **bez nowych błędów i ostrzeżeń** (plik nowy = 0 uwag), (4) nie używać `any`, (5) pobierać `userId` tylko z `auth()`. Wyjątek dotyczy wyłącznie starego kodu wymienionego wyżej.
 
 ## Pozostałe zadania techniczne
-- **Teraz:** właściciel testuje rozmowy i opinie oraz akceptuje przykładowe wypowiedzi (`content/conversations.json`, `content/topics.json`, status `draft`). Etap 10 nierozpoczęty.
+- **Teraz:** właściciel testuje priorytety (10A) i akceptuje przykładowe wypowiedzi (`content/conversations.json`, `content/topics.json`, status `draft`). Etap 10B nierozpoczęty.
+- Priorytety dotyczą tylko losowania fiszek głosowych; nie są SRS ani doborem nowych fraz (brak historii nauki). Po 3B i 5 przenieść zapis z `localStorage` do bazy.
 - Etap 8, ograniczenia: dla jednej konstrukcji są tylko 2 pytania (reakcja) i 2–8 zadań (transfer); pełne 10 daje zestaw mieszany. Więcej treści w kolejnych partiach.
-- Etap 7, do zrobienia: akcja serwerowa w miejsce `features/training/recorder.ts`, frazy z Neon w `features/phrases/repo.ts`, `lib/srs.ts`, priorytety 70/30 przy doborze fraz (po Etapie 10).
+- Etap 7, do zrobienia: akcja serwerowa w miejsce `features/training/recorder.ts`, frazy z Neon w `features/phrases/repo.ts`, `lib/srs.ts`, priorytety 70/30 także przy doborze nowych fraz (dziś tylko losowanie, Etap 10A).
 - **Etap 5 wymaga najpierw 3B** (migracje addytywne po baseline i po `pg_dump`).
 - Etap 4, do sprawdzenia: instalacja PWA i wygląd na prawdziwym Androidzie (wymaga adresu HTTPS albo przekierowania portu przez USB); widgety Clerk są po angielsku (polska lokalizacja to nowa zależność `@clerk/localizations` — za zgodą).
 - Treść: partia 01 zatwierdzona; kolejne partie (do 200) w Etapie 13 lub na wyraźną prośbę.

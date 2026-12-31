@@ -2,6 +2,11 @@
 
 Format: najnowsze na górze. Gałąź `feature/fluent-hero-2`. Starsze wpisy „bez pusha” opisują stan z chwili ich powstania.
 
+## Etap 10A — priorytety nauki (2026-12-31)
+- feat(personalization): wybór trzech z 10 kategorii i proporcja 50–100% (domyślnie 70/30) w Ustawieniach.
+- feat(training): fiszki losują karty według priorytetów; brakujące miejsca uzupełniają pozostałe kategorie. To losowanie, nie SRS.
+- Zapis preferencji w `localStorage`, osobno dla konta; bez bazy.
+
 ## Zasady publikacji (2026-12-31)
 - docs: właściciel zezwolił na automatyczny push po przetestowanym etapie, wyłącznie na `origin/feature/fluent-hero-2`; repozytorium pozostaje publiczne. Zakaz `main`, force push, deploy i publikacji sekretów. Baza, dev-2.0 i migracje — bez zmian.
 

@@ -1,6 +1,6 @@
 # Wznowienie pracy w nowej sesji Claude Code
 
-Stan (2026-12-31): **Etapy 4, 6, 8 i 9 zaimplementowane; Etap 7 częściowo** (fiszki bez trwałego zapisu i SRS). 3B (baseline) i Etap 5 odłożone przez właściciela. Etap 10 nierozpoczęty. Szczegółowy status: [PLAN.md](PLAN.md).
+Stan (2026-12-31): **Etapy 4, 6, 8 i 9 zaimplementowane; Etap 7 częściowo** (fiszki bez trwałego zapisu i SRS). 3B (baseline) i Etap 5 odłożone przez właściciela. Etap 10A (priorytety) zaimplementowany; 10B (Moje frazy) nierozpoczęty. Szczegółowy status: [PLAN.md](PLAN.md).
 
 ## 1. Przygotowanie (PowerShell)
 ```powershell

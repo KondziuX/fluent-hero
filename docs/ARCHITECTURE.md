@@ -45,6 +45,7 @@ Klient generuje `client_event_id`; unikalny indeks `(user_id, client_event_id)`.
 - `features/voice` — `voices.ts` (czysta logika), `use-speech.ts` (Web Speech API), `voice-settings.tsx`. Ustawienia w `localStorage`.
 - `features/training` — `session.ts` (kolejka i powroty, czyste funkcje), `recorder.ts` (port zapisu; dziś pamięć), komponenty fiszek.
 - `features/phrases` — `repo.ts` (źródło fraz; dziś `content/*.json`), `highlight.ts`.
+- `features/personalization` — `preferences.ts` i `selection.ts` (czysta logika 80/20), zapis w `localStorage` pod kluczem z ID konta z `auth()`.
 
 Podłączenie Neon podmienia tylko `repo.ts` i implementację `ReviewRecorder`; ekrany zostają.
 
